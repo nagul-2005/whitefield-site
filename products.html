@@ -17,6 +17,7 @@
   <meta property="og:type" content="website">
   <link rel="stylesheet" href="assets/css/main.css">
   <script type="module" src="assets/js/layout.js"></script>
+  <script type="module" src="assets/js/products.js"></script>
 </head>
 <body>
   <!-- Skip to main content for accessibility -->
@@ -27,28 +28,136 @@
 
   <!-- Main Content Area -->
   <main id="main-content">
-    <section class="section section-dark">
+    <!-- Catalog Header Banner -->
+    <section class="section section-dark" style="padding-block: clamp(1.75rem, 3.5vw, 2.75rem);">
       <div class="container text-center">
-        <span class="eyebrow">Product Catalog</span>
-        <h1>Electronics &amp; Accessories</h1>
-        <p class="text-muted" style="max-inline-size: 600px; margin-inline: auto;">
-          Browse our extensive inventory of genuine branded products. Pricing available upon request for retail and bulk orders.
+        <span class="eyebrow">Wholesale &amp; Retail Inventory</span>
+        <h1>Product Showcase &amp; Catalog</h1>
+        <p class="text-muted" style="max-inline-size: 640px; margin-inline: auto;">
+          Explore our certified genuine catalog of electronics, cameras, audio equipment, and accessories. All prices available on request via WhatsApp.
         </p>
       </div>
     </section>
 
-    <section class="section">
+    <!-- Catalog Main Section -->
+    <section class="section" style="padding-block: var(--space-lg);">
       <div class="container">
-        <!-- Products filter and listing container (wired in Part 5) -->
-        <div id="catalog-container" class="card text-center" style="padding-block: var(--space-2xl);">
-          <span class="badge badge-gold" style="margin-block-end: var(--space-xs);">Catalog Engine</span>
-          <h2>Product Catalog Ready</h2>
-          <p class="text-muted" style="max-inline-size: 500px; margin-inline: auto;">
-            The dynamic product listing with category/brand filtering and instant WhatsApp enquiry will render in Part 5 from <code>data/products.json</code>.
-          </p>
+        <div class="catalog-layout">
+          <!-- Desktop Sidebar Filters -->
+          <aside class="catalog-sidebar" aria-label="Product Filters">
+            <div class="sidebar-sticky card">
+              <div class="sidebar-header">
+                <h3>Filters</h3>
+              </div>
+
+              <!-- Search Filter in Sidebar -->
+              <div class="filter-group">
+                <label for="catalog-search-input" class="filter-heading">Search Catalog</label>
+                <div class="filter-search-wrap">
+                  <input 
+                    type="search" 
+                    id="catalog-search-input" 
+                    class="form-control form-control-sm" 
+                    placeholder="Search name, model, SKU..."
+                    autocomplete="off"
+                  >
+                </div>
+              </div>
+
+              <!-- Category Filter -->
+              <div class="filter-group">
+                <h4 class="filter-heading">Category</h4>
+                <ul id="desktop-category-list" class="filter-list">
+                  <!-- Populated dynamically -->
+                </ul>
+              </div>
+
+              <!-- Brand Filter (Multi-select) -->
+              <div class="filter-group">
+                <h4 class="filter-heading">Brand</h4>
+                <div class="filter-scrollable">
+                  <ul id="desktop-brand-list" class="filter-list">
+                    <!-- Populated dynamically -->
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </aside>
+
+          <!-- Main Product Area -->
+          <div class="catalog-content">
+            <!-- Toolbar: Mobile Filter Button, Count & Sort -->
+            <div class="catalog-toolbar">
+              <div class="toolbar-start">
+                <button type="button" id="mobile-filter-btn" class="btn btn-outline btn-sm mobile-filter-trigger" aria-label="Open filter options">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="21" x2="4" y2="14"></line><line x1="4" y1="10" x2="4" y2="3"></line><line x1="12" y1="21" x2="12" y2="12"></line><line x1="12" y1="8" x2="12" y2="3"></line><line x1="20" y1="21" x2="20" y2="16"></line><line x1="20" y1="12" x2="20" y2="3"></line><line x1="1" y1="14" x2="7" y2="14"></line><line x1="9" y1="8" x2="15" y2="8"></line><line x1="17" y1="16" x2="23" y2="16"></line></svg>
+                  <span>Filters</span>
+                  <span id="mobile-filter-badge" class="badge badge-gold filter-badge-count" style="display: none;">0</span>
+                </button>
+                <div id="results-count" class="results-count" aria-live="polite">
+                  Loading products...
+                </div>
+              </div>
+
+              <div class="toolbar-end">
+                <label for="sort-select" class="sort-label">Sort:</label>
+                <select id="sort-select" class="form-select form-select-sm sort-select">
+                  <option value="az">Name: A to Z</option>
+                  <option value="za">Name: Z to A</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Active Filter Chips Row -->
+            <div id="active-chips-container" class="active-chips-container" aria-live="polite">
+              <!-- Rendered dynamically -->
+            </div>
+
+            <!-- Responsive Product Cards Grid (2 cols at 375, 3 cols at 768, 4 cols at 1440) -->
+            <div id="products-grid" class="products-grid" aria-live="polite">
+              <!-- Rendered dynamically -->
+            </div>
+
+            <!-- Load More Container -->
+            <div id="load-more-container" class="load-more-container text-center">
+              <!-- Rendered dynamically -->
+            </div>
+          </div>
         </div>
       </div>
     </section>
+
+    <!-- Mobile Filter Bottom-Sheet / Drawer -->
+    <div id="filter-backdrop" class="filter-backdrop"></div>
+    <div id="filter-drawer" class="filter-drawer" role="dialog" aria-modal="true" aria-label="Product Filters">
+      <div class="filter-drawer-header">
+        <h3>Filter Products</h3>
+        <button type="button" id="close-filter-btn" class="close-filter-btn" aria-label="Close filters">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+
+      <div class="filter-drawer-body">
+        <div class="filter-group">
+          <h4 class="filter-heading">Category</h4>
+          <ul id="mobile-category-list" class="filter-list">
+            <!-- Populated dynamically -->
+          </ul>
+        </div>
+
+        <div class="filter-group">
+          <h4 class="filter-heading">Brand</h4>
+          <ul id="mobile-brand-list" class="filter-list">
+            <!-- Populated dynamically -->
+          </ul>
+        </div>
+      </div>
+
+      <div class="filter-drawer-footer">
+        <button type="button" id="clear-mobile-filter-btn" class="btn btn-outline btn-block">Clear all</button>
+        <button type="button" id="apply-mobile-filter-btn" class="btn btn-primary btn-block">Apply Filters</button>
+      </div>
+    </div>
   </main>
 
   <!-- Injected Footer -->

@@ -1,0 +1,167 @@
+/**
+ * Product Catalog DOM Renderer
+ * Whitefield Trading Co. L.L.C.
+ */
+
+import { formatWhatsAppLink, escapeHtml } from './layout.js';
+import { setupImageFallback } from './utils.js';
+
+/**
+ * Render single product card
+ * @param {Object} product
+ * @returns {string} HTML string
+ */
+export function renderProductCard(product) {
+  const waUrl = formatWhatsAppLink(product);
+  const detailUrl = `product.html?sku=${encodeURIComponent(product.sku)}`;
+  const altText = `${escapeHtml(product.brand)} ${escapeHtml(product.short_name)}`;
+
+  // Model line (Rule 3: Hide empty fields; never show null or empty labels)
+  const modelHtml = product.model 
+    ? `<div class="product-card-model"><span class="spec-label">Model:</span> <code>${escapeHtml(product.model)}</code></div>` 
+    : '';
+
+  // Variant badge (Make variant cards distinguishable)
+  const variantHtml = product.variant 
+    ? `<span class="badge badge-gold product-card-variant" title="Variant: ${escapeHtml(product.variant)}">${escapeHtml(product.variant)}</span>` 
+    : '';
+
+  return `
+    <article class="product-card" data-sku="${escapeHtml(product.sku)}">
+      <a href="${detailUrl}" class="product-card-img-wrap" aria-label="${altText}">
+        <img 
+          src="${escapeHtml(product.image)}" 
+          alt="${altText}" 
+          width="600" 
+          height="600" 
+          loading="lazy" 
+          decoding="async"
+          data-category="${escapeHtml(product.category_slug)}"
+        >
+        ${variantHtml}
+      </a>
+
+      <div class="product-card-body">
+        <div class="product-card-meta">
+          <span class="product-card-brand">${escapeHtml(product.brand)}</span>
+          <span class="product-card-sku">SKU: ${escapeHtml(product.sku)}</span>
+        </div>
+
+        <h3 class="product-card-title">
+          <a href="${detailUrl}" title="${escapeHtml(product.name)}">
+            ${escapeHtml(product.short_name)}
+          </a>
+        </h3>
+
+        ${modelHtml}
+
+        <div class="product-card-price">Price on request</div>
+
+        <div class="product-card-actions">
+          <a href="${detailUrl}" class="btn btn-outline btn-sm btn-view-details">
+            View details
+          </a>
+          <a href="${waUrl}" class="btn btn-whatsapp btn-sm btn-enquire-wa" target="_blank" rel="noopener noreferrer" aria-label="Enquire about ${escapeHtml(product.name)} on WhatsApp">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.93 11.93 0 0012.04 0C5.43 0 .07 5.37.07 11.98c0 2.11.55 4.17 1.6 5.99L0 24l6.21-1.63a11.94 11.94 0 005.83 1.51h.01c6.61 0 11.97-5.37 11.97-11.98 0-3.2-.12-6.22-3.5-8.42zm-8.48 18.36h-.01a9.92 9.92 0 01-5.06-1.39l-.36-.21-3.76.99 1-3.66-.23-.38a9.94 9.94 0 01-1.52-5.21c0-5.48 4.46-9.94 9.95-9.94 2.66 0 5.15 1.03 7.03 2.91 1.87 1.88 2.9 4.38 2.9 7.03 0 5.48-4.46 9.94-9.94 9.94zm5.45-7.44c-.3-.15-1.77-.87-2.04-.97-.28-.1-.48-.15-.68.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.52-.08-.15-.68-1.64-.93-2.25-.25-.59-.5-.51-.68-.52h-.58c-.2 0-.52.07-.8.38-.27.3-1.05 1.03-1.05 2.51s1.08 2.91 1.23 3.11c.15.2 2.12 3.24 5.14 4.54.72.31 1.28.5 1.72.64.72.23 1.38.2 1.9.12.58-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35z"/></svg>
+            <span>WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </article>
+  `;
+}
+
+/**
+ * Render empty state
+ * @param {Function} onClearFilters
+ * @returns {string} HTML string
+ */
+export function renderEmptyState() {
+  const genericWaUrl = formatWhatsAppLink();
+  return `
+    <div class="catalog-empty-state card text-center">
+      <div class="empty-state-icon">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          <line x1="8" y1="11" x2="14" y2="11"></line>
+        </svg>
+      </div>
+      <h3>No products found</h3>
+      <p class="text-muted" style="max-inline-size: 460px; margin-inline: auto;">
+        We couldn't find any products matching your active filters or search terms. Try clearing filters or searching by a different brand or model.
+      </p>
+      
+      <div class="flex justify-center gap-sm flex-wrap" style="margin-block-start: var(--space-md);">
+        <button type="button" class="btn btn-outline btn-sm btn-clear-filters">
+          Clear all filters
+        </button>
+        <a href="${genericWaUrl}" class="btn btn-whatsapp btn-sm" target="_blank" rel="noopener noreferrer">
+          Can't find it? Ask us on WhatsApp
+        </a>
+      </div>
+    </div>
+  `;
+}
+
+/**
+ * Render Active Filter Chips
+ * @param {Object} state
+ * @param {Array<Object>} categories
+ * @returns {string} HTML string
+ */
+export function renderActiveChips(state, categories) {
+  const chips = [];
+
+  // Search query chip
+  if (state.query) {
+    chips.push(`
+      <span class="filter-chip">
+        Search: "${escapeHtml(state.query)}"
+        <button type="button" class="chip-remove-btn" data-chip-type="query" aria-label="Remove search filter">&times;</button>
+      </span>
+    `);
+  }
+
+  // Category chip
+  if (state.category && state.category !== 'all') {
+    const cat = categories.find(c => c.slug === state.category);
+    const catName = cat ? cat.name : state.category;
+    chips.push(`
+      <span class="filter-chip">
+        Category: ${escapeHtml(catName)}
+        <button type="button" class="chip-remove-btn" data-chip-type="category" aria-label="Remove category filter">&times;</button>
+      </span>
+    `);
+  }
+
+  // Brand chips
+  if (state.brands.size > 0) {
+    state.brands.forEach(b => {
+      chips.push(`
+        <span class="filter-chip">
+          Brand: ${escapeHtml(b)}
+          <button type="button" class="chip-remove-btn" data-chip-type="brand" data-chip-val="${escapeHtml(b)}" aria-label="Remove brand ${escapeHtml(b)}">&times;</button>
+        </span>
+      `);
+    });
+  }
+
+  if (chips.length === 0) return '';
+
+  return `
+    <div class="active-chips-bar">
+      <span class="active-chips-label">Active Filters:</span>
+      <div class="active-chips-list">
+        ${chips.join('')}
+      </div>
+      <button type="button" class="btn-clear-all-chips">Clear all</button>
+    </div>
+  `;
+}
+
+export default {
+  renderProductCard,
+  renderEmptyState,
+  renderActiveChips
+};
