@@ -16,6 +16,7 @@ export const SOCIAL = {
 };
 export const INDEXABLE = false;
 export const COMPANY_NAME = 'Whitefield Trading Co. L.L.C.';
+export const SHOW_AI_REVIEWED_BADGE = true; // Displays 'Description reviewed by Whitefield team' on approved products
 
 /**
  * Generate a pre-filled WhatsApp link with product details
@@ -43,5 +44,6 @@ export default {
   SOCIAL,
   INDEXABLE,
   COMPANY_NAME,
+  SHOW_AI_REVIEWED_BADGE,
   getWhatsAppUrl
 };

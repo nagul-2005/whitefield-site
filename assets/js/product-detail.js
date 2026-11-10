@@ -7,6 +7,7 @@ import { WHATSAPP_NUMBER, PHONE, ADDRESS } from './config.js';
 import { renderProductCard } from './render.js';
 import { escapeHtml } from './layout.js';
 import { setupImageFallback } from './utils.js';
+import { loadApprovedAiContent, applyApprovedAiToProduct } from './ai-content.js';
 
 class ProductDetailApp {
   constructor() {
@@ -36,8 +37,9 @@ class ProductDetailApp {
         return;
       }
 
-      // Check for optional approved AI descriptions
-      await this.loadOptionalAiContent();
+      // Load and apply approved AI content
+      await loadApprovedAiContent();
+      applyApprovedAiToProduct(this.currentProduct);
 
       // Update document head metadata dynamically
       this.updateHeadMetadata(this.currentProduct);
@@ -50,44 +52,13 @@ class ProductDetailApp {
     }
   }
 
-  async loadOptionalAiContent() {
-    // If product already has ai_content, keep it
-    if (this.currentProduct.ai_content) return;
-
-    try {
-      const res = await fetch('data/ai_content.json');
-      if (res.ok) {
-        const aiData = await res.json();
-        const item = aiData ? aiData[this.currentProduct.sku] : null;
-        if (item && item.output) {
-          // Check approval status: in ai_content.json or localStorage human approval desk
-          let localApprovals = {};
-          try {
-            localApprovals = JSON.parse(localStorage.getItem('approved_ai_skus') || '{}');
-          } catch (e) {}
-
-          const isApproved = localApprovals[this.currentProduct.sku] === true ||
-                             item.validation?.status === 'approved' ||
-                             (item.validation?.valid === true && localApprovals[this.currentProduct.sku] !== false);
-
-          if (isApproved) {
-            this.currentProduct.ai_content = item.output;
-            if (item.output.seo_title) {
-              this.currentProduct.seo_title = item.output.seo_title;
-            }
-          }
-        }
-      }
-    } catch (e) {
-      // AI content file not yet generated or fetch failed, fallback gracefully
-    }
-  }
-
   updateHeadMetadata(product) {
     const title = product.seo_title ? `${product.seo_title} | Whitefield Trading Co. L.L.C.` : `${product.name} | Whitefield Trading Co. L.L.C.`;
     document.title = title;
 
-    const desc = `Enquire about ${product.name} (SKU: ${product.sku}) from Whitefield Trading Co. L.L.C. in Deira, Dubai. Authentic ${product.brand} ${product.category}. Price and availability on request.`;
+    const desc = product.ai_description 
+      ? product.ai_description 
+      : `Enquire about ${product.name} (SKU: ${product.sku}) from Whitefield Trading Co. L.L.C. in Deira, Dubai. Authentic ${product.brand} ${product.category}. Price and availability on request.`;
 
     // Update or create meta description
     let metaDesc = document.querySelector('meta[name="description"]');
@@ -195,10 +166,10 @@ class ProductDetailApp {
 
   generateKeyFeatures(product) {
     // If AI approved features exist, use them
-    if (product.ai_content && Array.isArray(product.ai_content.features) && product.ai_content.features.length > 0) {
+    if (product.is_ai_approved && Array.isArray(product.ai_features) && product.ai_features.length > 0) {
       return {
-        description: product.ai_content.description || '',
-        features: product.ai_content.features
+        description: product.ai_description || '',
+        features: product.ai_features
       };
     }
 
@@ -355,6 +326,14 @@ class ProductDetailApp {
 
               <!-- Key Features Card -->
               <div class="detail-features-card card" style="margin-block-start: var(--space-lg);">
+                ${product.show_reviewed_badge && product.is_ai_approved ? `
+                  <div style="margin-block-end: var(--space-xs);">
+                    <span class="badge badge-green" style="font-size: 0.75rem; background: #E8F5E9; color: #2E7D32;">
+                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="margin-inline-end: 4px;"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                      Description reviewed by Whitefield team
+                    </span>
+                  </div>
+                ` : ''}
                 <h3>Key Features</h3>
                 <p class="text-sm text-muted" style="margin-block-end: var(--space-sm);">
                   ${escapeHtml(description)}
@@ -362,6 +341,17 @@ class ProductDetailApp {
                 <ul class="feature-list">
                   ${featuresHtml}
                 </ul>
+
+                ${product.ai_tags && product.ai_tags.length > 0 ? `
+                  <div class="product-tags-row flex gap-2xs flex-wrap" style="margin-block-start: var(--space-md); padding-block-start: var(--space-sm); border-block-start: 1px solid var(--border-light);">
+                    <span class="text-xs text-muted" style="font-weight: 600;">Tags:</span>
+                    ${product.ai_tags.map(t => `
+                      <a href="products.html?q=${encodeURIComponent(t)}" class="badge badge-outline" style="font-size: 0.75rem; text-decoration: none;">
+                        #${escapeHtml(t)}
+                      </a>
+                    `).join('')}
+                  </div>
+                ` : ''}
               </div>
 
               <!-- Specifications Table -->

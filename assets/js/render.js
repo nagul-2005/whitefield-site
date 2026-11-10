@@ -55,6 +55,12 @@ export function renderProductCard(product) {
 
         ${modelHtml}
 
+        ${product.ai_description ? `
+          <p class="product-card-desc" title="${escapeHtml(product.ai_description)}">
+            ${escapeHtml(product.ai_description.split(/[.!?]+/)[0].trim())}.
+          </p>
+        ` : ''}
+
         <div class="product-card-price">Price on request</div>
 
         <div class="product-card-actions">

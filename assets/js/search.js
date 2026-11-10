@@ -36,7 +36,10 @@ export function buildSearchIndex(products) {
       product.variant || ''
     ];
 
-    // Extensibility hook: AI Tags (Part 10)
+    // Extensibility hook: AI Tags & SEO Title (Part 10)
+    if (product.seo_title) {
+      parts.push(product.seo_title);
+    }
     if (Array.isArray(product.ai_tags)) {
       parts.push(...product.ai_tags);
     } else if (typeof product.ai_tags === 'string') {
@@ -49,12 +52,65 @@ export function buildSearchIndex(products) {
     return {
       product,
       normalized,
-      // Keep individual field tokens for exact phrase or prefix boosts if needed
+      // Dedicated normalized fields for ranked matching
       skuNorm: normalizeSearchString(product.sku),
+      nameNorm: normalizeSearchString(product.name),
+      modelNorm: normalizeSearchString(product.model),
       brandNorm: normalizeSearchString(product.brand),
-      categoryNorm: normalizeSearchString(product.category)
+      categoryNorm: normalizeSearchString(product.category),
+      seoTitleNorm: normalizeSearchString(product.seo_title || ''),
+      tagsNorm: normalizeSearchString(Array.isArray(product.ai_tags) ? product.ai_tags.join(' ') : '')
     };
   });
+}
+
+/**
+ * Calculate relevance score for a matching product
+ * Higher score = higher ranking
+ * Priority order: SKU (100) > Name/Model (50/40) > Brand (30) > SEO Title (20) > Tags (10)
+ * @param {Object} indexedItem
+ * @param {string} query
+ * @returns {number}
+ */
+export function getSearchScore(indexedItem, query) {
+  const normQuery = normalizeSearchString(query);
+  if (!normQuery) return 0;
+
+  let score = 0;
+
+  // Exact or prefix SKU match
+  if (indexedItem.skuNorm === normQuery) {
+    score += 100;
+  } else if (indexedItem.skuNorm.includes(normQuery)) {
+    score += 80;
+  }
+
+  // Name match
+  if (indexedItem.nameNorm.includes(normQuery)) {
+    score += 50;
+  }
+
+  // Model match
+  if (indexedItem.modelNorm && indexedItem.modelNorm.includes(normQuery)) {
+    score += 40;
+  }
+
+  // Brand match
+  if (indexedItem.brandNorm.includes(normQuery)) {
+    score += 30;
+  }
+
+  // SEO title match
+  if (indexedItem.seoTitleNorm && indexedItem.seoTitleNorm.includes(normQuery)) {
+    score += 20;
+  }
+
+  // Tag match
+  if (indexedItem.tagsNorm && indexedItem.tagsNorm.includes(normQuery)) {
+    score += 10;
+  }
+
+  return score;
 }
 
 /**
@@ -74,8 +130,25 @@ export function matchesSearch(indexedItem, query) {
   return queryTokens.every(token => indexedItem.normalized.includes(token));
 }
 
+/**
+ * Sort matched items by search score descending
+ * @param {Array<Object>} matchedItems
+ * @param {string} query
+ * @returns {Array<Object>}
+ */
+export function rankSearchResults(matchedItems, query) {
+  if (!query || !query.trim()) return matchedItems;
+  return [...matchedItems].sort((a, b) => {
+    const scoreA = getSearchScore(a, query);
+    const scoreB = getSearchScore(b, query);
+    return scoreB - scoreA;
+  });
+}
+
 export default {
   normalizeSearchString,
   buildSearchIndex,
-  matchesSearch
+  matchesSearch,
+  getSearchScore,
+  rankSearchResults
 };

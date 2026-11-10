@@ -10,6 +10,53 @@
   <link rel="icon" type="image/png" sizes="64x64" href="assets/logo/favicon-64.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/logo/apple-touch-icon.png">
   <link rel="stylesheet" href="assets/css/main.css">
+  <style>
+    .review-grid-2col {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-md);
+    }
+    @media (min-width: 900px) {
+      .review-grid-2col {
+        grid-template-columns: 1fr 1.25fr;
+      }
+    }
+    .review-card {
+      transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+      outline: none;
+    }
+    .review-card:focus-within,
+    .review-card.keyboard-focused {
+      box-shadow: 0 0 0 3px rgba(24, 76, 56, 0.35);
+    }
+    .char-counter {
+      font-family: var(--font-mono);
+      font-size: var(--text-xs);
+    }
+    .char-counter.valid {
+      color: var(--green);
+    }
+    .char-counter.invalid {
+      color: #D32F2F;
+      font-weight: 700;
+    }
+    .fact-tag {
+      display: inline-block;
+      padding: 0.2rem 0.5rem;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-sm);
+      font-size: var(--text-xs);
+      font-family: var(--font-mono);
+      margin-block-end: 0.25rem;
+    }
+    .edit-mode-box {
+      background: var(--surface-subtle);
+      padding: var(--space-md);
+      border-radius: var(--radius-sm);
+      border: 1px dashed var(--border-medium);
+    }
+  </style>
   <script type="module" src="assets/js/layout.js"></script>
   <script type="module" src="assets/js/review.js"></script>
 </head>
@@ -27,20 +74,23 @@
       <div class="container">
         <div class="flex items-center justify-between" style="flex-wrap: wrap; gap: var(--space-md);">
           <div>
-            <span class="eyebrow">Quality Assurance &bull; Human-In-The-Loop</span>
+            <span class="eyebrow" style="color: var(--gold-light);">Quality Assurance &bull; Human-In-The-Loop Desk</span>
             <h1 style="font-size: clamp(1.75rem, 4vw, 2.5rem); margin-block-end: var(--space-2xs); color: #fff;">
               AI Content Review &amp; Approval Desk
             </h1>
-            <p class="text-muted" style="max-inline-size: 680px; margin: 0;">
-              Verify that generated SEO titles, descriptions, and key features adhere strictly to manufacturer facts before being published live to product pages.
+            <p class="text-muted" style="max-inline-size: 680px; margin: 0; color: rgba(255,255,255,0.75);">
+              Verify that generated SEO titles, descriptions, and key features adhere strictly to manufacturer facts before being published live.
             </p>
           </div>
 
           <div class="flex gap-xs" style="flex-wrap: wrap;">
-            <button type="button" id="approve-all-clean-btn" class="btn btn-primary btn-sm">
-              Approve All Clean (0 Flags)
+            <button type="button" id="approve-all-clean-btn" class="btn btn-primary btn-sm" title="Approve all products with zero validation flags">
+              Approve All Unflagged
             </button>
-            <button type="button" id="export-json-btn" class="btn btn-outline btn-sm" style="background: rgba(255,255,255,0.1); color: #fff; border-color: rgba(255,255,255,0.4);">
+            <button type="button" id="show-flagged-only-btn" class="btn btn-outline btn-sm" style="background: rgba(255,255,255,0.1); color: #FFE082; border-color: rgba(255,224,130,0.5);">
+              Show Flagged Only
+            </button>
+            <button type="button" id="export-json-btn" class="btn btn-whatsapp btn-sm" title="Export data/ai_content.approved.json for static host deployment">
               Export Approved JSON
             </button>
           </div>
@@ -49,23 +99,23 @@
         <!-- Metric Summary Cards -->
         <div class="grid grid-4 gap-sm" style="margin-block-start: var(--space-lg);">
           <div class="card" style="padding: var(--space-md); background: rgba(255,255,255,0.06); border-color: rgba(255,255,255,0.15); color: #fff;">
-            <span class="text-xs text-muted" style="text-transform: uppercase;">Generated Profiles</span>
-            <div id="stat-total-ai" style="font-size: var(--text-2xl); font-weight: 800; color: var(--gold); font-family: var(--font-mono);">0</div>
-          </div>
-
-          <div class="card" style="padding: var(--space-md); background: rgba(255,255,255,0.06); border-color: rgba(255,255,255,0.15); color: #fff;">
-            <span class="text-xs text-muted" style="text-transform: uppercase;">Approved Live</span>
+            <span class="text-xs" style="text-transform: uppercase; color: rgba(255,255,255,0.7);">Approved for Live</span>
             <div id="stat-approved-count" style="font-size: var(--text-2xl); font-weight: 800; color: #81C784; font-family: var(--font-mono);">0</div>
           </div>
 
           <div class="card" style="padding: var(--space-md); background: rgba(255,255,255,0.06); border-color: rgba(255,255,255,0.15); color: #fff;">
-            <span class="text-xs text-muted" style="text-transform: uppercase;">Pending Review</span>
+            <span class="text-xs" style="text-transform: uppercase; color: rgba(255,255,255,0.7);">Pending Review</span>
             <div id="stat-pending-count" style="font-size: var(--text-2xl); font-weight: 800; color: #FFE082; font-family: var(--font-mono);">0</div>
           </div>
 
           <div class="card" style="padding: var(--space-md); background: rgba(255,255,255,0.06); border-color: rgba(255,255,255,0.15); color: #fff;">
-            <span class="text-xs text-muted" style="text-transform: uppercase;">Flagged Items</span>
-            <div id="stat-flagged-count" style="font-size: var(--text-2xl); font-weight: 800; color: #E57373; font-family: var(--font-mono);">0</div>
+            <span class="text-xs" style="text-transform: uppercase; color: rgba(255,255,255,0.7);">Rejected</span>
+            <div id="stat-rejected-count" style="font-size: var(--text-2xl); font-weight: 800; color: #E57373; font-family: var(--font-mono);">0</div>
+          </div>
+
+          <div class="card" style="padding: var(--space-md); background: rgba(255,255,255,0.06); border-color: rgba(255,255,255,0.15); color: #fff;">
+            <span class="text-xs" style="text-transform: uppercase; color: rgba(255,255,255,0.7);">Flagged Rules</span>
+            <div id="stat-flagged-count" style="font-size: var(--text-2xl); font-weight: 800; color: #FF8A80; font-family: var(--font-mono);">0</div>
           </div>
         </div>
       </div>
@@ -76,23 +126,46 @@
       <div class="container">
         <div class="flex items-center justify-between" style="flex-wrap: wrap; gap: var(--space-sm);">
           
+          <!-- Status buttons -->
           <div class="flex items-center gap-xs" style="flex-wrap: wrap;">
-            <span class="text-xs" style="font-weight: 700; color: var(--green-darkest);">Filter By:</span>
+            <span class="text-xs" style="font-weight: 700; color: var(--green-darkest);">Status:</span>
             <button type="button" class="btn btn-outline btn-sm filter-status-btn active" data-filter="all">All</button>
             <button type="button" class="btn btn-outline btn-sm filter-status-btn" data-filter="pending">Pending</button>
             <button type="button" class="btn btn-outline btn-sm filter-status-btn" data-filter="approved">Approved</button>
-            <button type="button" class="btn btn-outline btn-sm filter-status-btn" data-filter="flagged">Flagged</button>
+            <button type="button" class="btn btn-outline btn-sm filter-status-btn" data-filter="rejected">Rejected</button>
           </div>
 
-          <div style="inline-size: 280px; max-inline-size: 100%;">
+          <!-- Dropdown Filters & Search Input -->
+          <div class="flex items-center gap-xs" style="flex-wrap: wrap;">
+            <select id="review-category-filter" class="form-select form-select-sm" style="max-inline-size: 200px;">
+              <option value="all">All Categories</option>
+              <!-- Populated dynamically -->
+            </select>
+
+            <select id="review-flag-filter" class="form-select form-select-sm" style="max-inline-size: 190px;">
+              <option value="all">All Flag Types</option>
+              <option value="clean">Unflagged (Clean)</option>
+              <option value="unverified_spec">Unverified Spec</option>
+              <option value="unverified_risky_claim">Risky Claim</option>
+              <option value="seo_title">SEO Title Length</option>
+              <option value="sentence">Sentence Count</option>
+            </select>
+
             <input 
               type="search" 
               id="review-search-input" 
               class="form-control form-control-sm" 
-              placeholder="Filter by SKU, brand, name..."
+              placeholder="Search SKU, brand, name..."
+              style="inline-size: 220px;"
             >
           </div>
 
+        </div>
+
+        <!-- Keyboard navigation banner -->
+        <div class="flex items-center justify-between" style="margin-block-start: var(--space-xs); font-size: 0.75rem; color: var(--text-muted);">
+          <span>Keyboard shortcuts: <kbd>A</kbd> Approve &bull; <kbd>R</kbd> Reject &bull; <kbd>E</kbd> Edit &bull; <kbd>&uarr;/&darr;</kbd> or <kbd>J/K</kbd> Navigate cards</span>
+          <span id="filtered-items-count">Showing 0 products</span>
         </div>
       </div>
     </section>

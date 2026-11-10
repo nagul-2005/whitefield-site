@@ -8,6 +8,7 @@ import { FilterManager } from './filters.js';
 import { renderProductCard, renderEmptyState, renderActiveChips } from './render.js';
 import { debounce, escapeHtml } from './layout.js';
 import { setupImageFallback } from './utils.js';
+import { loadApprovedAiContent, mergeApprovedAiContent } from './ai-content.js';
 
 class CatalogApp {
   constructor() {
@@ -40,11 +41,11 @@ class CatalogApp {
   async init() {
     try {
       // 1. Fetch data
-      const [prodRes, catRes, brandRes, aiRes] = await Promise.all([
+      const [prodRes, catRes, brandRes] = await Promise.all([
         fetch('data/products.json'),
         fetch('data/categories.json'),
         fetch('data/brands.json'),
-        fetch('data/ai_content.json').catch(() => null)
+        loadApprovedAiContent() // Loads approved AI content via ai-content.js
       ]);
 
       if (!prodRes.ok) throw new Error('Failed to load products.json');
@@ -53,21 +54,10 @@ class CatalogApp {
       this.categories = catRes.ok ? await catRes.json() : [];
       this.brands = brandRes.ok ? await brandRes.json() : [];
 
-      // Merge AI search tags if available
-      if (aiRes && aiRes.ok) {
-        try {
-          const aiData = await aiRes.json();
-          this.products.forEach(p => {
-            if (aiData[p.sku] && aiData[p.sku].output && Array.isArray(aiData[p.sku].output.tags)) {
-              p.ai_tags = aiData[p.sku].output.tags;
-            }
-          });
-        } catch (e) {
-          // Graceful fallback if AI content not present
-        }
-      }
+      // Merge ONLY approved AI content (tags, seo_title, short desc)
+      mergeApprovedAiContent(this.products);
 
-      // 2. Build search index once
+      // 2. Build search index once (including AI tags and seo_title)
       this.indexedItems = buildSearchIndex(this.products);
 
       // 3. Initialize Filter Manager

@@ -1535,10 +1535,10 @@
       ],
       "tags": [
         "jbl",
-        "headphones",
+        "live 770nc",
+        "noise cancelling",
         "wireless",
-        "audio",
-        "sandstone"
+        "over ear"
       ]
     },
     "validation": {
@@ -5427,6 +5427,1030 @@
         "audio",
         "wireless",
         "green"
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "flags": [],
+      "status": "pending"
+    }
+  },
+  "W10219": {
+    "sku": "W10219",
+    "provider": "gemini",
+    "model": "gemini-flash-lite-latest",
+    "prompt_version": "1.0",
+    "generated_at": "2026-11-10T17:05:59.074748+00:00",
+    "source": {
+      "sku": "W10219",
+      "name": "JBL Flip 7 Portable Waterproof and Drop-Proof Bluetooth Speaker Blue",
+      "brand": "JBL",
+      "model": "JBLFLIP7BLUEAM",
+      "category": "Audio",
+      "variant": ""
+    },
+    "facts": [
+      "Colour: Blue"
+    ],
+    "output": {
+      "seo_title": "JBL Flip 7 Portable Bluetooth Speaker Blue",
+      "description": "The JBL Flip 7 portable waterproof and drop-proof Bluetooth speaker delivers reliable wireless audio performance for on-the-go commercial and retail distribution. Finished in a distinct blue colorway, this durable unit is engineered for versatile mobile listening applications.",
+      "features": [
+        "Portable wireless Bluetooth speaker design",
+        "Waterproof and drop-proof construction for enhanced durability",
+        "Finished in a vibrant blue color variant",
+        "Engineered for versatile personal and mobile audio use"
+      ],
+      "tags": [
+        "jbl",
+        "speaker",
+        "bluetooth",
+        "portable",
+        "audio"
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "flags": [],
+      "status": "pending"
+    }
+  },
+  "W10183": {
+    "sku": "W10183",
+    "provider": "gemini",
+    "model": "gemini-flash-lite-latest",
+    "prompt_version": "1.0",
+    "generated_at": "2026-11-10T17:06:12.644035+00:00",
+    "source": {
+      "sku": "W10183",
+      "name": "Fujifilm X-T50 Xc15 45mm Kit Black",
+      "brand": "Fujifilm",
+      "model": "X-T50",
+      "category": "Cameras",
+      "variant": ""
+    },
+    "facts": [
+      "Colour: Black",
+      "Bundle: Black X-T50"
+    ],
+    "output": {
+      "seo_title": "Fujifilm X-T50 Kit Black",
+      "description": "The Fujifilm X-T50 camera kit offers reliable digital imaging performance for commercial and retail applications. This black camera configuration is built to meet professional media production and content creation demands. It provides versatile functionality for modern photography workflows.",
+      "features": [
+        "Fujifilm camera model X-T50",
+        "Finished in a professional black colorway",
+        "Supplied as a complete kit bundle",
+        "Engineered for digital photography and content creation"
+      ],
+      "tags": [
+        "fujifilm",
+        "camera",
+        "digital",
+        "photography",
+        "kit"
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "flags": [],
+      "status": "pending"
+    }
+  },
+  "W10182": {
+    "sku": "W10182",
+    "provider": "gemini",
+    "model": "gemini-flash-lite-latest",
+    "prompt_version": "1.0",
+    "generated_at": "2026-11-10T17:06:30.082237+00:00",
+    "source": {
+      "sku": "W10182",
+      "name": "Fujifilm Xt30 Iii Xc13-33mm Silver",
+      "brand": "Fujifilm",
+      "model": "X-T30 III",
+      "category": "Cameras",
+      "variant": ""
+    },
+    "facts": [
+      "Colour: Silver"
+    ],
+    "output": {
+      "seo_title": "Fujifilm X-T30 III Silver Camera",
+      "description": "The Fujifilm X-T30 III camera in silver offers reliable imaging performance for professional and commercial photography applications. Designed for versatile digital capture, it delivers dependable functionality for retail and enterprise catalog deployment.",
+      "features": [
+        "Precision-engineered digital camera body finished in silver",
+        "Designed for professional imaging and commercial photography",
+        "Reliable construction suitable for enterprise retail environments",
+        "Standardized mount compatibility for interchangeable optics"
+      ],
+      "tags": [
+        "camera",
+        "fujifilm",
+        "silver",
+        "photography",
+        "electronics"
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "flags": [],
+      "status": "pending"
+    }
+  },
+  "W10155": {
+    "sku": "W10155",
+    "provider": "gemini",
+    "model": "gemini-flash-lite-latest",
+    "prompt_version": "1.0",
+    "generated_at": "2026-11-10T17:06:36.741262+00:00",
+    "source": {
+      "sku": "W10155",
+      "name": "Fortnite – Flowring Chaos Bundle + 1000 V-Bucks (PS5) PSN Key English",
+      "brand": "Sony",
+      "model": "",
+      "category": "Gaming",
+      "variant": ""
+    },
+    "facts": [
+      "Platform: PS5"
+    ],
+    "output": {
+      "seo_title": "Sony Fortnite Flowring Chaos Bundle PS5 PSN Key",
+      "description": "Enhance your gaming experience with the official Fortnite Flowring Chaos Bundle for the PS5 platform, complete with bonus digital currency. This authentic PSN key delivers instant access to curated downloadable content for regional accounts. Ideal for retail distribution and commercial gaming inventory replenishment.",
+      "features": [
+        "Compatible with the PS5 platform",
+        "Includes the Flowring Chaos Bundle and 1000 V-Bucks",
+        "Delivered as a standard PlayStation Network (PSN) digital key",
+        "English language support included"
+      ],
+      "tags": [
+        "sony",
+        "playstation",
+        "ps5",
+        "gaming",
+        "bundle"
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "flags": [],
+      "status": "pending"
+    }
+  },
+  "W10087": {
+    "sku": "W10087",
+    "provider": "gemini",
+    "model": "gemini-flash-lite-latest",
+    "prompt_version": "1.0",
+    "generated_at": "2026-11-10T17:06:55.244897+00:00",
+    "source": {
+      "sku": "W10087",
+      "name": "Braun Silk-épil 9 SkinSpa 9-080 All-in-One Wet & Dry Epilator, 4 Attachments, White",
+      "brand": "Braun",
+      "model": "SE9080",
+      "category": "Home & Personal Care",
+      "variant": ""
+    },
+    "facts": [
+      "Colour: White"
+    ],
+    "output": {
+      "seo_title": "Braun Silk-épil 9 SkinSpa 9-080 Epilator",
+      "description": "The Braun Silk-épil 9 SkinSpa 9-080 All-in-One Wet & Dry Epilator is designed for versatile personal care routines. Featuring four specialized attachments, this white grooming device delivers reliable performance for both wet and dry use.",
+      "features": [
+        "All-in-one wet and dry epilator for versatile personal care routines",
+        "Includes four specialized attachments for customized use",
+        "Engineered with a clean white finish",
+        "Suitable for both wet and dry operating conditions"
+      ],
+      "tags": [
+        "braun",
+        "epilator",
+        "personal care",
+        "grooming",
+        "skinspa"
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "flags": [],
+      "status": "pending"
+    }
+  },
+  "W10376": {
+    "sku": "W10376",
+    "provider": "gemini",
+    "model": "gemini-flash-lite-latest",
+    "prompt_version": "1.0",
+    "generated_at": "2026-11-10T17:07:13.574849+00:00",
+    "source": {
+      "sku": "W10376",
+      "name": "Remington Hair Strigtner s3500",
+      "brand": "Remington",
+      "model": "S3500",
+      "category": "Home & Personal Care",
+      "variant": ""
+    },
+    "facts": [],
+    "output": {
+      "seo_title": "Remington Hair Straightener S3500",
+      "description": "The Remington Hair Straightener S3500 is engineered for reliable daily personal grooming and hair styling. Designed with a sleek ergonomic form factor, it delivers consistent styling performance for home and professional salon environments.",
+      "features": [
+        "Precision-engineered hair straightening mechanism for smooth results",
+        "Ergonomic handle design for comfortable daily use and control",
+        "Suitable for personal grooming and professional salon applications",
+        "Compact and lightweight construction for easy storage and handling"
+      ],
+      "tags": [
+        "remington",
+        "straightener",
+        "hair care",
+        "grooming",
+        "beauty"
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "flags": [],
+      "status": "pending"
+    }
+  },
+  "W10080": {
+    "sku": "W10080",
+    "provider": "gemini",
+    "model": "gemini-flash-lite-latest",
+    "prompt_version": "1.0",
+    "generated_at": "2026-11-10T17:07:20.121716+00:00",
+    "source": {
+      "sku": "W10080",
+      "name": "BLACK+DECKER Kitchen Want",
+      "brand": "Black&Decker",
+      "model": "BCKM1012KB",
+      "category": "Home & Personal Care",
+      "variant": ""
+    },
+    "facts": [
+      "Colour: Black"
+    ],
+    "output": {
+      "seo_title": "Black&Decker Kitchen Wand BCKM1012KB",
+      "description": "The Black&Decker Kitchen Wand BCKM1012KB offers reliable performance for home and personal care needs. Finished in a versatile black color, this appliance integrates seamlessly into modern domestic environments. It is engineered to meet everyday kitchen and household operational requirements.",
+      "features": [
+        "Genuine Black&Decker kitchen and personal care appliance",
+        "Model designation BCKM1012KB for precise identification",
+        "Finished in a standard black colorway",
+        "Designed for standard domestic and residential applications",
+        "Constructed to meet rigorous quality standards"
+      ],
+      "tags": [
+        "black&decker",
+        "kitchen",
+        "wand",
+        "appliance",
+        "home"
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "flags": [],
+      "status": "pending"
+    }
+  },
+  "W10151": {
+    "sku": "W10151",
+    "provider": "gemini",
+    "model": "gemini-flash-lite-latest",
+    "prompt_version": "1.0",
+    "generated_at": "2026-11-10T17:07:26.066357+00:00",
+    "source": {
+      "sku": "W10151",
+      "name": "Eufy Smart Scale C1 Wireless Body Fat Scale – Bluetooth, 12 Core Body Measurements, Anti-Slip Top Plate, G-Shaped Sensors, Black",
+      "brand": "Eufy",
+      "model": "T9146",
+      "category": "Home & Personal Care",
+      "variant": ""
+    },
+    "facts": [
+      "Colour: Black"
+    ],
+    "output": {
+      "seo_title": "Eufy Smart Scale C1 Wireless Body Fat Scale",
+      "description": "The Eufy Smart Scale C1 delivers precise body composition metrics through advanced wireless connectivity for daily health monitoring. Designed with an anti-slip top plate and sensitive sensors, this scale integrates seamlessly into modern wellness routines. It provides comprehensive data tracking for users seeking reliable health analytics in home environments.",
+      "features": [
+        "Wireless Bluetooth connectivity for seamless data synchronization",
+        "Equipped with sensitive G-shaped sensors for enhanced accuracy",
+        "Features a stable anti-slip top plate for safe daily use",
+        "Finished in a versatile black color scheme",
+        "Designed for comprehensive personal health and wellness monitoring"
+      ],
+      "tags": [
+        "eufy",
+        "smart scale",
+        "wellness",
+        "bluetooth",
+        "health"
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "flags": [],
+      "status": "pending"
+    }
+  },
+  "W10242": {
+    "sku": "W10242",
+    "provider": "gemini",
+    "model": "gemini-flash-lite-latest",
+    "prompt_version": "1.0",
+    "generated_at": "2026-11-10T17:07:31.916983+00:00",
+    "source": {
+      "sku": "W10242",
+      "name": "Karcher SC 3 EasyFix",
+      "brand": "Karcher",
+      "model": "",
+      "category": "Home & Personal Care",
+      "variant": ""
+    },
+    "facts": [],
+    "output": {
+      "seo_title": "Karcher SC 3 EasyFix",
+      "description": "The Karcher SC 3 EasyFix steam cleaner delivers reliable and efficient cleaning performance for modern residential environments. Designed for ease of use, it provides dependable daily maintenance across various household hard surfaces. This appliance is an essential addition to professional cleaning catalogs targeting quality domestic equipment.",
+      "features": [
+        "Engineered for efficient residential steam cleaning applications",
+        "Streamlined operation designed for everyday household maintenance",
+        "Compatible with standard hard flooring and surface requirements",
+        "Constructed with durable materials for consistent reliability",
+        "Ergonomic form factor to support convenient daily handling"
+      ],
+      "tags": [
+        "karcher",
+        "steam cleaner",
+        "cleaning equipment",
+        "home care",
+        "appliances"
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "flags": [],
+      "status": "pending"
+    }
+  },
+  "W10243": {
+    "sku": "W10243",
+    "provider": "gemini",
+    "model": "gemini-flash-lite-latest",
+    "prompt_version": "1.0",
+    "generated_at": "2026-11-10T17:07:51.571128+00:00",
+    "source": {
+      "sku": "W10243",
+      "name": "Karcher SC 4 EasyFix",
+      "brand": "Karcher",
+      "model": "",
+      "category": "Home & Personal Care",
+      "variant": ""
+    },
+    "facts": [],
+    "output": {
+      "seo_title": "Karcher SC 4 EasyFix",
+      "description": "The Karcher SC 4 EasyFix is a versatile steam cleaning solution designed for efficient residential and commercial hygiene maintenance. It provides dependable cleaning performance for diverse floor surfaces without chemical reliance. Built for reliability, this equipment supports rigorous daily sanitation routines.",
+      "features": [
+        "Engineered for deep steam cleaning and sanitation of hard floor surfaces",
+        "Designed for efficient operation in residential and commercial environments",
+        "Constructed to maintain high standards of cleanliness without chemical agents",
+        "Reliable appliance built for consistent everyday maintenance tasks"
+      ],
+      "tags": [
+        "karcher",
+        "steam cleaner",
+        "cleaning",
+        "home care",
+        "equipment"
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "flags": [],
+      "status": "pending"
+    }
+  },
+  "W10254": {
+    "sku": "W10254",
+    "provider": "gemini",
+    "model": "gemini-flash-lite-latest",
+    "prompt_version": "1.0",
+    "generated_at": "2026-11-10T17:07:57.506135+00:00",
+    "source": {
+      "sku": "W10254",
+      "name": "Microsoft Windows 10 Pro",
+      "brand": "Microsoft",
+      "model": "",
+      "category": "Storage, Office & Software",
+      "variant": ""
+    },
+    "facts": [
+      "Platform: Windows"
+    ],
+    "output": {
+      "seo_title": "Microsoft Windows 10 Pro",
+      "description": "Microsoft Windows 10 Pro is a professional operating system platform designed for modern business environments and office computing needs. It provides secure system management and dependable software compatibility for workplace workstations.",
+      "features": [
+        "Professional platform engineered for business workstations",
+        "Reliable operating system for office productivity software",
+        "Designed for seamless integration into enterprise networks",
+        "Standardized desktop environment for corporate users"
+      ],
+      "tags": [
+        "microsoft",
+        "windows",
+        "software",
+        "pro",
+        "operating system"
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "flags": [],
+      "status": "pending"
+    }
+  },
+  "W10231": {
+    "sku": "W10231",
+    "provider": "gemini",
+    "model": "gemini-flash-lite-latest",
+    "prompt_version": "1.0",
+    "generated_at": "2026-11-10T17:08:09.382166+00:00",
+    "source": {
+      "sku": "W10231",
+      "name": "JBL PartyBox 310 Portable Bluetooth Party Speaker",
+      "brand": "JBL",
+      "model": "JBLPARTYBOX310",
+      "category": "Audio",
+      "variant": ""
+    },
+    "facts": [],
+    "output": {
+      "seo_title": "JBL PartyBox 310 Portable Bluetooth Party Speaker",
+      "description": "The JBL PartyBox 310 is a versatile portable Bluetooth party speaker designed to deliver powerful wireless sound for large gatherings and events. Engineered for mobile entertainment, it offers seamless device connectivity and robust audio performance for professional and commercial deployment.",
+      "features": [
+        "Portable wireless audio streaming via Bluetooth connectivity",
+        "Engineered for high-output sound reinforcement at events",
+        "Robust cabinet construction suitable for mobile entertainment setups",
+        "Integrated pairing capabilities for flexible playback configurations",
+        "Designed for both indoor and outdoor commercial applications"
+      ],
+      "tags": [
+        "jbl",
+        "speaker",
+        "audio",
+        "bluetooth",
+        "portable"
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "flags": [],
+      "status": "pending"
+    }
+  },
+  "W10250": {
+    "sku": "W10250",
+    "provider": "gemini",
+    "model": "gemini-flash-lite-latest",
+    "prompt_version": "1.0",
+    "generated_at": "2026-11-10T17:08:15.442549+00:00",
+    "source": {
+      "sku": "W10250",
+      "name": "Lexar 128GB Professional SILVER PLUS SDXC UHS-I Card",
+      "brand": "Lexar",
+      "model": "LSDSIPL128G-BNNNG",
+      "category": "Storage, Office & Software",
+      "variant": ""
+    },
+    "facts": [
+      "Storage: 128GB",
+      "Colour: Silver"
+    ],
+    "output": {
+      "seo_title": "Lexar 128GB Professional SILVER PLUS SDXC UHS-I Card",
+      "description": "The Lexar 128GB Professional SILVER PLUS SDXC UHS-I Card offers reliable data storage capacity for professional media workflows. Designed for high-performance cameras and recording devices, this silver memory card ensures secure file management. It provides ample space for demanding digital capture and daily commercial office tasks.",
+      "features": [
+        "128GB storage capacity for media and files",
+        "Professional SILVER PLUS series architecture",
+        "SDXC UHS-I memory card format",
+        "Designed for high-capacity data recording",
+        "Compatible with standard SDXC hardware"
+      ],
+      "tags": [
+        "lexar",
+        "storage",
+        "sdxc",
+        "memory",
+        "silver"
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "flags": [],
+      "status": "pending"
+    }
+  },
+  "W10251": {
+    "sku": "W10251",
+    "provider": "gemini",
+    "model": "gemini-flash-lite-latest",
+    "prompt_version": "1.0",
+    "generated_at": "2026-11-10T17:08:35.293660+00:00",
+    "source": {
+      "sku": "W10251",
+      "name": "Lexar Professional SILVER PLUS microSDXC UHS-I Card - 128GB (with SD Adapter)",
+      "brand": "Lexar",
+      "model": "LMSSIPL128G-BNANG",
+      "category": "Storage, Office & Software",
+      "variant": ""
+    },
+    "facts": [
+      "Storage: 128GB",
+      "Colour: Silver",
+      "Bundle: SD Adapter) LMSSIPL128G-BNANG"
+    ],
+    "output": {
+      "seo_title": "Lexar Professional SILVER PLUS microSDXC 128GB",
+      "description": "The Lexar Professional SILVER PLUS microSDXC UHS-I Card delivers reliable 128GB storage capacity for your digital media and computing devices. Supplied with an SD adapter, this silver storage solution is engineered for seamless data management and professional daily workflows.",
+      "features": [
+        "Generous 128GB storage capacity for professional data management",
+        "Includes an included SD adapter for enhanced device compatibility",
+        "Finished in a professional silver aesthetic",
+        "Engineered for reliable performance across digital devices",
+        "Standard microSDXC UHS-I card form factor for versatile application"
+      ],
+      "tags": [
+        "lexar",
+        "microsdxc",
+        "storage",
+        "128gb",
+        "memory"
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "flags": [],
+      "status": "pending"
+    }
+  },
+  "W10380": {
+    "sku": "W10380",
+    "provider": "gemini",
+    "model": "gemini-flash-lite-latest",
+    "prompt_version": "1.0",
+    "generated_at": "2026-11-10T17:08:57.718141+00:00",
+    "source": {
+      "sku": "W10380",
+      "name": "SanDisk Extreme PRO microSDXC UHS-I Memory Card - 128GB (with SD Adapter)",
+      "brand": "SanDisk",
+      "model": "SDSQXCY-128G-GN6MA",
+      "category": "Storage, Office & Software",
+      "variant": ""
+    },
+    "facts": [
+      "Storage: 128GB",
+      "Bundle: SD Adapter) SDSQXCY-128G-GN6MA"
+    ],
+    "output": {
+      "seo_title": "SanDisk Extreme PRO microSDXC 128GB with SD Adapter",
+      "description": "The SanDisk Extreme PRO microSDXC memory card delivers reliable high-capacity storage for professional mobile devices and cameras. This 128GB solution includes an SD adapter for seamless data transfer across multiple hardware platforms. Engineered for consistent performance in demanding commercial and enterprise environments.",
+      "features": [
+        "128GB storage capacity for extensive digital file management",
+        "Includes an SD adapter for broad device compatibility",
+        "Model SDSQXCY-128G-GN6MA enterprise-grade specification",
+        "Suitable for high-performance cameras and mobile computing",
+        "Reliable data transfer for professional workflows"
+      ],
+      "tags": [
+        "sandisk",
+        "microsd",
+        "storage",
+        "128gb",
+        "memory"
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "flags": [],
+      "status": "pending"
+    }
+  },
+  "W10381": {
+    "sku": "W10381",
+    "provider": "gemini",
+    "model": "gemini-flash-lite-latest",
+    "prompt_version": "1.0",
+    "generated_at": "2026-11-10T17:09:03.452327+00:00",
+    "source": {
+      "sku": "W10381",
+      "name": "SanDisk Extreme SDXC UHS-I Memory Card - 256GB",
+      "brand": "SanDisk",
+      "model": "SDSDXVV-256G-GNCIN",
+      "category": "Storage, Office & Software",
+      "variant": ""
+    },
+    "facts": [
+      "Storage: 256GB"
+    ],
+    "output": {
+      "seo_title": "SanDisk Extreme SDXC UHS-I Memory Card 256GB",
+      "description": "The SanDisk Extreme SDXC UHS-I Memory Card provides reliable 256GB storage capacity for professional cameras and recording devices. Designed for seamless data management, this memory card ensures efficient file storage and transfer for commercial workflows. Ideal for demanding media environments requiring high-capacity data retention.",
+      "features": [
+        "Equipped with 256GB of reliable storage capacity",
+        "Compatible with standard SDXC UHS-I host devices",
+        "Engineered for dependable media capture and file transfer",
+        "Suitable for professional office and digital storage workflows",
+        "Durable physical construction designed for everyday use"
+      ],
+      "tags": [
+        "sandisk",
+        "storage",
+        "memory card",
+        "sdxc",
+        "256gb"
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "flags": [],
+      "status": "pending"
+    }
+  },
+  "W10415": {
+    "sku": "W10415",
+    "provider": "gemini",
+    "model": "gemini-flash-lite-latest",
+    "prompt_version": "1.0",
+    "generated_at": "2026-11-10T17:09:10.672154+00:00",
+    "source": {
+      "sku": "W10415",
+      "name": "Sony SF-E Series UHS-II SDXC Memory Card - 64GB",
+      "brand": "Sony",
+      "model": "SF-E64/T",
+      "category": "Storage, Office & Software",
+      "variant": ""
+    },
+    "facts": [
+      "Storage: 64GB"
+    ],
+    "output": {
+      "seo_title": "Sony SF-E Series 64GB UHS-II SDXC Memory Card",
+      "description": "The Sony SF-E Series UHS-II SDXC Memory Card delivers reliable 64GB capacity for professional digital workflows. Engineered for secure data storage and efficient file transfers in compatible devices.",
+      "features": [
+        "Equipped with 64GB of dependable storage capacity",
+        "Designed for secure data recording and storage",
+        "Compatible with standard SDXC recording equipment",
+        "Suitable for professional media and office environments"
+      ],
+      "tags": [
+        "sony",
+        "memory",
+        "storage",
+        "sdxc",
+        "card"
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "flags": [],
+      "status": "pending"
+    }
+  },
+  "W10022": {
+    "sku": "W10022",
+    "provider": "gemini",
+    "model": "gemini-flash-lite-latest",
+    "prompt_version": "1.0",
+    "generated_at": "2026-11-10T17:09:16.639487+00:00",
+    "source": {
+      "sku": "W10022",
+      "name": "Apple iPad Pro M4 13 In Wi-Fi 1tb Space Black",
+      "brand": "Apple",
+      "model": "MVX63AB/A",
+      "category": "Mobiles & Tablets",
+      "variant": "Space Black"
+    },
+    "facts": [
+      "Chip: M4",
+      "Storage: 1TB",
+      "Screen Size: 13-inch",
+      "Colour: Space Black"
+    ],
+    "output": {
+      "seo_title": "Apple iPad Pro M4 13-inch 1TB Space Black",
+      "description": "The Apple iPad Pro features a 13-inch display powered by the advanced M4 chip and 1TB of storage capacity. Finished in space black, this device is engineered for professional mobile workflows and demanding computational tasks. It delivers high-performance productivity and media consumption for enterprise environments.",
+      "features": [
+        "Powered by the advanced M4 chip for high-efficiency enterprise computing",
+        "Spacious 13-inch display format optimized for professional productivity",
+        "Generous 1TB internal storage capacity for extensive data management",
+        "Sleek Space Black finish tailored for modern business aesthetics",
+        "Designed for seamless integration into mobile professional workflows"
+      ],
+      "tags": [
+        "ipad",
+        "apple",
+        "tablet",
+        "m4",
+        "space black"
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "flags": [],
+      "status": "pending"
+    }
+  },
+  "W10024": {
+    "sku": "W10024",
+    "provider": "gemini",
+    "model": "gemini-flash-lite-latest",
+    "prompt_version": "1.0",
+    "generated_at": "2026-11-10T17:10:18.614197+00:00",
+    "source": {
+      "sku": "W10024",
+      "name": "Apple iPad Pro M4 13 In Wi-Fi 1tb Silver",
+      "brand": "Apple",
+      "model": "MVX73AB/A",
+      "category": "Mobiles & Tablets",
+      "variant": ""
+    },
+    "facts": [
+      "Chip: M4",
+      "Storage: 1TB",
+      "Screen Size: 13-inch",
+      "Colour: Silver"
+    ],
+    "output": {
+      "seo_title": "Apple iPad Pro M4 13-inch Wi-Fi 1TB Silver",
+      "description": "The Apple iPad Pro features a 13-inch display powered by the advanced M4 chip and 1TB of storage capacity. Designed in a silver finish, this tablet delivers professional performance for mobile enterprise environments. It serves as a versatile computing solution for commercial deployments and high-demand professional applications.",
+      "features": [
+        "Powered by the advanced M4 processor for exceptional professional performance",
+        "Generous 1TB internal storage capacity for extensive data management",
+        "Spacious 13-inch display format for enhanced productivity and viewing",
+        "Finished in a professional silver colorway suitable for business settings",
+        "Engineered for seamless integration into modern mobile enterprise workflows"
+      ],
+      "tags": [
+        "apple",
+        "ipad",
+        "tablet",
+        "m4",
+        "silver"
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "flags": [],
+      "status": "pending"
+    }
+  },
+  "W10026": {
+    "sku": "W10026",
+    "provider": "gemini",
+    "model": "gemini-flash-lite-latest",
+    "prompt_version": "1.0",
+    "generated_at": "2026-11-10T17:10:24.757902+00:00",
+    "source": {
+      "sku": "W10026",
+      "name": "Apple iPad Pro M4 13 In Wi-Fi 512 Silver",
+      "brand": "Apple",
+      "model": "MVX53AB/A",
+      "category": "Mobiles & Tablets",
+      "variant": ""
+    },
+    "facts": [
+      "Chip: M4",
+      "Screen Size: 13-inch",
+      "Colour: Silver"
+    ],
+    "output": {
+      "seo_title": "Apple iPad Pro M4 13 In Wi-Fi 512 Silver",
+      "description": "Experience exceptional performance with the Apple iPad Pro M4 13-inch in silver, featuring advanced M4 processing power. This device offers a expansive 13-inch display suited for demanding professional tasks and immersive media consumption. Designed for reliable mobile productivity, it integrates seamlessly into modern enterprise and retail workflows.",
+      "features": [
+        "Powered by the advanced M4 chip for superior processing capabilities",
+        "Expansive 13-inch display providing high visual workspace efficiency",
+        "Finished in a professional silver colorway",
+        "Equipped with Wi-Fi connectivity for stable network access",
+        "Engineered for high-demand professional and mobile computing environments"
+      ],
+      "tags": [
+        "apple",
+        "ipad",
+        "tablet",
+        "m4",
+        "silver"
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "flags": [],
+      "status": "pending"
+    }
+  },
+  "W10205": {
+    "sku": "W10205",
+    "provider": "gemini",
+    "model": "gemini-flash-lite-latest",
+    "prompt_version": "1.0",
+    "generated_at": "2026-11-10T17:10:31.519743+00:00",
+    "source": {
+      "sku": "W10205",
+      "name": "Insta360 Luna Ultra 8K Dual-Lens Gimbal Camera Creator Bundle (Cosmic Black)",
+      "brand": "Insta360",
+      "model": "",
+      "category": "Cameras",
+      "variant": "Cosmic Black"
+    },
+    "facts": [
+      "Colour: Black"
+    ],
+    "output": {
+      "seo_title": "Insta360 Luna Ultra 8K Creator Bundle Black",
+      "description": "The Insta360 Luna Ultra 8K Dual-Lens Gimbal Camera Creator Bundle delivers professional-grade imaging capabilities for advanced content production workflows. Designed for media creators and enterprise visual documentation, this comprehensive kit ensures superior stabilization and high-resolution output. The sophisticated black finish provides a professional aesthetic suited for commercial studio and field environments.",
+      "features": [
+        "Equipped with a dual-lens optical configuration for immersive visual capture",
+        "Integrated gimbal stabilization system designed for smooth motion tracking",
+        "Comprehensive creator bundle tailored for professional media production workflows",
+        "Finished in a professional cosmic black colorway for commercial use",
+        "Engineered to meet the demands of advanced content creators and videographers"
+      ],
+      "tags": [
+        "camera",
+        "insta360",
+        "creator",
+        "gimbal",
+        "video"
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "flags": [],
+      "status": "pending"
+    }
+  },
+  "W10206": {
+    "sku": "W10206",
+    "provider": "gemini",
+    "model": "gemini-flash-lite-latest",
+    "prompt_version": "1.0",
+    "generated_at": "2026-11-10T17:10:42.127761+00:00",
+    "source": {
+      "sku": "W10206",
+      "name": "Insta360 Luna Ultra Standard Bundle – 8K Dual Leica Gimbal Camera, 1\" Sensor, Detachable 2\" OLED Touchscreen, Cosmic Black",
+      "brand": "Insta360",
+      "model": "CINSABTA",
+      "category": "Cameras",
+      "variant": ""
+    },
+    "facts": [
+      "Screen Size: 1-inch",
+      "Colour: Black"
+    ],
+    "output": {
+      "seo_title": "Insta360 Luna Ultra Standard Bundle",
+      "description": "The Insta360 Luna Ultra Standard Bundle delivers advanced imaging performance for professional content creators and commercial studios. This sophisticated camera system features an integrated 1-inch screen design and comes in a sleek black finish suitable for demanding visual applications.",
+      "features": [
+        "Equipped with a 1-inch screen format for clear operational visibility",
+        "Finished in a professional black colorway for modern studio environments",
+        "Engineered for versatile content creation and professional media production",
+        "Includes standard bundle configuration components for immediate deployment",
+        "Designed for seamless integration into existing digital imaging workflows"
+      ],
+      "tags": [
+        "insta360",
+        "camera",
+        "luna",
+        "photography",
+        "video"
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "flags": [],
+      "status": "pending"
+    }
+  },
+  "W10236": {
+    "sku": "W10236",
+    "provider": "gemini",
+    "model": "gemini-flash-lite-latest",
+    "prompt_version": "1.0",
+    "generated_at": "2026-11-10T17:10:48.104079+00:00",
+    "source": {
+      "sku": "W10236",
+      "name": "JBL Tune 530BT Wireless Over-Ear Headphones - Blue",
+      "brand": "JBL",
+      "model": "",
+      "category": "Audio",
+      "variant": "Blue"
+    },
+    "facts": [
+      "Colour: Blue"
+    ],
+    "output": {
+      "seo_title": "JBL Tune 530BT Wireless Over-Ear Headphones - Blue",
+      "description": "The JBL Tune 530BT Wireless Over-Ear Headphones in blue deliver reliable personal audio playback for daily commercial and mobile use. Designed for comfortable wear, these wireless headphones integrate seamlessly into professional inventory catalogs and retail selections.",
+      "features": [
+        "Wireless over-ear headphone design for cable-free listening",
+        "Finished in a distinct blue color variant",
+        "Engineered for everyday audio streaming and personal use",
+        "Comfortable over-ear form factor for extended wear sessions",
+        "Compatible with standard Bluetooth-enabled mobile and computing devices"
+      ],
+      "tags": [
+        "jbl",
+        "headphones",
+        "wireless",
+        "audio",
+        "blue"
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "flags": [],
+      "status": "pending"
+    }
+  },
+  "W10383": {
+    "sku": "W10383",
+    "provider": "gemini",
+    "model": "gemini-flash-lite-latest",
+    "prompt_version": "1.0",
+    "generated_at": "2026-11-10T17:10:54.081092+00:00",
+    "source": {
+      "sku": "W10383",
+      "name": "Silhouettes New York Sky Sunglasses Green",
+      "brand": "Silhouettes",
+      "model": "",
+      "category": "Wearables",
+      "variant": ""
+    },
+    "facts": [
+      "Colour: Green"
+    ],
+    "output": {
+      "seo_title": "Silhouettes New York Sky Sunglasses Green",
+      "description": "Discover the Silhouettes New York Sky Sunglasses featuring a distinct green colour finish. Designed for stylish everyday wear and reliable sun protection in commercial retail markets.",
+      "features": [
+        "Styled with a sophisticated green colour scheme",
+        "Engineered for daily comfort and durable wear",
+        "Suitable for retail and commercial distribution",
+        "Classic frame construction designed for modern fashion"
+      ],
+      "tags": [
+        "sunglasses",
+        "silhouettes",
+        "wearables",
+        "fashion",
+        "green"
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "flags": [],
+      "status": "pending"
+    }
+  },
+  "W10023": {
+    "sku": "W10023",
+    "provider": "gemini",
+    "model": "gemini-flash-lite-latest",
+    "prompt_version": "1.0",
+    "generated_at": "2026-11-10T17:19:23.766953+00:00",
+    "source": {
+      "sku": "W10023",
+      "name": "Apple iPad Pro M4 13 In Wi-Fi 1tb Nano Space Black",
+      "brand": "Apple",
+      "model": "MWRF3AB/A",
+      "category": "Mobiles & Tablets",
+      "variant": "Space Black"
+    },
+    "facts": [
+      "Chip: M4",
+      "Storage: 1TB",
+      "Screen Size: 13-inch",
+      "Colour: Space Black"
+    ],
+    "output": {
+      "seo_title": "Apple iPad Pro M4 13-inch 1TB Space Black",
+      "description": "Discover the Apple iPad Pro featuring the powerful M4 chip and a spacious 13-inch display in a sleek Space Black finish. This 1TB model delivers exceptional performance and expansive storage capacity for demanding professional workflows and daily mobile productivity. Designed for seamless enterprise deployment and advanced commercial applications.",
+      "features": [
+        "Equipped with the high-performance M4 processor for advanced computational tasks",
+        "Expansive 13-inch display size providing a large workspace for multimedia and documents",
+        "Generous 1TB internal storage capacity for extensive files and applications",
+        "Finished in professional Space Black for a sophisticated aesthetic",
+        "Engineered for reliability in modern mobile and tablet deployments"
+      ],
+      "tags": [
+        "apple",
+        "ipad",
+        "tablet",
+        "m4",
+        "space black"
       ]
     },
     "validation": {

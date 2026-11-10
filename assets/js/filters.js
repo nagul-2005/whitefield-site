@@ -3,7 +3,7 @@
  * Whitefield Trading Co. L.L.C.
  */
 
-import { matchesSearch } from './search.js';
+import { matchesSearch, getSearchScore } from './search.js';
 
 export class FilterManager {
   constructor(categories = [], onStateChange = () => {}) {
@@ -117,13 +117,24 @@ export class FilterManager {
 
         return true;
       })
-      .map(item => item.product)
-      .sort((a, b) => {
+      .sort((itemA, itemB) => {
+        // If query is present, rank name/model/SKU matches above tag matches
+        if (this.state.query) {
+          const scoreA = getSearchScore(itemA, this.state.query);
+          const scoreB = getSearchScore(itemB, this.state.query);
+          if (scoreB !== scoreA) {
+            return scoreB - scoreA;
+          }
+        }
+
+        const a = itemA.product;
+        const b = itemB.product;
         if (this.state.sort === 'za') {
           return b.name.localeCompare(a.name);
         }
         return a.name.localeCompare(b.name);
-      });
+      })
+      .map(item => item.product);
   }
 
   /**
