@@ -4,19 +4,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
-  <title>Contact &amp; Location | Whitefield Trading Co. L.L.C.</title>
-  <meta name="description" content="Contact Whitefield Trading Co. L.L.C. in Freej Al Murar, Deira, Dubai. Enquire via WhatsApp or email for product quotations and orders.">
+  <title>Contact &amp; Quotations | Whitefield Trading Co. L.L.C. - Deira, Dubai</title>
+  <meta name="description" content="Contact Whitefield Trading Co. L.L.C. in Deira, Dubai. Request official wholesale price quotes, check ready inventory, or chat on WhatsApp.">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/logo/favicon-32.png">
   <link rel="icon" type="image/png" sizes="64x64" href="assets/logo/favicon-64.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/logo/apple-touch-icon.png">
-  <meta property="og:title" content="Contact &amp; Location | Whitefield Trading Co. L.L.C.">
-  <meta property="og:description" content="Contact Whitefield Trading Co. L.L.C. in Freej Al Murar, Deira, Dubai. Enquire via WhatsApp or email.">
+  <meta property="og:title" content="Contact &amp; Quotations | Whitefield Trading Co. L.L.C. - Deira, Dubai">
+  <meta property="og:description" content="Request official wholesale price quotes, check ready UAE warehouse inventory, or chat on WhatsApp with Whitefield Trading in Deira, Dubai.">
   <meta property="og:image" content="assets/logo/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:type" content="website">
   <link rel="stylesheet" href="assets/css/main.css">
   <script type="module" src="assets/js/layout.js"></script>
+  <script type="module" src="assets/js/contact.js"></script>
 </head>
 <body>
   <!-- Skip to main content for accessibility -->
@@ -27,72 +28,265 @@
 
   <!-- Main Content Area -->
   <main id="main-content">
-    <section class="section section-dark">
-      <div class="container text-center">
-        <span class="eyebrow">Get in Touch</span>
-        <h1>Contact &amp; Location</h1>
-        <p class="text-muted" style="max-inline-size: 600px; margin-inline: auto;">
-          Connect directly with our team in Deira, Dubai for trade quotations, product availability, and partnership inquiries.
+
+    <!-- Hero Banner -->
+    <section class="hero-section text-center" aria-labelledby="contact-hero-title">
+      <div class="container hero-content">
+        <div class="hero-eyebrow">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          Direct Trading Desk
+        </div>
+        <h1 id="contact-hero-title" class="hero-title">Contact Us &amp; Request a Quote</h1>
+        <p class="hero-subheading">
+          Get in touch with our Deira trading team for immediate wholesale price quotes, real-time stock availability, and commercial trade terms.
         </p>
       </div>
     </section>
 
-    <section class="section">
+    <!-- Main Contact & Quotation Form Section -->
+    <section class="section" aria-labelledby="enquiry-form-heading">
       <div class="container">
-        <div class="grid grid-2 gap-lg">
-          <!-- Contact Details Card -->
+        <div class="grid grid-2 gap-xl items-start">
+
+          <!-- Left Column: Quotation Form -->
           <div class="card" style="padding: var(--space-xl);">
-            <span class="badge badge-gold" style="margin-block-end: var(--space-xs);">Direct Contact</span>
-            <h2>Office &amp; Store Location</h2>
-            <div style="margin-block: var(--space-md); display: flex; flex-direction: column; gap: var(--space-md);">
-              <div>
-                <strong style="color: var(--green);">Physical Address:</strong>
-                <p class="text-muted">Al Tannak Building 185, Shop No. 1, Freej Al Murar, Deira, Dubai, UAE</p>
+            <div style="margin-block-end: var(--space-md);">
+              <span class="badge badge-gold" style="margin-block-end: var(--space-xs);">Fast Response</span>
+              <h2 id="enquiry-form-heading" class="section-title" style="margin-block-end: var(--space-2xs);">Quotation Request</h2>
+              <p class="text-muted" style="font-size: var(--text-sm); margin: 0;">
+                Fill out the details below. Our team reviews inquiries continuously during showroom hours.
+              </p>
+            </div>
+
+            <!-- Dynamic Form Status Box (Success / Fallback / Error) -->
+            <div id="form-status-box" class="form-status-box" role="status" aria-live="polite"></div>
+
+            <form id="quotation-form" novalidate>
+              
+              <!-- Honeypot field against spam bots (hidden visually and from screen readers) -->
+              <div class="visually-hidden" aria-hidden="true">
+                <label for="form-botcheck">Do not fill this field</label>
+                <input type="text" id="form-botcheck" name="_gotcha" tabindex="-1" autocomplete="off">
               </div>
-              <div>
-                <strong style="color: var(--green);">Email:</strong>
-                <p><a href="mailto:shemeer@whitefieldtrading.com" class="text-gold" style="font-weight: 600;">shemeer@whitefieldtrading.com</a></p>
+
+              <!-- Full Name -->
+              <div class="form-group">
+                <label for="form-name" class="form-label">
+                  Full Name / Company <span class="text-gold" aria-hidden="true">*</span>
+                </label>
+                <input 
+                  type="text" 
+                  id="form-name" 
+                  name="name" 
+                  class="form-control" 
+                  placeholder="e.g. Ahmed Al Mansoori / Dubai Retail Ltd." 
+                  autocomplete="name" 
+                  required
+                  aria-describedby="form-name-error"
+                >
+                <span id="form-name-error" class="form-error-msg" role="alert"></span>
               </div>
-              <div>
-                <strong style="color: var(--green);">Phone:</strong>
-                <p class="text-muted">+971 4 000 0000</p>
+
+              <!-- Contact Phone & Email Grid -->
+              <div class="grid grid-2 gap-sm" style="margin-block-end: var(--space-md);">
+                <div class="form-group" style="margin-block-end: 0;">
+                  <label for="form-phone" class="form-label">
+                    Phone / Mobile <span class="text-gold" aria-hidden="true">*</span>
+                  </label>
+                  <input 
+                    type="tel" 
+                    id="form-phone" 
+                    name="phone" 
+                    class="form-control" 
+                    placeholder="+971 50 123 4567" 
+                    autocomplete="tel" 
+                    required
+                    aria-describedby="form-phone-error"
+                  >
+                  <span id="form-phone-error" class="form-error-msg" role="alert"></span>
+                </div>
+
+                <div class="form-group" style="margin-block-end: 0;">
+                  <label for="form-email" class="form-label">
+                    Email Address <span class="text-gold" aria-hidden="true">*</span>
+                  </label>
+                  <input 
+                    type="email" 
+                    id="form-email" 
+                    name="email" 
+                    class="form-control" 
+                    placeholder="buyer@example.com" 
+                    autocomplete="email" 
+                    required
+                    aria-describedby="form-email-error"
+                  >
+                  <span id="form-email-error" class="form-error-msg" role="alert"></span>
+                </div>
               </div>
-              <div>
-                <strong style="color: var(--green);">Instant WhatsApp Enquiry:</strong>
-                <p class="text-muted">Direct communication channel for trade orders and quotes.</p>
-                <div style="margin-block-start: var(--space-xs);">
-                  <a href="https://wa.me/971500000000" class="btn btn-whatsapp" target="_blank" rel="noopener noreferrer">
-                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.93 11.93 0 0012.04 0C5.43 0 .07 5.37.07 11.98c0 2.11.55 4.17 1.6 5.99L0 24l6.21-1.63a11.94 11.94 0 005.83 1.51h.01c6.61 0 11.97-5.37 11.97-11.98 0-3.2-.12-6.22-3.5-8.42zm-8.48 18.36h-.01a9.92 9.92 0 01-5.06-1.39l-.36-.21-3.76.99 1-3.66-.23-.38a9.94 9.94 0 01-1.52-5.21c0-5.48 4.46-9.94 9.95-9.94 2.66 0 5.15 1.03 7.03 2.91 1.87 1.88 2.9 4.38 2.9 7.03 0 5.48-4.46 9.94-9.94 9.94zm5.45-7.44c-.3-.15-1.77-.87-2.04-.97-.28-.1-.48-.15-.68.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.52-.08-.15-.68-1.64-.93-2.25-.25-.59-.5-.51-.68-.52h-.58c-.2 0-.52.07-.8.38-.27.3-1.05 1.03-1.05 2.51s1.08 2.91 1.23 3.11c.15.2 2.12 3.24 5.14 4.54.72.31 1.28.5 1.72.64.72.23 1.38.2 1.9.12.58-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35z"/></svg>
-                    Start WhatsApp Chat
-                  </a>
+
+              <!-- Product with Datalist Suggestions -->
+              <div class="form-group">
+                <label for="form-product" class="form-label">
+                  Product / SKU
+                </label>
+                <input 
+                  type="text" 
+                  id="form-product" 
+                  name="product" 
+                  class="form-control" 
+                  list="product-suggestions" 
+                  placeholder="Start typing brand, model name, or SKU..."
+                  autocomplete="off"
+                >
+                <datalist id="product-suggestions">
+                  <!-- Populated dynamically by contact.js from products.json -->
+                </datalist>
+                <span class="form-hint">Select from our 157 catalog items or type a custom inquiry.</span>
+              </div>
+
+              <!-- Quantity Field -->
+              <div class="form-group">
+                <label for="form-quantity" class="form-label">
+                  Quantity Required <span class="text-gold" aria-hidden="true">*</span>
+                </label>
+                <input 
+                  type="number" 
+                  id="form-quantity" 
+                  name="quantity" 
+                  class="form-control" 
+                  min="1" 
+                  value="1" 
+                  required
+                  aria-describedby="form-quantity-error"
+                >
+                <span id="form-quantity-error" class="form-error-msg" role="alert"></span>
+              </div>
+
+              <!-- Message / Special Requirements -->
+              <div class="form-group">
+                <label for="form-message" class="form-label">
+                  Message / Special Requirements
+                </label>
+                <textarea 
+                  id="form-message" 
+                  name="message" 
+                  class="form-textarea" 
+                  rows="4" 
+                  placeholder="Mention delivery timeline, export destination, or specific warranty requirements..."
+                ></textarea>
+              </div>
+
+              <!-- Submit Button -->
+              <button type="submit" id="form-submit-btn" class="btn btn-primary btn-block btn-lg">
+                Send Quotation Request
+              </button>
+            </form>
+          </div>
+
+          <!-- Right Column: Direct Contact & Showroom Details -->
+          <div style="display: flex; flex-direction: column; gap: var(--space-lg);">
+            
+            <!-- Quick Connect Card -->
+            <div class="card" style="padding: var(--space-xl);">
+              <span class="badge badge-green" style="margin-block-end: var(--space-xs);">Instant Access</span>
+              <h2 class="section-title" style="font-size: var(--text-xl); margin-block-end: var(--space-sm);">Connect Directly</h2>
+              <p class="text-muted" style="font-size: var(--text-sm); margin-block-end: var(--space-md);">
+                Prefer real-time chat or voice communication? Our sales coordinators in Deira are ready to assist.
+              </p>
+
+              <div class="flex flex-col gap-sm">
+                <!-- WhatsApp CTA -->
+                <a href="https://wa.me/971500000000" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp contact-wa-link btn-lg">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.93 11.93 0 0012.04 0C5.43 0 .07 5.37.07 11.98c0 2.11.55 4.17 1.6 5.99L0 24l6.21-1.63a11.94 11.94 0 005.83 1.51h.01c6.61 0 11.97-5.37 11.97-11.98 0-3.2-.12-6.22-3.5-8.42zm-8.48 18.36h-.01a9.92 9.92 0 01-5.06-1.39l-.36-.21-3.76.99 1-3.66-.23-.38a9.94 9.94 0 01-1.52-5.21c0-5.48 4.46-9.94 9.95-9.94 2.66 0 5.15 1.03 7.03 2.91 1.87 1.88 2.9 4.38 2.9 7.03 0 5.48-4.46 9.94-9.94 9.94zm5.45-7.44c-.3-.15-1.77-.87-2.04-.97-.28-.1-.48-.15-.68.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.52-.08-.15-.68-1.64-.93-2.25-.25-.59-.5-.51-.68-.52h-.58c-.2 0-.52.07-.8.38-.27.3-1.05 1.03-1.05 2.51s1.08 2.91 1.23 3.11c.15.2 2.12 3.24 5.14 4.54.72.31 1.28.5 1.72.64.72.23 1.38.2 1.9.12.58-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35z"/></svg>
+                  Chat on WhatsApp
+                </a>
+
+                <!-- Phone Link -->
+                <a href="tel:+9714000000" class="btn btn-outline contact-phone-link">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                  +971 4 000 0000
+                </a>
+
+                <!-- Email Link -->
+                <a href="mailto:shemeer@whitefieldtrading.com" class="btn btn-outline contact-email-link">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                  shemeer@whitefieldtrading.com
+                </a>
+              </div>
+            </div>
+
+            <!-- Showroom & Hours Card -->
+            <div class="card" style="padding: var(--space-xl);">
+              <span class="badge badge-outline" style="margin-block-end: var(--space-xs);">Showroom &amp; Office</span>
+              <h2 class="section-title" style="font-size: var(--text-xl); margin-block-end: var(--space-sm);">Physical Address</h2>
+              
+              <div class="location-details-list" style="margin-block-start: 0;">
+                <div class="location-detail-item">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="location-icon" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                  <div>
+                    <strong>Location:</strong>
+                    <p class="text-muted" style="margin: 0;">
+                      Al Tannak Building 185, Shop No. 1, Freej Al Murar, Deira, Dubai, UAE
+                    </p>
+                  </div>
+                </div>
+
+                <div class="location-detail-item">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="location-icon" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                  <div>
+                    <strong>Showroom &amp; Warehouse Hours:</strong>
+                    <!-- [CONFIRM: Exact showroom and sales desk working hours] -->
+                    <p class="text-muted" style="margin: 0;">
+                      Saturday &ndash; Thursday: 9:00 AM &ndash; 8:00 PM<br>
+                      Friday: Closed
+                    </p>
+                  </div>
                 </div>
               </div>
             </div>
+
           </div>
 
-          <!-- Lead Form -->
-          <div class="card" style="padding: var(--space-xl);">
-            <span class="badge badge-green" style="margin-block-end: var(--space-xs);">Send a Message</span>
-            <h2>General Quotation Request</h2>
-            <form style="margin-block-start: var(--space-md);" onsubmit="event.preventDefault(); alert('Thank you! Your enquiry has been received.');">
-              <div class="form-group">
-                <label for="contact-name" class="form-label">Full Name</label>
-                <input id="contact-name" type="text" class="form-control" placeholder="Your name or company" required>
-              </div>
-              <div class="form-group">
-                <label for="contact-email" class="form-label">Email Address</label>
-                <input id="contact-email" type="email" class="form-control" placeholder="name@example.com" required>
-              </div>
-              <div class="form-group">
-                <label for="contact-message" class="form-label">Message or Products Needed</label>
-                <textarea id="contact-message" class="form-textarea" placeholder="List the brands, models, or product quantities you are inquiring about..." required></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary btn-block">Send Enquiry</button>
-            </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Embedded Google Map Section -->
+    <section id="map" class="section section-subtle" aria-labelledby="map-heading">
+      <div class="container">
+        <div class="text-center" style="margin-block-end: var(--space-lg);">
+          <span class="eyebrow">Interactive Location</span>
+          <h2 id="map-heading" class="section-title">Find Us in Deira, Dubai</h2>
+          <p class="text-muted" style="max-inline-size: 600px; margin-inline: auto;">
+            Conveniently situated in Freej Al Murar near primary transit routes and Dubai electronics market centers.
+          </p>
+        </div>
+
+        <div class="map-card">
+          <div class="map-embed-wrap">
+            <iframe 
+              src="https://maps.google.com/maps?q=Al+Tannak+Building+185,+Freej+Al+Murar,+Deira,+Dubai,+UAE&amp;t=&amp;z=15&amp;ie=UTF8&amp;iwloc=&amp;output=embed" 
+              loading="lazy" 
+              title="Whitefield Trading Co. L.L.C. Location Map - Al Tannak Building, Deira, Dubai" 
+              allowfullscreen
+            ></iframe>
+          </div>
+          <div class="map-card-footer">
+            <span><strong>Al Tannak Building 185, Shop No. 1</strong> &bull; Freej Al Murar, Deira, Dubai, UAE</span>
+            <a 
+              href="https://maps.google.com/?q=Al+Tannak+Building+185,+Freej+Al+Murar,+Deira,+Dubai,+UAE" 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              class="map-fallback-link text-gold"
+              style="font-weight: 600;"
+            >
+              Open in Google Maps &UpperRightArrow;
+            </a>
           </div>
         </div>
       </div>
     </section>
+
   </main>
 
   <!-- Injected Footer -->

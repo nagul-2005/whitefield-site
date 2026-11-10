@@ -2438,3 +2438,259 @@ body.menu-open {
   margin: 0;
 }
 
+/* ==========================================================================
+   About & Contact Pages Specific Styles (Part 8)
+   ========================================================================== */
+
+/* Arabic Logo Brand Accent */
+.arabic-brand-accent-wrap {
+  margin-block-start: var(--space-md);
+  display: flex;
+  justify-content: center;
+}
+
+.arabic-logo-accent {
+  max-inline-size: 280px;
+  block-size: auto;
+  filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.2));
+  opacity: 0.95;
+}
+
+/* About Story Card */
+.about-story-card {
+  background-color: var(--surface-card);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl);
+  box-shadow: var(--shadow-sm);
+  max-inline-size: 880px;
+  margin-inline: auto;
+}
+
+.about-story-header {
+  margin-block-end: var(--space-md);
+}
+
+.about-story-body {
+  font-size: var(--text-base);
+  line-height: var(--leading-relaxed);
+  color: var(--text-main);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+/* What We Do Cards */
+.what-we-do-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.what-icon-wrap {
+  inline-size: 52px;
+  block-size: 52px;
+  border-radius: var(--radius-sm);
+  background-color: var(--green-subtle);
+  color: var(--green);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-block-end: var(--space-sm);
+}
+
+.what-title {
+  font-size: var(--text-lg);
+  font-weight: 700;
+  color: var(--green-darkest);
+  margin-block-end: var(--space-xs);
+}
+
+/* About Brands Grid */
+.about-brands-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-xs);
+}
+
+@media (min-width: 640px) {
+  .about-brands-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-sm);
+  }
+}
+
+@media (min-width: 1024px) {
+  .about-brands-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--space-sm);
+  }
+}
+
+.about-brand-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1rem;
+  background-color: var(--surface-card);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+  transition: all var(--transition-fast);
+}
+
+.about-brand-card:hover {
+  border-color: var(--gold);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-sm);
+}
+
+.about-brand-name {
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--green-darkest);
+}
+
+/* Location Details Card */
+.about-location-card {
+  background-color: var(--surface-card);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl);
+  max-inline-size: 880px;
+  margin-inline: auto;
+}
+
+.location-details-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  margin-block-start: var(--space-md);
+}
+
+.location-detail-item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-sm);
+  font-size: var(--text-sm);
+}
+
+.location-icon {
+  color: var(--green);
+  flex-shrink: 0;
+  margin-block-start: 2px;
+}
+
+/* Form Validation & State Feedback */
+.form-control.is-invalid,
+.form-textarea.is-invalid {
+  border-color: #D32F2F !important;
+  background-color: #FFF9F9;
+}
+
+.form-control.is-invalid:focus,
+.form-textarea.is-invalid:focus {
+  outline-color: #FFCDD2 !important;
+}
+
+.form-error-msg {
+  font-size: var(--text-xs);
+  color: #D32F2F;
+  font-weight: 600;
+  margin-block-start: 4px;
+  display: none;
+}
+
+.form-error-msg.visible {
+  display: block;
+}
+
+.form-status-box {
+  border-radius: var(--radius-md);
+  padding: var(--space-md);
+  margin-block-end: var(--space-lg);
+  display: none;
+}
+
+.form-status-box.visible {
+  display: block;
+}
+
+.status-success {
+  background-color: #E8F5E9;
+  border: 1px solid #A5D6A7;
+  color: #1B5E20;
+}
+
+.status-fallback {
+  background-color: #FFF8E1;
+  border: 1px solid #FFE082;
+  color: #5D4037;
+}
+
+.status-error {
+  background-color: #FFEBEE;
+  border: 1px solid #FFCDD2;
+  color: #B71C1C;
+}
+
+.status-title {
+  font-size: var(--text-base);
+  font-weight: 700;
+  margin-block-end: var(--space-2xs);
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+.status-desc {
+  font-size: var(--text-sm);
+  line-height: var(--leading-normal);
+  margin-block-end: var(--space-sm);
+}
+
+.status-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+  margin-block-start: var(--space-sm);
+}
+
+/* Embedded Map Container */
+.map-card {
+  background-color: var(--surface-card);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.map-embed-wrap {
+  position: relative;
+  inline-size: 100%;
+  aspect-ratio: 16 / 9;
+  min-block-size: 320px;
+  background-color: var(--surface-subtle);
+}
+
+.map-embed-wrap iframe {
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+  border: 0;
+}
+
+.map-card-footer {
+  padding: var(--space-sm) var(--space-md);
+  background-color: var(--surface-subtle);
+  border-block-start: 1px solid var(--border-light);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: var(--text-xs);
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+}
+
+
