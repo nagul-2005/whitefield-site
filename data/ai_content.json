@@ -1,0 +1,1069 @@
+{
+  "W10001": {
+    "sku": "W10001",
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "prompt_version": "1.0",
+    "generated_at": "2026-11-10T14:34:00.940645+00:00",
+    "source": {
+      "sku": "W10001",
+      "name": "Anker Easy Fit Privacy Screen and Camera Lens Protectors Kit for iPhone 16 Pro",
+      "brand": "Anker",
+      "model": "A720FHYA",
+      "category": "Mobile Accessories",
+      "variant": ""
+    },
+    "facts": [
+      "Bundle: for iPhone 16 Pro A720FHYA"
+    ],
+    "output": {
+      "seo_title": "Anker Easy Fit Privacy Screen & Lens Kit for iPhone 16 Pro",
+      "description": "The Anker Easy Fit Privacy Screen and Camera Lens Protectors Kit provides comprehensive protection for the iPhone 16 Pro. Engineered for precise fitment, this bundle safeguards the device's display and camera lenses from daily wear. It offers enhanced privacy for screen content while maintaining camera clarity.",
+      "features": [
+        "Dedicated privacy screen engineered for the iPhone 16 Pro.",
+        "Includes camera lens protectors for comprehensive device safeguarding.",
+        "Designed for an easy and precise installation process.",
+        "Tailored specifically for the iPhone 16 Pro model A720FHYA.",
+        "Provides protection against scratches and minor impacts for display and lenses."
+      ],
+      "tags": [
+        "anker",
+        "iphone 16 pro",
+        "privacy screen",
+        "camera protector",
+        "mobile accessories"
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "flags": [],
+      "status": "pending"
+    }
+  },
+  "W10002": {
+    "sku": "W10002",
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "prompt_version": "1.0",
+    "generated_at": "2026-11-10T14:34:14.327717+00:00",
+    "source": {
+      "sku": "W10002",
+      "name": "Anker Soundcore Select 4 Go Portable Bluetooth Speaker (Red/White)",
+      "brand": "Anker",
+      "model": "A31X1191",
+      "category": "Audio",
+      "variant": "Red/White"
+    },
+    "facts": [
+      "Colour: White"
+    ],
+    "output": {
+      "seo_title": "Anker Soundcore Select 4 Go Portable Bluetooth Speaker",
+      "description": "The Anker Soundcore Select 4 Go is a portable Bluetooth speaker engineered for reliable wireless audio streaming. Designed for mobility, this device delivers sound in a compact form factor. It is suitable for various commercial and personal listening environments.",
+      "features": [
+        "Anker Soundcore series audio device",
+        "Portable design for on-the-go audio",
+        "Bluetooth connectivity for wireless streaming",
+        "Engineered for versatile personal and commercial listening",
+        "Compact form factor for easy placement and transport",
+        "Available in a White finish"
+      ],
+      "tags": [
+        "audio",
+        "anker",
+        "bluetooth",
+        "portable",
+        "speaker"
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "flags": [],
+      "status": "pending"
+    }
+  },
+  "W10003": {
+    "sku": "W10003",
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "prompt_version": "1.0",
+    "generated_at": "2026-11-10T14:34:23.773647+00:00",
+    "source": {
+      "sku": "W10003",
+      "name": "Anker Soundcore Select 4 Go Portable Bluetooth Speaker (White)",
+      "brand": "Anker",
+      "model": "A31X1121",
+      "category": "Audio",
+      "variant": "White"
+    },
+    "facts": [
+      "Colour: White"
+    ],
+    "output": {
+      "seo_title": "Anker Soundcore Select 4 Go Portable Bluetooth Speaker",
+      "description": "The Anker Soundcore Select 4 Go is a portable Bluetooth speaker engineered for reliable wireless audio streaming. Its compact design and robust build quality make it suitable for diverse commercial applications, from retail environments to mobile presentations. This unit delivers consistent sound performance for professional and personal use.",
+      "features": [
+        "Portable Bluetooth speaker for on-the-go audio requirements.",
+        "Enables wireless audio streaming from compatible devices.",
+        "Compact form factor designed for easy transport and setup.",
+        "Presented in a clean white finish, suitable for various aesthetics.",
+        "Suitable for various commercial and personal listening environments."
+      ],
+      "tags": [
+        "anker",
+        "bluetooth",
+        "speaker",
+        "portable",
+        "audio"
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "flags": [],
+      "status": "pending"
+    }
+  },
+  "W10004": {
+    "sku": "W10004",
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "prompt_version": "1.0",
+    "generated_at": "2026-11-10T14:34:31.676311+00:00",
+    "source": {
+      "sku": "W10004",
+      "name": "Anker Soundcore Select 4 Go Portable Bluetooth Speaker in Black",
+      "brand": "Anker",
+      "model": "A31X1111",
+      "category": "Audio",
+      "variant": ""
+    },
+    "facts": [
+      "Colour: Black"
+    ],
+    "output": {
+      "seo_title": "Anker Soundcore Select 4 Go Portable Bluetooth Speaker",
+      "description": "The Anker Soundcore Select 4 Go is a portable Bluetooth speaker designed for reliable wireless audio streaming. Its robust construction and compact form factor make it suitable for diverse commercial and personal listening environments.",
+      "features": [
+        "Portable Bluetooth speaker functionality",
+        "Engineered for wireless audio streaming",
+        "Compact design for enhanced portability",
+        "Finished in a professional black colour",
+        "Suitable for various indoor and outdoor applications"
+      ],
+      "tags": [
+        "anker",
+        "soundcore",
+        "bluetooth",
+        "speaker",
+        "portable"
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "flags": [],
+      "status": "pending"
+    }
+  },
+  "W10005": {
+    "sku": "W10005",
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "prompt_version": "1.0",
+    "generated_at": "2026-11-10T14:34:41.115869+00:00",
+    "source": {
+      "sku": "W10005",
+      "name": "Apple 20W USB-C Power Adapter - White",
+      "brand": "Apple",
+      "model": "MUVT3ZE/A",
+      "category": "Mobile Accessories",
+      "variant": "White"
+    },
+    "facts": [
+      "Colour: White"
+    ],
+    "output": {
+      "seo_title": "Apple 20W USB-C Power Adapter - White",
+      "description": "The Apple 20W USB-C Power Adapter delivers fast, efficient charging for compatible devices. Engineered for reliability, this accessory is essential for maintaining power to Apple smartphones, tablets, and other USB-C enabled electronics. Its compact design supports convenient use in various professional and personal settings.",
+      "features": [
+        "Provides 20W of power for efficient device charging.",
+        "Features a versatile USB-C port for broad compatibility.",
+        "Designed to seamlessly integrate with Apple devices.",
+        "Compact and lightweight form factor for enhanced portability.",
+        "Presented in a clean, professional white finish."
+      ],
+      "tags": [
+        "apple",
+        "charger",
+        "usb-c",
+        "power adapter",
+        "mobile accessory"
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "flags": [],
+      "status": "pending"
+    }
+  },
+  "W10006": {
+    "sku": "W10006",
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "prompt_version": "1.0",
+    "generated_at": "2026-11-10T14:34:50.295676+00:00",
+    "source": {
+      "sku": "W10006",
+      "name": "Apple 240W USB-C Charge Cable (2m) - White",
+      "brand": "Apple",
+      "model": "MYQT3ZE/A",
+      "category": "Mobile Accessories",
+      "variant": "White"
+    },
+    "facts": [
+      "Colour: White"
+    ],
+    "output": {
+      "seo_title": "Apple 240W USB-C Charge Cable (2m) - White",
+      "description": "This Apple 240W USB-C Charge Cable provides reliable power delivery and data transfer for compatible devices. Engineered for durability and consistent performance, it supports high-wattage charging requirements across professional and commercial environments.",
+      "features": [
+        "Supports up to 240W power delivery for efficient charging.",
+        "Features a versatile USB-C connector for broad compatibility.",
+        "Measures 2 meters in length, offering flexible connectivity options.",
+        "Designed in a clean white finish, complementing Apple device aesthetics.",
+        "Authentic Apple accessory ensures quality and reliable performance."
+      ],
+      "tags": [
+        "apple",
+        "usb-c",
+        "charge cable",
+        "mobile accessory",
+        "240w"
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "flags": [],
+      "status": "pending"
+    }
+  },
+  "W10007": {
+    "sku": "W10007",
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "prompt_version": "1.0",
+    "generated_at": "2026-11-10T14:35:00.636804+00:00",
+    "source": {
+      "sku": "W10007",
+      "name": "Apple 40W Dynamic Power Adapter with 60W Max - White",
+      "brand": "Apple",
+      "model": "MGTV4ZE/A",
+      "category": "Mobile Accessories",
+      "variant": "White"
+    },
+    "facts": [
+      "Colour: White",
+      "Bundle: 60W Max - White MGTV4ZE/A"
+    ],
+    "output": {
+      "seo_title": "Apple 40W Dynamic Power Adapter with 60W Max - White",
+      "description": "The Apple 40W Dynamic Power Adapter provides reliable power delivery for compatible devices. Engineered for efficient charging, this adapter supports a maximum output of 60W for versatile use. Its white finish reflects Apple's signature design and quality standards.",
+      "features": [
+        "Provides 40W dynamic power output for efficient device charging.",
+        "Supports a maximum power delivery of up to 60W for broader compatibility.",
+        "Designed in a clean white finish, consistent with Apple aesthetics.",
+        "An essential accessory for powering and charging compatible mobile devices.",
+        "Authentic Apple accessory, ensuring optimal performance and safety."
+      ],
+      "tags": [
+        "apple",
+        "power adapter",
+        "charger",
+        "mobile accessory",
+        "white"
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "flags": [],
+      "status": "pending"
+    }
+  },
+  "W10020": {
+    "sku": "W10020",
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "prompt_version": "1.0",
+    "generated_at": "2026-11-10T14:35:09.723278+00:00",
+    "source": {
+      "sku": "W10020",
+      "name": "Apple iPad Pro M4 11 In Wi-Fi 1tb Space Black",
+      "brand": "Apple",
+      "model": "MVVE3AB/A",
+      "category": "Mobiles & Tablets",
+      "variant": "Space Black"
+    },
+    "facts": [
+      "Chip: M4",
+      "Storage: 1TB",
+      "Screen Size: 11-inch",
+      "Colour: Space Black"
+    ],
+    "output": {
+      "seo_title": "Apple iPad Pro M4 11-inch Wi-Fi 1TB Space Black",
+      "description": "The Apple iPad Pro M4 11-inch offers a powerful mobile computing experience with 1TB of internal storage. Featuring the advanced M4 chip, this device is engineered for demanding professional workflows and high-performance applications. Its sleek Space Black finish provides a sophisticated aesthetic suitable for business and creative environments.",
+      "features": [
+        "Powered by the advanced Apple M4 chip for exceptional performance",
+        "Features a vibrant 11-inch display for clear visuals and interaction",
+        "Equipped with a substantial 1TB storage capacity for extensive data and applications",
+        "Presented in a professional Space Black finish",
+        "Designed as a versatile mobile computing platform for various tasks",
+        "Optimized for professional productivity and creative content creation"
+      ],
+      "tags": [
+        "apple",
+        "ipad",
+        "tablet",
+        "m4",
+        "1tb"
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "flags": [],
+      "status": "pending"
+    }
+  },
+  "W10032": {
+    "sku": "W10032",
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "prompt_version": "1.0",
+    "generated_at": "2026-11-10T14:35:19.284920+00:00",
+    "source": {
+      "sku": "W10032",
+      "name": "Apple MacBook Air 13\" M4 10-Core CPU/10-Core GPU, 16GB, 512GB, Midnight - Arabic / English Keyboard",
+      "brand": "Apple",
+      "model": "MW133AB/A",
+      "category": "Laptops & Accessories",
+      "variant": ""
+    },
+    "facts": [
+      "Chip: M4",
+      "Screen Size: 13-inch",
+      "Colour: Midnight",
+      "Keyboard Layout: Arabic/English"
+    ],
+    "output": {
+      "seo_title": "Apple MacBook Air 13\" M4, 16GB, 512GB, Midnight",
+      "description": "The Apple MacBook Air 13-inch with the M4 chip delivers powerful performance in a sleek, portable design. Featuring a 13-inch display and a Midnight finish, this model is equipped with an Arabic/English keyboard for versatile use. It is engineered for professionals requiring robust computing capabilities for daily operations.",
+      "features": [
+        "Equipped with the advanced Apple M4 chip for efficient performance",
+        "Features a 13-inch display, providing clear visuals for productivity",
+        "Designed with a portable form factor suitable for mobile professionals",
+        "Includes an Arabic/English keyboard layout for diverse user requirements",
+        "Presented in a sophisticated Midnight finish"
+      ],
+      "tags": [
+        "apple",
+        "macbook",
+        "laptop",
+        "m4",
+        "portable"
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "flags": [],
+      "status": "pending"
+    }
+  },
+  "W10066": {
+    "sku": "W10066",
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "prompt_version": "1.0",
+    "generated_at": "2026-11-10T14:35:30.548593+00:00",
+    "source": {
+      "sku": "W10066",
+      "name": "Apple Magic Keyboard White",
+      "brand": "Apple",
+      "model": "",
+      "category": "Laptops & Accessories",
+      "variant": ""
+    },
+    "facts": [
+      "Colour: White"
+    ],
+    "output": {
+      "seo_title": "Apple Magic Keyboard White - Laptops & Accessories",
+      "description": "The Apple Magic Keyboard in White offers a precise and comfortable typing experience. Engineered for seamless integration with Apple devices, it enhances productivity for professionals. This accessory is ideal for office environments and mobile workstations.",
+      "features": [
+        "Authentic Apple design and engineering for reliable performance.",
+        "Elegant White finish complements modern professional setups.",
+        "Provides a stable and comfortable typing experience for extended use.",
+        "Seamlessly integrates with compatible Apple devices for immediate functionality.",
+        "Compact form factor suitable for various desk configurations and portability.",
+        "Designed for durability and consistent input in commercial settings."
+      ],
+      "tags": [
+        "apple",
+        "keyboard",
+        "magic keyboard",
+        "white",
+        "laptop accessory"
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "flags": [],
+      "status": "pending"
+    }
+  },
+  "W10072": {
+    "sku": "W10072",
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "prompt_version": "1.0",
+    "generated_at": "2026-11-10T14:35:40.159844+00:00",
+    "source": {
+      "sku": "W10072",
+      "name": "Atari Flashback 12 Gold Edition Built In 130 Classic Games",
+      "brand": "Atari",
+      "model": "Gaming",
+      "category": "Gaming",
+      "variant": ""
+    },
+    "facts": [
+      "Colour: Gold"
+    ],
+    "output": {
+      "seo_title": "Atari Flashback 12 Gold Edition - 130 Classic Games",
+      "description": "The Atari Flashback 12 Gold Edition delivers an authentic retro gaming experience. It features 130 classic games built directly into the console, offering immediate access to a curated library of iconic titles. This system is ideal for entertainment setups and nostalgic gaming collections.",
+      "features": [
+        "Pre-loaded with 130 classic Atari games for instant play.",
+        "Presented in a distinctive Gold Edition finish.",
+        "Offers an authentic retro gaming experience.",
+        "Dedicated console for timeless arcade and home entertainment.",
+        "Designed for straightforward setup and operation."
+      ],
+      "tags": [
+        "atari",
+        "gaming",
+        "retro",
+        "console",
+        "classicgames"
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "flags": [],
+      "status": "pending"
+    }
+  },
+  "W10076": {
+    "sku": "W10076",
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "prompt_version": "1.0",
+    "generated_at": "2026-11-10T14:35:48.359787+00:00",
+    "source": {
+      "sku": "W10076",
+      "name": "Bissel Upright Vcleaner",
+      "brand": "Bissel",
+      "model": "3175V",
+      "category": "Home & Personal Care",
+      "variant": ""
+    },
+    "facts": [],
+    "output": {
+      "seo_title": "Bissel Upright Vcleaner 3175V - Home & Commercial Cleaning",
+      "description": "The Bissel Upright Vcleaner 3175V offers reliable performance for diverse cleaning requirements. Engineered for efficiency, this model is suitable for both residential and light commercial environments.",
+      "features": [
+        "Designed for effective upright vacuum cleaning.",
+        "Suitable for various floor types and surfaces.",
+        "Integrated for user-friendly operation and maneuverability.",
+        "Robust construction supports consistent daily use."
+      ],
+      "tags": [
+        "bissel",
+        "upright",
+        "vacuum",
+        "cleaner",
+        "homecare"
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "flags": [],
+      "status": "pending"
+    }
+  },
+  "W10083": {
+    "sku": "W10083",
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "prompt_version": "1.0",
+    "generated_at": "2026-11-10T14:35:57.877954+00:00",
+    "source": {
+      "sku": "W10083",
+      "name": "BLACK+DECKER Multi-Cyclonic Bagless Vacuum Cleaner, 1480W, 1.8L Capacity, Black",
+      "brand": "Black&Decker",
+      "model": "VM1480-B5",
+      "category": "Home & Personal Care",
+      "variant": ""
+    },
+    "facts": [
+      "Colour: Black"
+    ],
+    "output": {
+      "seo_title": "Black&Decker Multi-Cyclonic Bagless Vacuum Cleaner",
+      "description": "The Black&Decker Multi-Cyclonic Bagless Vacuum Cleaner offers efficient home cleaning performance. Featuring a powerful 1480W motor and a 1.8L dust capacity, it is engineered for thorough debris collection. Its bagless design ensures convenient maintenance for commercial and residential applications.",
+      "features": [
+        "Equipped with multi-cyclonic technology for consistent suction power",
+        "Bagless design facilitates easy and hygienic dust disposal",
+        "Features a robust 1480W motor for effective cleaning",
+        "Generous 1.8L dust collection capacity minimizes emptying frequency",
+        "Presented in a sleek black finish"
+      ],
+      "tags": [
+        "vacuum cleaner",
+        "black&decker",
+        "bagless",
+        "multi-cyclonic",
+        "home care"
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "flags": [],
+      "status": "pending"
+    }
+  },
+  "W10085": {
+    "sku": "W10085",
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "prompt_version": "1.0",
+    "generated_at": "2026-11-10T14:36:06.938940+00:00",
+    "source": {
+      "sku": "W10085",
+      "name": "Braun Series 3 Electric Beard Trimmer, 40 Length Settings, 50-Min Cordless Runtime, Black/Blue",
+      "brand": "Braun",
+      "model": "BT3520",
+      "category": "Home & Personal Care",
+      "variant": ""
+    },
+    "facts": [
+      "Colour: Black",
+      "Generation: Gen 3"
+    ],
+    "output": {
+      "seo_title": "Braun Series 3 Electric Beard Trimmer, 40 Length Settings",
+      "description": "The Braun Series 3 Electric Beard Trimmer offers precise grooming with 40 length settings. Engineered for reliable performance, it provides up to 50 minutes of cordless runtime. This device is designed for consistent personal care, suitable for various beard styles.",
+      "features": [
+        "40 length settings for precise beard styling and trimming",
+        "Up to 50 minutes of cordless runtime for flexible operation",
+        "Electric beard trimmer designed for efficient personal grooming",
+        "Features a durable design with a Black/Blue finish",
+        "Part of the Braun Series 3 generation of personal care devices"
+      ],
+      "tags": [
+        "braun",
+        "trimmer",
+        "beard",
+        "electric",
+        "grooming"
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "flags": [],
+      "status": "pending"
+    }
+  },
+  "W10090": {
+    "sku": "W10090",
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "prompt_version": "1.0",
+    "generated_at": "2026-11-10T14:36:15.832719+00:00",
+    "source": {
+      "sku": "W10090",
+      "name": "Camera Bag Benro",
+      "brand": "Benro",
+      "model": "ELS20BK",
+      "category": "Camera Accessories",
+      "variant": ""
+    },
+    "facts": [],
+    "output": {
+      "seo_title": "Benro ELS20BK Camera Bag for Photography Equipment",
+      "description": "The Benro ELS20BK is a dedicated camera bag engineered to protect and transport valuable photography equipment. It offers a practical and secure solution for photographers requiring reliable gear management. This bag is designed to meet the demands of both professional and enthusiast users.",
+      "features": [
+        "Dedicated protection for camera bodies and lenses.",
+        "Designed for secure and organized transport of photography gear.",
+        "Constructed with durable materials for long-term use.",
+        "Provides practical storage compartments for essential accessories.",
+        "Suitable for a range of photographic applications."
+      ],
+      "tags": [
+        "benro",
+        "camera bag",
+        "photography",
+        "accessories",
+        "equipment"
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "flags": [],
+      "status": "pending"
+    }
+  },
+  "W10091": {
+    "sku": "W10091",
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "prompt_version": "1.0",
+    "generated_at": "2026-11-10T14:36:25.203600+00:00",
+    "source": {
+      "sku": "W10091",
+      "name": "Canon PowerShot V1 Premium Vlogger Kit",
+      "brand": "Canon",
+      "model": "6390C004",
+      "category": "Cameras",
+      "variant": ""
+    },
+    "facts": [
+      "Bundle: 6390C004"
+    ],
+    "output": {
+      "seo_title": "Canon PowerShot V1 Premium Vlogger Kit",
+      "description": "The Canon PowerShot V1 Premium Vlogger Kit is a comprehensive solution designed for content creators. This bundle provides essential tools for high-quality video production and authentic digital storytelling.",
+      "features": [
+        "Integrated solution for vlogging and digital content creation.",
+        "Designed for ease of use in portable video capture scenarios.",
+        "Premium kit configuration for enhanced production value.",
+        "Canon brand reliability for consistent imaging performance.",
+        "Bundle includes model 6390C004 components."
+      ],
+      "tags": [
+        "canon",
+        "powershot",
+        "vloggerkit",
+        "camera",
+        "video"
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "flags": [],
+      "status": "pending"
+    }
+  },
+  "W10105": {
+    "sku": "W10105",
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "prompt_version": "1.0",
+    "generated_at": "2026-11-10T14:36:35.258947+00:00",
+    "source": {
+      "sku": "W10105",
+      "name": "DJI Mic Mini (2 Tx + 1 Rx + Charging Case)",
+      "brand": "DJI",
+      "model": "DM3005",
+      "category": "Audio",
+      "variant": ""
+    },
+    "facts": [],
+    "output": {
+      "seo_title": "DJI Mic Mini Wireless Microphone System",
+      "description": "The DJI Mic Mini is a compact wireless microphone system engineered for reliable audio capture. It provides essential tools for content creators and professionals requiring clear, portable sound solutions. This system is designed for seamless integration into various recording workflows.",
+      "features": [
+        "Dual transmitter configuration for versatile audio input",
+        "Single receiver unit for streamlined connectivity",
+        "Integrated charging case ensures extended operational readiness",
+        "Wireless audio transmission for flexible recording setups",
+        "Engineered for clear voice reproduction in diverse environments",
+        "Compact and portable design suitable for mobile professionals"
+      ],
+      "tags": [
+        "dji",
+        "microphone",
+        "wireless",
+        "audio",
+        "recording"
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "flags": [],
+      "status": "pending"
+    }
+  },
+  "W10147": {
+    "sku": "W10147",
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "prompt_version": "1.0",
+    "generated_at": "2026-11-10T14:36:44.353089+00:00",
+    "source": {
+      "sku": "W10147",
+      "name": "EA SPORTS FC 26 (Standard Edition) - Xbox Series X / Xbox One",
+      "brand": "Xbox",
+      "model": "EA SPORTS FC 26 XBOX",
+      "category": "Gaming",
+      "variant": ""
+    },
+    "facts": [
+      "Platform: Xbox Series X"
+    ],
+    "output": {
+      "seo_title": "Xbox EA SPORTS FC 26 (Standard Edition) - Xbox Series X",
+      "description": "EA SPORTS FC 26 (Standard Edition) delivers the latest football simulation experience for Xbox Series X and Xbox One platforms. This title offers authentic gameplay for sports enthusiasts and commercial gaming setups. It provides a comprehensive digital sports entertainment solution.",
+      "features": [
+        "Designed for Xbox Series X and Xbox One platforms",
+        "Standard Edition offering for core gameplay",
+        "Authentic football simulation experience",
+        "Digital entertainment for gaming setups"
+      ],
+      "tags": [
+        "gaming",
+        "xbox",
+        "easportsfc",
+        "football",
+        "videogame"
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "flags": [],
+      "status": "pending"
+    }
+  },
+  "W10152": {
+    "sku": "W10152",
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "prompt_version": "1.0",
+    "generated_at": "2026-11-10T14:36:53.796417+00:00",
+    "source": {
+      "sku": "W10152",
+      "name": "Fortnite – Cobalt Star Bundle + 1000 V-Bucks (PS5) PSN Key ARABIC",
+      "brand": "Sony",
+      "model": "",
+      "category": "Gaming",
+      "variant": ""
+    },
+    "facts": [
+      "Platform: PS5"
+    ],
+    "output": {
+      "seo_title": "Sony Fortnite Cobalt Star Bundle + 1000 V-Bucks (PS5)",
+      "description": "This digital bundle provides access to the Fortnite Cobalt Star Bundle and 1000 V-Bucks. Designed for PlayStation 5, it enhances the gaming experience within the Fortnite ecosystem. This PSN key offers convenient digital delivery for immediate in-game content.",
+      "features": [
+        "Includes the Fortnite Cobalt Star Bundle.",
+        "Grants 1000 V-Bucks for in-game purchases.",
+        "Compatible with PlayStation 5 gaming consoles.",
+        "Delivered as a PlayStation Network (PSN) digital key.",
+        "Provides in-game content for the Fortnite title."
+      ],
+      "tags": [
+        "fortnite",
+        "ps5",
+        "gaming",
+        "vbucks",
+        "digital key"
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "flags": [],
+      "status": "pending"
+    }
+  },
+  "W10156": {
+    "sku": "W10156",
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "prompt_version": "1.0",
+    "generated_at": "2026-11-10T14:37:02.599468+00:00",
+    "source": {
+      "sku": "W10156",
+      "name": "Fujifilm Digital Camera X100vi Black",
+      "brand": "Fujifilm",
+      "model": "X100VI",
+      "category": "Cameras",
+      "variant": ""
+    },
+    "facts": [
+      "Colour: Black"
+    ],
+    "output": {
+      "seo_title": "Fujifilm X100VI Digital Camera Black",
+      "description": "The Fujifilm X100VI is a premium digital camera designed for professional imaging and enthusiast photography. It delivers authentic image quality within a compact, robust black chassis, suitable for diverse commercial and creative applications.",
+      "features": [
+        "Advanced digital imaging capabilities from Fujifilm.",
+        "Compact and robust design for versatile professional use.",
+        "Finished in a professional black colour variant.",
+        "Engineered for high-quality photography and content creation."
+      ],
+      "tags": [
+        "fujifilm",
+        "camera",
+        "digital",
+        "photography",
+        "x100vi"
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "flags": [],
+      "status": "pending"
+    }
+  },
+  "W10194": {
+    "sku": "W10194",
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "prompt_version": "1.0",
+    "generated_at": "2026-11-10T14:37:38.836132+00:00",
+    "source": {
+      "sku": "W10194",
+      "name": "HP 37 Black Original Ultra Ink Advantage Cartridge",
+      "brand": "HP",
+      "model": "7FP45AE",
+      "category": "Storage, Office & Software",
+      "variant": ""
+    },
+    "facts": [
+      "Colour: Black"
+    ],
+    "output": {
+      "seo_title": "HP 37 Black Original Ultra Ink Advantage Cartridge",
+      "description": "The HP 37 Black Original Ultra Ink Advantage Cartridge (7FP45AE) delivers consistent, high-quality black output for compatible HP printing systems. Engineered for reliable performance, this cartridge ensures sharp text and professional documents for office and commercial environments. It is designed to provide efficient printing solutions for businesses.",
+      "features": [
+        "Genuine HP Original Ink for assured quality and compatibility",
+        "Produces crisp, professional-grade black text and graphics",
+        "Engineered for consistent and reliable printing performance",
+        "Part of the Ultra Ink Advantage series for efficient operation",
+        "Model 7FP45AE ensures precise fit and function with designated HP printers"
+      ],
+      "tags": [
+        "hp",
+        "ink",
+        "cartridge",
+        "black",
+        "office"
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "flags": [],
+      "status": "pending"
+    }
+  },
+  "W10195": {
+    "sku": "W10195",
+    "provider": "gemini",
+    "model": "gemini-2.5-flash",
+    "prompt_version": "1.0",
+    "generated_at": "2026-11-10T14:37:47.432311+00:00",
+    "source": {
+      "sku": "W10195",
+      "name": "HP 938e EvoMore Black Original Ink Cartridge",
+      "brand": "HP",
+      "model": "4S6Y2PE",
+      "category": "Storage, Office & Software",
+      "variant": ""
+    },
+    "facts": [
+      "Colour: Black"
+    ],
+    "output": {
+      "seo_title": "HP 938e EvoMore Black Original Ink Cartridge",
+      "description": "The HP 938e EvoMore Black Original Ink Cartridge delivers consistent, high-quality black output for professional documents. Engineered by HP, this cartridge ensures reliable performance and seamless integration with compatible HP printing systems.",
+      "features": [
+        "HP Original Ink Cartridge for guaranteed compatibility.",
+        "Delivers sharp, professional-quality black text.",
+        "Engineered for consistent and reliable printing performance.",
+        "Designed for seamless integration with HP printing systems.",
+        "Ensures optimal printer longevity and output integrity."
+      ],
+      "tags": [
+        "hp",
+        "ink",
+        "cartridge",
+        "black",
+        "printing"
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "flags": [],
+      "status": "pending"
+    }
+  },
+  "W10209": {
+    "sku": "W10209",
+    "provider": "gemini",
+    "model": "gemini-flash-lite-latest",
+    "prompt_version": "1.0",
+    "generated_at": "2026-11-10T14:48:55.830792+00:00",
+    "source": {
+      "sku": "W10209",
+      "name": "JBL Charge 6 Purple",
+      "brand": "JBL",
+      "model": "JBLCHARGE6PURAM",
+      "category": "Audio",
+      "variant": ""
+    },
+    "facts": [
+      "Colour: Purple"
+    ],
+    "output": {
+      "seo_title": "JBL Charge 6 Purple Audio",
+      "description": "The JBL Charge 6 in purple delivers reliable wireless audio streaming and portable performance. Designed for daily commercial and personal listening applications, this speaker combines a striking aesthetic with robust construction.",
+      "features": [
+        "Portable wireless audio streaming capabilities for on-the-go use",
+        "Finished in a distinctive purple colorway",
+        "Engineered for high-fidelity personal listening and entertainment",
+        "Compact form factor suitable for mobile professionals and retail displays"
+      ],
+      "tags": [
+        "jbl",
+        "audio",
+        "speaker",
+        "portable",
+        "purple"
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "flags": [],
+      "status": "pending"
+    }
+  },
+  "W10382": {
+    "sku": "W10382",
+    "provider": "gemini",
+    "model": "gemini-flash-lite-latest",
+    "prompt_version": "1.0",
+    "generated_at": "2026-11-10T14:49:04.278699+00:00",
+    "source": {
+      "sku": "W10382",
+      "name": "Silhouettes New York Sky Sunglasses Gold",
+      "brand": "Silhouettes",
+      "model": "",
+      "category": "Wearables",
+      "variant": ""
+    },
+    "facts": [
+      "Colour: Gold"
+    ],
+    "output": {
+      "seo_title": "Silhouettes New York Sky Sunglasses Gold",
+      "description": "Discover the sophisticated design of the Silhouettes New York Sky Sunglasses in a striking gold finish. Engineered for daily wear, these premium frames offer a refined aesthetic suitable for modern retail collections.",
+      "features": [
+        "Sophisticated gold colorway",
+        "Designed for daily wear and comfort",
+        "Suitable for modern retail collections",
+        "Premium frame construction"
+      ],
+      "tags": [
+        "sunglasses",
+        "silhouettes",
+        "wearables",
+        "gold",
+        "fashion"
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "flags": [],
+      "status": "pending"
+    }
+  },
+  "W10213": {
+    "sku": "W10213",
+    "provider": "gemini",
+    "model": "gemini-flash-lite-latest",
+    "prompt_version": "1.0",
+    "generated_at": "2026-11-10T14:49:55.182363+00:00",
+    "source": {
+      "sku": "W10213",
+      "name": "JBL Charge 6 Blue",
+      "brand": "JBL",
+      "model": "JBLCHARGE6BLU",
+      "category": "Audio",
+      "variant": ""
+    },
+    "facts": [
+      "Colour: Blue"
+    ],
+    "output": {
+      "seo_title": "JBL Charge 6 Blue Portable Speaker",
+      "description": "The JBL Charge 6 Blue delivers reliable portable wireless audio streaming for everyday commercial and personal environments. Designed in a vibrant blue finish, this compact audio solution integrates seamlessly into modern retail inventories. Engineered for high-fidelity personal listening on the move.",
+      "features": [
+        "Portable wireless audio streaming capabilities for mobile users",
+        "Finished in a distinctive blue colorway",
+        "Compact form factor suitable for daily transport",
+        "Engineered for high-fidelity personal listening",
+        "Ideal addition to modern consumer electronics retail catalogs"
+      ],
+      "tags": [
+        "jbl",
+        "audio",
+        "speaker",
+        "portable",
+        "blue"
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "flags": [],
+      "status": "pending"
+    }
+  },
+  "W10210": {
+    "sku": "W10210",
+    "provider": "gemini",
+    "model": "gemini-flash-lite-latest",
+    "prompt_version": "1.0",
+    "generated_at": "2026-11-10T14:50:00.875766+00:00",
+    "source": {
+      "sku": "W10210",
+      "name": "JBL Charge 6 Red",
+      "brand": "JBL",
+      "model": "JBLCHARGE6REDAM",
+      "category": "Audio",
+      "variant": ""
+    },
+    "facts": [
+      "Colour: Red"
+    ],
+    "output": {
+      "seo_title": "JBL Charge 6 Red Audio",
+      "description": "Discover the JBL Charge 6 Red, designed for reliable wireless audio performance. This portable speaker delivers authentic sound quality suitable for everyday commercial and retail environments. Engineered for mobile listening, it combines a vibrant finish with functional versatility.",
+      "features": [
+        "Portable wireless audio streaming capabilities",
+        "Engineered for high-fidelity personal listening",
+        "Compact form factor suitable for mobile professionals",
+        "Finished in a distinctive red color variant",
+        "Designed for seamless integration into retail and commercial audio inventories"
+      ],
+      "tags": [
+        "jbl",
+        "audio",
+        "speaker",
+        "portable",
+        "red"
+      ]
+    },
+    "validation": {
+      "valid": true,
+      "flags": [],
+      "status": "pending"
+    }
+  }
+}
