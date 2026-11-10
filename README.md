@@ -9,15 +9,17 @@ A clean, 5-page static lead-generation product showcase for Whitefield Trading C
 
 ## Local Development Server
 
-Run Python's built-in HTTP server from the project root:
+Run Python's built-in HTTP server bound explicitly to IPv4 `localhost` / `127.0.0.1`:
 
 ```bash
-# Start local server on port 8000
-python -m http.server 8000
+# Start local server bound to 127.0.0.1 (prevents ERR_ADDRESS_INVALID with [::])
+python -m http.server 8000 --bind 127.0.0.1
 ```
 
-Then open your browser at:
-[http://localhost:8000](http://localhost:8000)
+*(On Windows, you can also run `py -m http.server 8000 --bind 127.0.0.1`)*
+
+Then open in your browser:
+**[http://localhost:8000](http://localhost:8000)** or **[http://127.0.0.1:8000](http://127.0.0.1:8000)**
 
 ## Page Inventory
 1. `index.html` - Homepage with brand introduction & showcase
