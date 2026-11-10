@@ -40,10 +40,11 @@ class CatalogApp {
   async init() {
     try {
       // 1. Fetch data
-      const [prodRes, catRes, brandRes] = await Promise.all([
+      const [prodRes, catRes, brandRes, aiRes] = await Promise.all([
         fetch('data/products.json'),
         fetch('data/categories.json'),
-        fetch('data/brands.json')
+        fetch('data/brands.json'),
+        fetch('data/ai_content.json').catch(() => null)
       ]);
 
       if (!prodRes.ok) throw new Error('Failed to load products.json');
@@ -51,6 +52,20 @@ class CatalogApp {
       this.products = await prodRes.json();
       this.categories = catRes.ok ? await catRes.json() : [];
       this.brands = brandRes.ok ? await brandRes.json() : [];
+
+      // Merge AI search tags if available
+      if (aiRes && aiRes.ok) {
+        try {
+          const aiData = await aiRes.json();
+          this.products.forEach(p => {
+            if (aiData[p.sku] && aiData[p.sku].output && Array.isArray(aiData[p.sku].output.tags)) {
+              p.ai_tags = aiData[p.sku].output.tags;
+            }
+          });
+        } catch (e) {
+          // Graceful fallback if AI content not present
+        }
+      }
 
       // 2. Build search index once
       this.indexedItems = buildSearchIndex(this.products);

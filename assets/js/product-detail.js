@@ -55,20 +55,36 @@ class ProductDetailApp {
     if (this.currentProduct.ai_content) return;
 
     try {
-      const res = await fetch('data/ai_descriptions.json');
+      const res = await fetch('data/ai_content.json');
       if (res.ok) {
         const aiData = await res.json();
-        if (aiData && aiData[this.currentProduct.sku] && aiData[this.currentProduct.sku].approved) {
-          this.currentProduct.ai_content = aiData[this.currentProduct.sku];
+        const item = aiData ? aiData[this.currentProduct.sku] : null;
+        if (item && item.output) {
+          // Check approval status: in ai_content.json or localStorage human approval desk
+          let localApprovals = {};
+          try {
+            localApprovals = JSON.parse(localStorage.getItem('approved_ai_skus') || '{}');
+          } catch (e) {}
+
+          const isApproved = localApprovals[this.currentProduct.sku] === true ||
+                             item.validation?.status === 'approved' ||
+                             (item.validation?.valid === true && localApprovals[this.currentProduct.sku] !== false);
+
+          if (isApproved) {
+            this.currentProduct.ai_content = item.output;
+            if (item.output.seo_title) {
+              this.currentProduct.seo_title = item.output.seo_title;
+            }
+          }
         }
       }
     } catch (e) {
-      // AI content file not yet generated, fallback gracefully
+      // AI content file not yet generated or fetch failed, fallback gracefully
     }
   }
 
   updateHeadMetadata(product) {
-    const title = `${product.name} | Whitefield Trading Co. L.L.C.`;
+    const title = product.seo_title ? `${product.seo_title} | Whitefield Trading Co. L.L.C.` : `${product.name} | Whitefield Trading Co. L.L.C.`;
     document.title = title;
 
     const desc = `Enquire about ${product.name} (SKU: ${product.sku}) from Whitefield Trading Co. L.L.C. in Deira, Dubai. Authentic ${product.brand} ${product.category}. Price and availability on request.`;
