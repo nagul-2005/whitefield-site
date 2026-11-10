@@ -4,6 +4,7 @@
  */
 
 import config, { WHATSAPP_NUMBER, EMAIL, ADDRESS, getWhatsAppUrl } from './config.js';
+import { setupImageFallback } from './utils.js';
 
 document.addEventListener('DOMContentLoaded', () => {
   // 1. Mobile navigation menu toggle
@@ -26,7 +27,12 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // 2. Populate dynamic elements with config constants if present
+  // 2. Setup automatic image onerror fallbacks
+  document.querySelectorAll('img[data-category]').forEach(img => {
+    setupImageFallback(img, img.dataset.category);
+  });
+
+  // 3. Populate dynamic elements with config constants if present
   document.querySelectorAll('[data-config="email"]').forEach(el => {
     el.textContent = EMAIL;
     if (el.tagName === 'A') el.href = `mailto:${EMAIL}`;

@@ -1,0 +1,266 @@
+{
+  "logo-header.webp": {
+    "path": "assets/logo/logo-header.webp",
+    "width": 360,
+    "height": 71,
+    "format": "WEBP",
+    "bytes": 17538,
+    "size_kb": 17.13
+  },
+  "logo-header.png": {
+    "path": "assets/logo/logo-header.png",
+    "width": 360,
+    "height": 71,
+    "format": "PNG",
+    "bytes": 28688,
+    "size_kb": 28.02
+  },
+  "logo-header@2x.webp": {
+    "path": "assets/logo/logo-header@2x.webp",
+    "width": 720,
+    "height": 143,
+    "format": "WEBP",
+    "bytes": 45532,
+    "size_kb": 44.46
+  },
+  "logo-header@2x.png": {
+    "path": "assets/logo/logo-header@2x.png",
+    "width": 720,
+    "height": 143,
+    "format": "PNG",
+    "bytes": 85936,
+    "size_kb": 83.92
+  },
+  "logo-footer.webp": {
+    "path": "assets/logo/logo-footer.webp",
+    "width": 300,
+    "height": 59,
+    "format": "WEBP",
+    "bytes": 14124,
+    "size_kb": 13.79
+  },
+  "logo-footer.png": {
+    "path": "assets/logo/logo-footer.png",
+    "width": 300,
+    "height": 59,
+    "format": "PNG",
+    "bytes": 22175,
+    "size_kb": 21.66
+  },
+  "logo-footer@2x.webp": {
+    "path": "assets/logo/logo-footer@2x.webp",
+    "width": 600,
+    "height": 119,
+    "format": "WEBP",
+    "bytes": 34538,
+    "size_kb": 33.73
+  },
+  "logo-footer@2x.png": {
+    "path": "assets/logo/logo-footer@2x.png",
+    "width": 600,
+    "height": 119,
+    "format": "PNG",
+    "bytes": 64038,
+    "size_kb": 62.54
+  },
+  "symbol-gold.webp": {
+    "path": "assets/logo/symbol-gold.webp",
+    "width": 120,
+    "height": 86,
+    "format": "WEBP",
+    "bytes": 5228,
+    "size_kb": 5.11
+  },
+  "symbol-gold.png": {
+    "path": "assets/logo/symbol-gold.png",
+    "width": 120,
+    "height": 86,
+    "format": "PNG",
+    "bytes": 11833,
+    "size_kb": 11.56
+  },
+  "symbol-gold@2x.webp": {
+    "path": "assets/logo/symbol-gold@2x.webp",
+    "width": 240,
+    "height": 173,
+    "format": "WEBP",
+    "bytes": 14754,
+    "size_kb": 14.41
+  },
+  "symbol-gold@2x.png": {
+    "path": "assets/logo/symbol-gold@2x.png",
+    "width": 240,
+    "height": 173,
+    "format": "PNG",
+    "bytes": 37237,
+    "size_kb": 36.36
+  },
+  "symbol-green.webp": {
+    "path": "assets/logo/symbol-green.webp",
+    "width": 120,
+    "height": 86,
+    "format": "WEBP",
+    "bytes": 4016,
+    "size_kb": 3.92
+  },
+  "symbol-green.png": {
+    "path": "assets/logo/symbol-green.png",
+    "width": 120,
+    "height": 86,
+    "format": "PNG",
+    "bytes": 5888,
+    "size_kb": 5.75
+  },
+  "symbol-green@2x.webp": {
+    "path": "assets/logo/symbol-green@2x.webp",
+    "width": 240,
+    "height": 173,
+    "format": "WEBP",
+    "bytes": 10212,
+    "size_kb": 9.97
+  },
+  "symbol-green@2x.png": {
+    "path": "assets/logo/symbol-green@2x.png",
+    "width": 240,
+    "height": 173,
+    "format": "PNG",
+    "bytes": 16839,
+    "size_kb": 16.44
+  },
+  "arabic-name-gold.webp": {
+    "path": "assets/logo/arabic-name-gold.webp",
+    "width": 360,
+    "height": 44,
+    "format": "WEBP",
+    "bytes": 9566,
+    "size_kb": 9.34
+  },
+  "arabic-name-gold.png": {
+    "path": "assets/logo/arabic-name-gold.png",
+    "width": 360,
+    "height": 44,
+    "format": "PNG",
+    "bytes": 15392,
+    "size_kb": 15.03
+  },
+  "arabic-name-gold@2x.webp": {
+    "path": "assets/logo/arabic-name-gold@2x.webp",
+    "width": 720,
+    "height": 88,
+    "format": "WEBP",
+    "bytes": 23962,
+    "size_kb": 23.4
+  },
+  "arabic-name-gold@2x.png": {
+    "path": "assets/logo/arabic-name-gold@2x.png",
+    "width": 720,
+    "height": 88,
+    "format": "PNG",
+    "bytes": 47350,
+    "size_kb": 46.24
+  },
+  "arabic-name-green.webp": {
+    "path": "assets/logo/arabic-name-green.webp",
+    "width": 360,
+    "height": 44,
+    "format": "WEBP",
+    "bytes": 7078,
+    "size_kb": 6.91
+  },
+  "arabic-name-green.png": {
+    "path": "assets/logo/arabic-name-green.png",
+    "width": 360,
+    "height": 44,
+    "format": "PNG",
+    "bytes": 9849,
+    "size_kb": 9.62
+  },
+  "arabic-name-green@2x.webp": {
+    "path": "assets/logo/arabic-name-green@2x.webp",
+    "width": 720,
+    "height": 88,
+    "format": "WEBP",
+    "bytes": 17964,
+    "size_kb": 17.54
+  },
+  "arabic-name-green@2x.png": {
+    "path": "assets/logo/arabic-name-green@2x.png",
+    "width": 720,
+    "height": 88,
+    "format": "PNG",
+    "bytes": 27361,
+    "size_kb": 26.72
+  },
+  "logo-full-on-green.webp": {
+    "path": "assets/logo/logo-full-on-green.webp",
+    "width": 500,
+    "height": 127,
+    "format": "WEBP",
+    "bytes": 10070,
+    "size_kb": 9.83
+  },
+  "logo-full-on-green.png": {
+    "path": "assets/logo/logo-full-on-green.png",
+    "width": 500,
+    "height": 127,
+    "format": "PNG",
+    "bytes": 47578,
+    "size_kb": 46.46
+  },
+  "logo-full-on-green@2x.webp": {
+    "path": "assets/logo/logo-full-on-green@2x.webp",
+    "width": 1000,
+    "height": 254,
+    "format": "WEBP",
+    "bytes": 21064,
+    "size_kb": 20.57
+  },
+  "logo-full-on-green@2x.png": {
+    "path": "assets/logo/logo-full-on-green@2x.png",
+    "width": 1000,
+    "height": 254,
+    "format": "PNG",
+    "bytes": 151557,
+    "size_kb": 148.0
+  },
+  "favicon-32.png": {
+    "path": "assets/logo/favicon-32.png",
+    "width": 32,
+    "height": 32,
+    "format": "PNG",
+    "bytes": 1458,
+    "size_kb": 1.42
+  },
+  "favicon-64.png": {
+    "path": "assets/logo/favicon-64.png",
+    "width": 64,
+    "height": 64,
+    "format": "PNG",
+    "bytes": 4016,
+    "size_kb": 3.92
+  },
+  "apple-touch-icon.png": {
+    "path": "assets/logo/apple-touch-icon.png",
+    "width": 180,
+    "height": 180,
+    "format": "PNG",
+    "bytes": 20304,
+    "size_kb": 19.83
+  },
+  "og-image.jpg": {
+    "path": "assets/logo/og-image.jpg",
+    "width": 1200,
+    "height": 630,
+    "format": "JPG",
+    "bytes": 54762,
+    "size_kb": 53.48
+  },
+  "og-image.webp": {
+    "path": "assets/logo/og-image.webp",
+    "width": 1200,
+    "height": 630,
+    "format": "WEBP",
+    "bytes": 25126,
+    "size_kb": 24.54
+  }
+}

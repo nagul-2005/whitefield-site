@@ -750,6 +750,11 @@ p:last-child {
   margin-block-end: var(--space-xs);
 }
 
+.footer-brand img {
+  max-block-size: 38px;
+  inline-size: auto;
+}
+
 .footer-brand p {
   color: var(--text-inverse-muted);
   font-size: var(--text-sm);

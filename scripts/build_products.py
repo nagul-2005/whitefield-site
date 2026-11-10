@@ -315,13 +315,22 @@ def build_pipeline():
         search_tokens = [name, brand, model, sku, target_category]
         search_text = " ".join([t for t in search_tokens if t]).lower()
 
-        # Image check
+        # Image selection: prioritize real photo, then generated WebP placeholder, then category card
         img_rel_dir = os.path.join("assets", "img", "products")
-        specific_img = f"{sku}.jpg"
-        if os.path.exists(os.path.join(img_rel_dir, specific_img)):
-            image_path = f"assets/img/products/{specific_img}"
+        specific_jpg = f"{sku}.jpg"
+        specific_webp = f"{sku}.webp"
+        specific_png = f"{sku}.png"
+
+        if os.path.exists(os.path.join(img_rel_dir, specific_jpg)):
+            image_path = f"assets/img/products/{specific_jpg}"
+        elif os.path.exists(os.path.join(img_rel_dir, specific_png)):
+            image_path = f"assets/img/products/{specific_png}"
+        elif os.path.exists(os.path.join(img_rel_dir, specific_webp)):
+            image_path = f"assets/img/products/{specific_webp}"
         else:
-            image_path = "assets/img/products/placeholder.svg"
+            image_path = f"assets/img/products/cat-{cat_slug}.webp"
+
+        category_fallback_img = f"assets/img/products/cat-{cat_slug}.webp"
 
         is_featured = sku in FEATURED_SKUS
 
@@ -337,6 +346,7 @@ def build_pipeline():
             "slug": prod_slug,
             "search_text": search_text,
             "image": image_path,
+            "category_image": category_fallback_img,
             "featured": is_featured
         }
 
