@@ -1,0 +1,162 @@
+[
+  {
+    "name": "Apple",
+    "slug": "apple",
+    "count": 38
+  },
+  {
+    "name": "Sony",
+    "slug": "sony",
+    "count": 28
+  },
+  {
+    "name": "JBL",
+    "slug": "jbl",
+    "count": 27
+  },
+  {
+    "name": "Fujifilm",
+    "slug": "fujifilm",
+    "count": 20
+  },
+  {
+    "name": "HP",
+    "slug": "hp",
+    "count": 5
+  },
+  {
+    "name": "Anker",
+    "slug": "anker",
+    "count": 4
+  },
+  {
+    "name": "Black&Decker",
+    "slug": "blackdecker",
+    "count": 2
+  },
+  {
+    "name": "Braun",
+    "slug": "braun",
+    "count": 2
+  },
+  {
+    "name": "DJI",
+    "slug": "dji",
+    "count": 2
+  },
+  {
+    "name": "Insta360",
+    "slug": "insta360",
+    "count": 2
+  },
+  {
+    "name": "Karcher",
+    "slug": "karcher",
+    "count": 2
+  },
+  {
+    "name": "Lexar",
+    "slug": "lexar",
+    "count": 2
+  },
+  {
+    "name": "SanDisk",
+    "slug": "sandisk",
+    "count": 2
+  },
+  {
+    "name": "Silhouettes",
+    "slug": "silhouettes",
+    "count": 2
+  },
+  {
+    "name": "Xbox",
+    "slug": "xbox",
+    "count": 2
+  },
+  {
+    "name": "Atari",
+    "slug": "atari",
+    "count": 1
+  },
+  {
+    "name": "Benro",
+    "slug": "benro",
+    "count": 1
+  },
+  {
+    "name": "Bissel",
+    "slug": "bissel",
+    "count": 1
+  },
+  {
+    "name": "Canon",
+    "slug": "canon",
+    "count": 1
+  },
+  {
+    "name": "D-Link",
+    "slug": "d-link",
+    "count": 1
+  },
+  {
+    "name": "ESR",
+    "slug": "esr",
+    "count": 1
+  },
+  {
+    "name": "Eufy",
+    "slug": "eufy",
+    "count": 1
+  },
+  {
+    "name": "HMD",
+    "slug": "hmd",
+    "count": 1
+  },
+  {
+    "name": "Hahnel",
+    "slug": "hahnel",
+    "count": 1
+  },
+  {
+    "name": "Hama",
+    "slug": "hama",
+    "count": 1
+  },
+  {
+    "name": "Microsoft",
+    "slug": "microsoft",
+    "count": 1
+  },
+  {
+    "name": "Motorola",
+    "slug": "motorola",
+    "count": 1
+  },
+  {
+    "name": "Nespresso",
+    "slug": "nespresso",
+    "count": 1
+  },
+  {
+    "name": "Nikon",
+    "slug": "nikon",
+    "count": 1
+  },
+  {
+    "name": "Remington",
+    "slug": "remington",
+    "count": 1
+  },
+  {
+    "name": "Samsung",
+    "slug": "samsung",
+    "count": 1
+  },
+  {
+    "name": "Yashica",
+    "slug": "yashica",
+    "count": 1
+  }
+]

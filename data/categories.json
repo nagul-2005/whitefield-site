@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Audio",
+    "slug": "audio",
+    "count": 41,
+    "description": "High-fidelity portable speakers, wireless noise-cancelling headphones, and sound equipment."
+  },
+  {
+    "name": "Laptops & Accessories",
+    "slug": "laptops-accessories",
+    "count": 26,
+    "description": "Premium ultrabooks, AI-powered laptops, keyboards, and protective tech bags."
+  },
+  {
+    "name": "Cameras",
+    "slug": "cameras",
+    "count": 22,
+    "description": "Mirrorless cameras, 4K gimbal creators, instant cameras, and security optics."
+  },
+  {
+    "name": "Camera Accessories",
+    "slug": "camera-accessories",
+    "count": 12,
+    "description": "Genuine instant film packs, stable tripods, camera bags, and maintenance gear."
+  },
+  {
+    "name": "Mobiles & Tablets",
+    "slug": "mobiles-tablets",
+    "count": 8,
+    "description": "Flagship smartphones, pro tablets, feature phones, and smart remotes."
+  },
+  {
+    "name": "Mobile Accessories",
+    "slug": "mobile-accessories",
+    "count": 11,
+    "description": "MagSafe cases, fast charging adapters, and durable braided cables."
+  },
+  {
+    "name": "Wearables",
+    "slug": "wearables",
+    "count": 2,
+    "description": "Lifestyle designer eyewear and wearable smart accessories."
+  },
+  {
+    "name": "Gaming",
+    "slug": "gaming",
+    "count": 17,
+    "description": "Next-gen PlayStation consoles, DualSense wireless controllers, and title editions."
+  },
+  {
+    "name": "Home & Personal Care",
+    "slug": "home-personal-care",
+    "count": 10,
+    "description": "Smart body scales, wet & dry epilators, beard trimmers, and coffee capsules."
+  },
+  {
+    "name": "Storage, Office & Software",
+    "slug": "storage-office-software",
+    "count": 8,
+    "description": "Professional high-speed SDXC cards, original ink cartridges, and operating software."
+  }
+]
