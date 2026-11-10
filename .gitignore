@@ -1,0 +1,14 @@
+# Environment variables
+.env
+
+# Dependencies and caches
+node_modules/
+__pycache__/
+*.pyc
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Source logos archive (processed logos live in assets/logo)
+assets/logo-source/
