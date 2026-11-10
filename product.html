@@ -14,9 +14,10 @@
   <meta property="og:image" content="assets/logo/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:type" content="website">
+  <meta property="og:type" content="product">
   <link rel="stylesheet" href="assets/css/main.css">
   <script type="module" src="assets/js/layout.js"></script>
+  <script type="module" src="assets/js/product-detail.js"></script>
 </head>
 <body>
   <!-- Skip to main content for accessibility -->
@@ -27,35 +28,14 @@
 
   <!-- Main Content Area -->
   <main id="main-content">
-    <div class="container" style="padding-block: var(--space-md);">
-      <nav aria-label="Breadcrumb">
-        <ol class="flex items-center gap-xs text-sm" style="color: var(--text-muted);">
-          <li><a href="index.html" class="footer-link">Home</a></li>
-          <li aria-hidden="true">&rsaquo;</li>
-          <li><a href="products.html" class="footer-link">Products</a></li>
-          <li aria-hidden="true">&rsaquo;</li>
-          <li aria-current="page" id="breadcrumb-current">Product Details</li>
-        </ol>
-      </nav>
-    </div>
-
-    <section class="section" style="padding-block-start: var(--space-sm);">
-      <div class="container">
-        <!-- Reusable Product Detail Container (populated via URL param in Part 5) -->
-        <div id="product-detail-container" class="card" style="padding: var(--space-xl);">
-          <div class="text-center" style="padding-block: var(--space-lg);">
-            <span class="badge badge-gold" style="margin-block-end: var(--space-xs);">Detail View Template</span>
-            <h2>Product Details Template</h2>
-            <p class="text-muted" style="max-inline-size: 520px; margin-inline: auto;">
-              Dynamic detail rendering based on <code>?sku=...</code> query parameter, including WhatsApp quotation links and spec validation, will be connected in Part 5.
-            </p>
-            <div style="margin-block-start: var(--space-md);">
-              <a href="products.html" class="btn btn-outline">&larr; Return to Catalog</a>
-            </div>
-          </div>
-        </div>
+    <div id="product-detail-app">
+      <!-- Loading Placeholder -->
+      <div class="container" style="padding-block: var(--space-3xl); text-align: center;">
+        <span class="badge badge-gold" style="margin-block-end: var(--space-xs);">Inventory Catalog</span>
+        <h2>Loading Product Details...</h2>
+        <p class="text-muted">Fetching specifications and real-time quotation data.</p>
       </div>
-    </section>
+    </div>
   </main>
 
   <!-- Injected Footer -->
