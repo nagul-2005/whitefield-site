@@ -344,6 +344,7 @@ p:last-child {
   align-items: center;
   justify-content: center;
   gap: var(--space-xs);
+  min-block-size: 44px;
   padding-block: 0.75rem;
   padding-inline: 1.35rem;
   font-size: var(--text-sm);
@@ -608,6 +609,7 @@ p:last-child {
 .form-select,
 .form-textarea {
   inline-size: 100%;
+  min-block-size: 44px;
   padding-block: 0.75rem;
   padding-inline: 1rem;
   font-size: var(--text-base);
