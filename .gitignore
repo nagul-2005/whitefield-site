@@ -5,6 +5,8 @@
 node_modules/
 __pycache__/
 *.pyc
+*.zip
+package-lock.json
 
 # OS specific files
 .DS_Store

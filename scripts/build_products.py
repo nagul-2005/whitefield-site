@@ -482,7 +482,7 @@ def generate_report(total_products, categories, brands, missing_models, missing_
         "## 5. Client Data Warnings: Suspicious Brand Assignments",
         "",
         "> [!WARNING]",
-        "> Per **AGENT_RULES.md**, brands were **not silently modified**. The following items have suspicious brand assignments in the supplier CSV and should be verified with the client:",
+        "> Per core data integrity rules, brands were **not silently modified**. The following items have suspicious brand assignments in the supplier CSV and should be verified with the client:",
         "",
         "| SKU | Assigned Brand | Flagged Issue / Recommended Client Action |",
         "| :--- | :--- | :--- |"
