@@ -12,3 +12,5 @@ Thumbs.db
 
 # Source logos archive (processed logos live in assets/logo)
 assets/logo-source/
+
+.vercel
