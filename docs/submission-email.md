@@ -19,7 +19,7 @@ Thank you for the opportunity to complete this comprehensive technical task for 
 - **Internal Human Review Desk**:  
   `https://whitefield-trading-preview.netlify.app/review.html` *(noindex, unlinked in menu)*
 - **Private GitHub Repository**:  
-  `https://github.com/nagulpranav/whitefield-trading-site`  
+  `https://github.com/nagul-2005/whitefiled-site`  
   *(Collaborator access invited: `shemeer@whitefieldtrading.com`)*
 - **Fallback ZIP Archive**:  
   A clean, standalone archive (`whitefield_trading_submission.zip`, 2.68 MB) excluding `.env` and `node_modules` is attached to this email / available via Google Drive: `[INSERT GOOGLE DRIVE LINK]`.
