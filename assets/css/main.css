@@ -2583,6 +2583,38 @@ body.menu-open {
   margin-block-start: 2px;
 }
 
+/* Strategic Presence Location Card Actions (Mobile First Responsive) */
+.about-location-actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  margin-block-start: var(--space-lg);
+  inline-size: 100%;
+}
+
+.about-location-actions .btn {
+  inline-size: 100%;
+  justify-content: center;
+  text-align: center;
+  padding-block: 0.75rem;
+  padding-inline: 1.25rem;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  min-block-size: 44px;
+}
+
+@media (min-width: 640px) {
+  .about-location-actions {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+
+  .about-location-actions .btn {
+    inline-size: auto;
+  }
+}
+
 /* Form Validation & State Feedback */
 .form-control.is-invalid,
 .form-textarea.is-invalid {
