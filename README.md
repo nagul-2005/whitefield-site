@@ -6,7 +6,10 @@ A production-grade, 5-page static lead-generation website for **Whitefield Tradi
 
 ## 1. Project Overview & Quick Start (< 5 Minutes)
 
-You can run this entire project locally with zero npm builds or third-party package installations:
+- **Live Production URL**: **[https://whitefiled-site.vercel.app](https://whitefiled-site.vercel.app)**
+- **GitHub Repository**: **[https://github.com/nagul-2005/whitefiled-site](https://github.com/nagul-2005/whitefiled-site)**
+
+You can also run this entire project locally with zero npm builds or third-party package installations:
 
 ```bash
 # 1. Clone or extract the repository

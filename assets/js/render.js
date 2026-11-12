@@ -30,7 +30,7 @@ export function renderProductCard(product) {
     <article class="product-card" data-sku="${escapeHtml(product.sku)}">
       <a href="${detailUrl}" class="product-card-img-wrap" aria-label="${altText}">
         <img 
-          src="${escapeHtml(product.image)}" 
+          src="${escapeHtml(product.image)}?v=2" 
           alt="${altText}" 
           width="600" 
           height="600" 

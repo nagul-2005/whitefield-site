@@ -14,10 +14,10 @@ Thank you for the opportunity to complete this comprehensive technical task for 
 
 ### 1. Project Links & Deliverables
 
-- **Live Preview Site (Netlify)**:  
-  `https://whitefield-trading-preview.netlify.app` *(or your assigned Netlify/Vercel URL)*
+- **Live Preview Site (Vercel)**:  
+  `https://whitefiled-site.vercel.app`
 - **Internal Human Review Desk**:  
-  `https://whitefield-trading-preview.netlify.app/review.html` *(noindex, unlinked in menu)*
+  `https://whitefiled-site.vercel.app/review.html` *(noindex, unlinked in menu)*
 - **Private GitHub Repository**:  
   `https://github.com/nagul-2005/whitefiled-site`  
   *(Collaborator access invited: `shemeer@whitefieldtrading.com`)*

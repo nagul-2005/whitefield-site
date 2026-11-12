@@ -270,7 +270,7 @@ class ProductDetailApp {
               <div class="detail-img-card card">
                 <img 
                   id="detail-main-img" 
-                  src="${escapeHtml(product.image)}" 
+                  src="${escapeHtml(product.image)}?v=2" 
                   alt="${escapeHtml(product.brand)} ${escapeHtml(product.short_name)}" 
                   width="600" 
                   height="600"
