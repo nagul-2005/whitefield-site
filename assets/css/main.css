@@ -1260,22 +1260,31 @@ body.menu-open {
   display: flex;
   flex-direction: column;
   gap: var(--space-md);
+  inline-size: 100%;
 }
 
 .catalog-sidebar {
   display: none;
 }
 
+.catalog-content {
+  min-inline-size: 0;
+  inline-size: 100%;
+  max-inline-size: 100%;
+}
+
 @media (min-width: 992px) {
   .catalog-layout {
     display: grid;
-    grid-template-columns: 280px 1fr;
+    grid-template-columns: 260px minmax(0, 1fr);
     align-items: flex-start;
     gap: var(--space-xl);
   }
 
   .catalog-sidebar {
     display: block;
+    inline-size: 260px;
+    flex-shrink: 0;
   }
 }
 
@@ -1534,6 +1543,7 @@ body.menu-open {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: var(--space-sm);
+  inline-size: 100%;
 }
 
 @media (min-width: 768px) {
@@ -1547,6 +1557,13 @@ body.menu-open {
   .products-grid {
     grid-template-columns: repeat(4, 1fr);
     gap: var(--space-md);
+  }
+}
+
+/* Specific grid inside catalog layout to balance columns against the 260px sidebar */
+@media (min-width: 992px) and (max-width: 1599px) {
+  .catalog-content .products-grid {
+    grid-template-columns: repeat(3, 1fr);
   }
 }
 
@@ -2796,6 +2813,7 @@ body.menu-open {
 /* 3. Horizontal Brand Carousel Strip on Catalog (Inspired by Grand Stores & Apple) */
 .brand-carousel-bar {
   inline-size: 100%;
+  max-inline-size: 100%;
   overflow: hidden;
   margin-block-end: var(--space-md);
   padding-block-end: var(--space-2xs);
@@ -2806,6 +2824,8 @@ body.menu-open {
   align-items: center;
   gap: var(--space-xs);
   overflow-x: auto;
+  inline-size: 100%;
+  max-inline-size: 100%;
   padding-block: var(--space-2xs);
   padding-inline-start: 2px;
   padding-inline-end: var(--space-md);
