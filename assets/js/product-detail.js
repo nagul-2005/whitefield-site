@@ -299,6 +299,18 @@ class ProductDetailApp {
                 <span class="detail-price-hint">Quotation provided immediately via WhatsApp or Trade Email</span>
               </div>
 
+              <!-- Live Warehouse Availability & Trust Signal -->
+              <div class="detail-trust-card card" style="margin-block-start: var(--space-md); padding: var(--space-md); background: var(--surface-subtle); border: 1px solid var(--border-light);">
+                <div class="flex items-center gap-xs" style="margin-block-end: 6px;">
+                  <span class="stock-pulse-indicator" aria-hidden="true"></span>
+                  <span style="font-weight: 700; font-size: var(--text-sm); color: var(--green-darkest);">Ready Stock &bull; Deira, Dubai Distribution Hub</span>
+                </div>
+                <div class="flex flex-col gap-2xs text-xs text-muted">
+                  <span>🚚 Same-Day / 24h UAE Warehouse Dispatch &bull; Export Shipping Ready</span>
+                  <span>🛡️ 100% Genuine Manufacturer Hardware Assurance</span>
+                </div>
+              </div>
+
               <!-- Desktop & Tablet Action Buttons -->
               <div class="detail-actions">
                 <a href="${waUrl}" class="btn btn-whatsapp btn-lg btn-action-primary" target="_blank" rel="noopener noreferrer">
@@ -356,7 +368,13 @@ class ProductDetailApp {
 
               <!-- Specifications Table -->
               <div class="detail-specs-card card" style="margin-block-start: var(--space-lg);">
-                <h3>Product Specifications</h3>
+                <div class="flex items-center justify-between flex-wrap gap-xs" style="margin-block-end: var(--space-sm);">
+                  <h3 style="margin: 0;">Product Specifications</h3>
+                  <button type="button" id="copy-specs-btn" class="btn btn-outline btn-xs" aria-label="Copy specifications for quotation">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                    <span id="copy-specs-text">Copy Specifications</span>
+                  </button>
+                </div>
                 <table class="specs-table">
                   <tbody>
                     ${specsHtml}
@@ -432,6 +450,41 @@ class ProductDetailApp {
         } catch (e) {
           // Fallback if clipboard API blocked
           prompt('Copy product link:', window.location.href);
+        }
+      });
+    }
+
+    // Setup Copy Specifications Interaction (B2B Procurement Quote Action)
+    const copySpecsBtn = document.getElementById('copy-specs-btn');
+    const copySpecsText = document.getElementById('copy-specs-text');
+    if (copySpecsBtn && copySpecsText) {
+      copySpecsBtn.addEventListener('click', async () => {
+        const specsSummary = [
+          `Whitefield Trading Co. L.L.C. - Quotation Reference`,
+          `Product: ${product.name}`,
+          `SKU: ${product.sku}`,
+          product.model ? `Model: ${product.model}` : null,
+          product.brand ? `Brand: ${product.brand}` : null,
+          `Category: ${product.category}`,
+          product.ean ? `EAN: ${product.ean}` : null,
+          `Pricing: Price on request`,
+          `Availability: Ready Stock in Deira Showroom, Dubai`,
+          `URL: ${window.location.href}`
+        ].filter(Boolean).join('\n');
+
+        try {
+          await navigator.clipboard.writeText(specsSummary);
+          const origLabel = copySpecsText.textContent;
+          copySpecsText.textContent = '✓ Copied Specs!';
+          copySpecsBtn.classList.add('btn-primary');
+          copySpecsBtn.classList.remove('btn-outline');
+          setTimeout(() => {
+            copySpecsText.textContent = origLabel;
+            copySpecsBtn.classList.remove('btn-primary');
+            copySpecsBtn.classList.add('btn-outline');
+          }, 2500);
+        } catch (e) {
+          prompt('Copy specifications:', specsSummary);
         }
       });
     }

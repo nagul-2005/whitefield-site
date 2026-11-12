@@ -179,6 +179,23 @@ export class FilterManager {
     this.onStateChange();
   }
 
+  setSingleBrand(brand) {
+    this.state.brands.clear();
+    if (brand) {
+      this.state.brands.add(brand);
+    }
+    this.state.page = 1;
+    this.writeToUrl();
+    this.onStateChange();
+  }
+
+  clearBrands() {
+    this.state.brands.clear();
+    this.state.page = 1;
+    this.writeToUrl();
+    this.onStateChange();
+  }
+
   setSearchQuery(q) {
     this.state.query = q.trim();
     this.state.page = 1;

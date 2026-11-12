@@ -100,6 +100,35 @@ class ContactApp {
 
     this.form.addEventListener('submit', (e) => this.handleSubmit(e));
 
+    // B2B Wholesale Quantity Tier Preset Buttons
+    const tierBtns = this.form.querySelectorAll('.quantity-tier-btn');
+    const quantityInput = document.getElementById('form-quantity');
+    const messageInput = document.getElementById('form-message');
+
+    tierBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        tierBtns.forEach(b => {
+          b.classList.remove('active');
+          b.classList.remove('btn-primary');
+          b.classList.add('btn-outline');
+        });
+        btn.classList.add('active');
+        btn.classList.remove('btn-outline');
+        btn.classList.add('btn-primary');
+
+        const qty = btn.dataset.qty;
+        const tier = btn.dataset.tier;
+        if (quantityInput) {
+          quantityInput.value = qty;
+        }
+
+        // Add a helpful note if message input is empty or boilerplate
+        if (messageInput && (!messageInput.value || messageInput.value.includes('Order Tier:'))) {
+          messageInput.value = `Quotation request for ${tier} volume (${qty} units). Please confirm stock availability, wholesale price, and UAE dispatch timing.`;
+        }
+      });
+    });
+
     // Clear validation error on input
     const inputs = this.form.querySelectorAll('input, textarea');
     inputs.forEach(input => {

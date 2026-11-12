@@ -2727,4 +2727,133 @@ body.menu-open {
   gap: var(--space-xs);
 }
 
+/* ==========================================================================
+   Frontend Design Enhancements (UAE Benchmark Features)
+   ========================================================================== */
+
+/* 1. Quick Spec Pills on Product Grid Cards (Inspired by iSTYLE & noon) */
+.product-card-spec-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-block-start: var(--space-2xs);
+  margin-block-end: var(--space-xs);
+}
+
+.spec-pill {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  padding: 2px 7px;
+  border-radius: var(--radius-xs);
+  background-color: var(--surface-subtle);
+  color: var(--green-darkest);
+  border: 1px solid var(--border-light);
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+
+/* 2. Deira Showroom Live Stock & Dispatch Pulse (Inspired by Sony World / Jumbo) */
+.stock-pulse-indicator {
+  inline-size: 8px;
+  block-size: 8px;
+  border-radius: 50%;
+  background-color: var(--whatsapp-green);
+  display: inline-block;
+  box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+  animation: stockPulse 2s infinite;
+}
+
+@keyframes stockPulse {
+  0% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+  }
+  70% {
+    transform: scale(1);
+    box-shadow: 0 0 0 6px rgba(37, 211, 102, 0);
+  }
+  100% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+  }
+}
+
+/* 3. Horizontal Brand Carousel Strip on Catalog (Inspired by Grand Stores & Apple) */
+.brand-carousel-bar {
+  inline-size: 100%;
+  overflow: hidden;
+  margin-block-end: var(--space-md);
+  padding-block-end: var(--space-2xs);
+}
+
+.brand-carousel-track {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+  overflow-x: auto;
+  padding-block: var(--space-2xs);
+  padding-inline-start: 2px;
+  padding-inline-end: var(--space-md);
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.brand-carousel-track::-webkit-scrollbar {
+  display: none;
+}
+
+.brand-carousel-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  background-color: var(--surface-card);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-pill);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--text-muted);
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: all var(--transition-fast);
+}
+
+.brand-carousel-pill:hover {
+  border-color: var(--gold);
+  color: var(--green-darkest);
+  transform: translateY(-1px);
+}
+
+.brand-carousel-pill.active {
+  background-color: var(--green-darkest);
+  border-color: var(--green-darkest);
+  color: #FFFFFF;
+}
+
+.brand-carousel-pill .pill-count {
+  font-size: 0.6875rem;
+  opacity: 0.75;
+  background-color: rgba(0, 0, 0, 0.08);
+  padding: 1px 6px;
+  border-radius: var(--radius-pill);
+}
+
+.brand-carousel-pill.active .pill-count {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: #FFFFFF;
+}
+
+/* 4. Wholesale Quantity Tier Preset Buttons (Inspired by Sharaf DGBusiness) */
+.quantity-tier-btn {
+  font-weight: 600;
+  transition: all var(--transition-fast);
+}
+
+.quantity-tier-btn.active {
+  background-color: var(--gold) !important;
+  color: var(--green-darkest) !important;
+  border-color: var(--gold-dark) !important;
+}
+
 

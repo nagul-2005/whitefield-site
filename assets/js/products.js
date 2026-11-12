@@ -289,6 +289,46 @@ class CatalogApp {
     };
     bindBrandListeners(this.desktopBrandList);
     bindBrandListeners(this.mobileBrandList);
+
+    // 3. Horizontal Brand Carousel Track (Apple, Sony, JBL, DJI, Fujifilm, etc.)
+    const carouselTrack = document.getElementById('brand-carousel-track');
+    if (carouselTrack) {
+      const topBrands = [...this.brands]
+        .filter(b => (brandCounts[b.name] || 0) > 0)
+        .sort((a, b) => (brandCounts[b.name] || 0) - (brandCounts[a.name] || 0))
+        .slice(0, 14);
+
+      const allSelected = state.brands.size === 0;
+      let trackHtml = `
+        <button type="button" class="brand-carousel-pill ${allSelected ? 'active' : ''}" data-brand="" aria-label="Show all brands">
+          <span class="pill-name">All Brands</span>
+        </button>
+      `;
+
+      topBrands.forEach(b => {
+        const isSelected = state.brands.has(b.name);
+        const count = brandCounts[b.name] || 0;
+        trackHtml += `
+          <button type="button" class="brand-carousel-pill ${isSelected ? 'active' : ''}" data-brand="${escapeHtml(b.name)}" aria-label="Filter by ${escapeHtml(b.name)}">
+            <span class="pill-name">${escapeHtml(b.name)}</span>
+            <span class="pill-count">${count}</span>
+          </button>
+        `;
+      });
+
+      carouselTrack.innerHTML = trackHtml;
+
+      carouselTrack.querySelectorAll('.brand-carousel-pill').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const bName = btn.dataset.brand;
+          if (!bName) {
+            this.filterManager.clearBrands();
+          } else {
+            this.filterManager.setSingleBrand(bName);
+          }
+        });
+      });
+    }
   }
 
   render() {

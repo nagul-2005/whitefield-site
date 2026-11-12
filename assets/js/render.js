@@ -7,6 +7,62 @@ import { formatWhatsAppLink, escapeHtml } from './layout.js';
 import { setupImageFallback } from './utils.js';
 
 /**
+ * Extract 2-3 prominent hardware specifications or feature tags
+ * @param {Object} product
+ * @returns {Array<string>}
+ */
+export function extractQuickSpecs(product) {
+  const pills = [];
+  const name = product.name || '';
+
+  // 1. Hardware chipset / CPU
+  const chipMatch = name.match(/\b(M[1-4](?:\s*(?:Pro|Max))?|Ryzen\s*(?:AI)?\s*[\d\-]+|Core\s*Ultra\s*\d+|A1[5-8]\s*Bionic|A18\s*Pro)\b/i);
+  if (chipMatch) pills.push(chipMatch[1]);
+
+  // 2. RAM capacity
+  const ramMatch = name.match(/(\d+\s*GB)\s*(?:RAM|LPDDR)/i);
+  if (ramMatch) pills.push(`${ramMatch[1]} RAM`);
+
+  // 3. Storage capacity
+  const storageMatch = name.match(/(\d+\s*(?:GB|TB))\s*(?:SSD|Storage)?/i);
+  if (storageMatch) {
+    const val = storageMatch[1].toUpperCase();
+    if (!ramMatch || val !== ramMatch[1].toUpperCase()) {
+      pills.push(val);
+    }
+  }
+
+  // 4. Display or Resolution
+  const dispMatch = name.match(/(\d+(?:\.\d+)?["']|\d+(?:\.\d+)?\s*Inch|\b2K\b|\b4K\b|\bOLED\b|\bRetina\b)/i);
+  if (dispMatch && pills.length < 3) pills.push(dispMatch[1].replace(/["']/g, '-inch'));
+
+  // 5. Regional Layout
+  const kbMatch = name.match(/(Arabic\s*\/\s*English|AR\/EN|Arabic\s*Keyboard)/i);
+  if (kbMatch && pills.length < 3) pills.push('Arabic/English');
+
+  // 6. Camera lens
+  const lensMatch = name.match(/(\d+[\s\-]+\d+mm|\d+mm\s*f\/[\d\.]+)/i);
+  if (lensMatch && pills.length < 3) pills.push(lensMatch[1]);
+
+  // 7. Fallback to AI tags if few hardware pills detected
+  if (pills.length < 2 && Array.isArray(product.ai_tags) && product.ai_tags.length > 0) {
+    const brandLower = (product.brand || '').toLowerCase();
+    const skuLower = (product.sku || '').toLowerCase();
+    for (const t of product.ai_tags) {
+      const clean = t.replace(/-/g, ' ').replace(/\b\w/g, l => l.toUpperCase());
+      const cLow = clean.toLowerCase();
+      if (cLow.includes(brandLower) || cLow.includes(skuLower)) continue;
+      if (!pills.some(p => p.toLowerCase() === cLow)) {
+        pills.push(clean);
+      }
+      if (pills.length >= 2) break;
+    }
+  }
+
+  return pills.slice(0, 3);
+}
+
+/**
  * Render single product card
  * @param {Object} product
  * @returns {string} HTML string
@@ -24,6 +80,12 @@ export function renderProductCard(product) {
   // Variant badge (Make variant cards distinguishable)
   const variantHtml = product.variant 
     ? `<span class="badge badge-gold product-card-variant" title="Variant: ${escapeHtml(product.variant)}">${escapeHtml(product.variant)}</span>` 
+    : '';
+
+  // Quick Spec Pills (Extract key hardware specs or features for instant scanning)
+  const quickSpecs = extractQuickSpecs(product);
+  const specPillsHtml = quickSpecs.length > 0
+    ? `<div class="product-card-spec-pills" aria-label="Key specifications">${quickSpecs.map(s => `<span class="spec-pill">${escapeHtml(s)}</span>`).join('')}</div>`
     : '';
 
   return `
@@ -54,6 +116,8 @@ export function renderProductCard(product) {
         </h3>
 
         ${modelHtml}
+
+        ${specPillsHtml}
 
         ${product.ai_description ? `
           <p class="product-card-desc" title="${escapeHtml(product.ai_description)}">
