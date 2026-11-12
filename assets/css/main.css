@@ -1288,6 +1288,21 @@ body.menu-open {
   border: 1px solid var(--border-light);
   border-radius: var(--radius-md);
   background-color: var(--surface-card);
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-light) transparent;
+}
+
+.sidebar-sticky::-webkit-scrollbar {
+  inline-size: 5px;
+}
+
+.sidebar-sticky::-webkit-scrollbar-thumb {
+  background-color: var(--border-light);
+  border-radius: var(--radius-pill);
+}
+
+.sidebar-sticky::-webkit-scrollbar-track {
+  background: transparent;
 }
 
 .sidebar-header {

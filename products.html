@@ -36,14 +36,16 @@
 
   <!-- Main Content Area -->
   <main id="main-content">
-    <!-- Catalog Header Banner -->
-    <section class="section section-dark" style="padding-block: clamp(1.75rem, 3.5vw, 2.75rem);">
-      <div class="container text-center">
-        <span class="eyebrow">Wholesale &amp; Retail Inventory</span>
-        <h1>Product Showcase &amp; Catalog</h1>
-        <p class="text-muted" style="max-inline-size: 640px; margin-inline: auto;">
-          Explore our certified genuine catalog of electronics, cameras, audio equipment, and accessories. All prices available on request via WhatsApp.
-        </p>
+    <!-- Catalog Header Banner (Clean, compact, no awkward scroll clipping) -->
+    <section class="catalog-header-bar" style="background: var(--surface-subtle); border-block-end: 1px solid var(--border-light); padding-block: var(--space-md);">
+      <div class="container flex justify-between items-center flex-wrap gap-xs">
+        <div>
+          <span class="eyebrow" style="margin-block-end: 2px;">Verified UAE Distribution</span>
+          <h1 style="font-size: var(--text-2xl); margin: 0; color: var(--green-darkest);">Product Showcase &amp; Catalog</h1>
+        </div>
+        <div class="text-xs text-muted">
+          <span>157 Wholesale SKUs &bull; Ready Stock Deira &bull; Inquire via WhatsApp</span>
+        </div>
       </div>
     </section>
 
@@ -66,7 +68,7 @@
                     type="search" 
                     id="catalog-search-input" 
                     class="form-control form-control-sm" 
-                    placeholder="Search name, model, SKU..."
+                    placeholder="Search catalog or SKU..."
                     autocomplete="off"
                   >
                 </div>

@@ -308,9 +308,10 @@ class CatalogApp {
       topBrands.forEach(b => {
         const isSelected = state.brands.has(b.name);
         const count = brandCounts[b.name] || 0;
+        const displayName = b.name.replace(/&(?!\s)/g, ' & ');
         trackHtml += `
           <button type="button" class="brand-carousel-pill ${isSelected ? 'active' : ''}" data-brand="${escapeHtml(b.name)}" aria-label="Filter by ${escapeHtml(b.name)}">
-            <span class="pill-name">${escapeHtml(b.name)}</span>
+            <span class="pill-name">${escapeHtml(displayName)}</span>
             <span class="pill-count">${count}</span>
           </button>
         `;
