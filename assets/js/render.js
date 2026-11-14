@@ -130,7 +130,6 @@ export function renderProductCard(product) {
     </article>
   `;
 }
-}
 
 /**
  * Render empty state

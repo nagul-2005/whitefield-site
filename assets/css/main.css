@@ -301,8 +301,16 @@ h1, h2, h3, h4, h5, h6 {
 .section-dark h1,
 .section-dark h2,
 .section-dark h3,
-.section-dark h4 {
-  color: var(--text-inverse);
+.section-dark h4,
+.hero-section h1,
+.hero-section h2,
+.hero-section h3,
+.hero-section h4,
+.enquiry-band h1,
+.enquiry-band h2,
+.enquiry-band h3,
+.enquiry-band h4 {
+  color: #FFFFFF !important;
 }
 
 h1, .h1 { font-size: var(--text-4xl); }
@@ -402,14 +410,20 @@ p:last-child {
 }
 
 /* Inverted Outline for Dark sections */
-.section-dark .btn-outline {
-  color: var(--gold);
-  border-color: var(--gold);
+.section-dark .btn-outline,
+.enquiry-band .btn-outline,
+.hero-section .btn-outline {
+  color: #FFFFFF !important;
+  border-color: rgba(255, 255, 255, 0.4) !important;
+  background-color: rgba(255, 255, 255, 0.12) !important;
 }
 
-.section-dark .btn-outline:hover {
-  background-color: var(--gold);
-  color: var(--green-darkest);
+.section-dark .btn-outline:hover,
+.enquiry-band .btn-outline:hover,
+.hero-section .btn-outline:hover {
+  background-color: rgba(255, 255, 255, 0.25) !important;
+  border-color: #F2C777 !important;
+  color: #F2C777 !important;
 }
 
 /* WhatsApp Enquiry Button: Official WhatsApp green */
@@ -578,10 +592,10 @@ p:last-child {
   position: sticky;
   inset-block-start: 0;
   z-index: 1000;
-  background-color: var(--green);
-  color: var(--text-inverse);
-  box-shadow: var(--shadow-sm);
-  border-block-end: 2px solid var(--gold);
+  background-color: transparent;
+  color: var(--text-main);
+  box-shadow: none;
+  border-block-end: none;
 }
 
 /* Top Utility Bar (Tablet & Desktop >= 768px) */
@@ -871,11 +885,21 @@ body.menu-open {
    ========================================================================== */
 .site-footer {
   margin-block-start: auto;
-  background-color: var(--green-darkest);
-  color: var(--text-inverse-muted);
-  padding-block-start: var(--space-3xl);
-  padding-block-end: var(--space-xl);
-  border-block-start: 3px solid var(--gold);
+  background-color: #033D21;
+  color: #FFFFFF;
+  padding-block-start: 0;
+  padding-block-end: 0;
+  border-block-start: none;
+}
+
+.footer-col h3,
+.footer-col h4,
+.site-footer h3,
+.site-footer h4,
+footer h3,
+footer h4 {
+  color: #FFFFFF !important;
+  font-family: var(--font-heading);
 }
 
 .footer-main-grid {
