@@ -3,54 +3,196 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details | Whitefield Trading Co. L.L.C. Dubai</title>
+  <meta name="description" content="View genuine consumer electronics specifications and trade availability from Whitefield Trading in Deira, Dubai. Enquire directly on WhatsApp.">
   <meta name="robots" content="noindex, nofollow">
-  <title>Product Details | Whitefield Trading Co. L.L.C.</title>
-  <meta name="description" content="Product specifications, genuine brand assurance, and direct WhatsApp quotation enquiry.">
-  <link rel="canonical" href="https://whitefieldtrading.com/product.html">
+  
   <link rel="icon" type="image/png" sizes="32x32" href="assets/logo/favicon-32.png">
   <link rel="icon" type="image/png" sizes="64x64" href="assets/logo/favicon-64.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/logo/apple-touch-icon.png">
-  <link rel="preload" as="image" href="assets/logo/logo-header.webp" type="image/webp">
-  <meta property="og:site_name" content="Whitefield Trading Co. L.L.C.">
-  <meta property="og:title" content="Product Details | Whitefield Trading Co. L.L.C.">
-  <meta property="og:description" content="Product specifications, genuine brand assurance, and direct WhatsApp quotation enquiry.">
-  <meta property="og:image" content="assets/logo/og-image.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:url" content="https://whitefieldtrading.com/product.html">
-  <meta property="og:type" content="product">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Product Details | Whitefield Trading Co. L.L.C.">
-  <meta name="twitter:description" content="Product specifications, genuine brand assurance, and direct WhatsApp quotation enquiry.">
-  <meta name="twitter:image" content="assets/logo/og-image.jpg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/tailwind.css">
+
   <link rel="stylesheet" href="assets/css/main.css">
-  <script type="module" src="assets/js/layout.js"></script>
-  <script type="module" src="assets/js/product-detail.js"></script>
+  <link rel="stylesheet" href="assets/css/tailwind.css">
 </head>
-<body class="bg-[#F9FBF9] text-[#0B1D14] antialiased">
-  <!-- Skip to main content for accessibility -->
-  <a href="#main-content" class="skip-to-content">Skip to main content</a>
+<body class="bg-[#F6F4EF]">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
-  <!-- Injected Sticky Header -->
-  <header id="site-header" class="site-header"></header>
+  <!-- Header -->
+  <div id="site-header"></div>
 
-  <!-- Main Content Area -->
-  <main id="main-content">
-    <div id="product-detail-app">
-      <!-- Loading Placeholder -->
-      <div class="container" style="padding-block: var(--space-3xl); text-align: center;">
-        <span class="badge badge-gold" style="margin-block-end: var(--space-xs);">Inventory Catalog</span>
-        <h1 class="product-loading-title" style="font-size: var(--text-2xl); color: var(--green-darkest);">Loading Product Details...</h1>
-        <p class="text-muted">Fetching specifications and real-time quotation data.</p>
+  <!-- Main Content -->
+  <main id="main-content" class="py-10">
+    <div class="container">
+      <!-- Breadcrumb -->
+      <nav aria-label="Breadcrumb" class="mb-6">
+        <ol class="flex flex-wrap items-center gap-2 text-[11px] font-bold uppercase tracking-wider text-stone-500">
+          <li><a href="index.html" class="hover:text-green">Home</a></li>
+          <li>/</li>
+          <li><a href="products.html" class="hover:text-green">Products</a></li>
+          <li>/</li>
+          <li id="bc-category"><a href="products.html" class="hover:text-green">Category</a></li>
+          <li>/</li>
+          <li id="bc-product" class="text-stone-900 truncate max-w-xs">Product Details</li>
+        </ol>
+      </nav>
+
+      <!-- Loading State -->
+      <div id="loading-state" class="py-20 text-center text-stone-500 text-xs">
+        Loading product details...
+      </div>
+
+      <!-- Not Found State -->
+      <div id="not-found-state" class="hidden bg-white rounded-2xl border border-stone-200 p-12 text-center max-w-lg mx-auto shadow-xs">
+        <h2 class="text-xl font-bold text-stone-900 mb-2">Product Not Found</h2>
+        <p class="text-xs text-stone-600 mb-6">
+          We could not find the requested product in our current catalogue.
+        </p>
+        <a href="products.html" class="btn btn-primary text-xs font-bold px-6 py-2.5">
+          Browse All Products
+        </a>
+      </div>
+
+      <!-- Product Detail Main Layout -->
+      <div id="product-detail-layout" class="hidden">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 bg-white rounded-3xl border border-stone-200 p-6 sm:p-10 shadow-xs mb-12">
+          <!-- Left: Image Box -->
+          <div class="relative bg-stone-50 rounded-2xl p-8 flex items-center justify-center min-h-[380px] lg:min-h-[460px] overflow-hidden border border-stone-100">
+            <span class="absolute top-4 right-4 bg-white/95 text-stone-700 text-[10px] uppercase font-bold tracking-wider px-3 py-1 rounded-full shadow-xs border border-stone-200/50" id="detail-category-badge">
+              Category
+            </span>
+            <span class="absolute bottom-4 left-4 bg-white/95 text-stone-900 text-[9px] uppercase font-bold tracking-wider px-2.5 py-1 rounded shadow-xs border border-stone-200/50">
+              Representative image
+            </span>
+            <img id="detail-image" src="assets/img/products/placeholder.webp" alt="Product" class="max-h-[360px] max-w-full object-contain">
+          </div>
+
+          <!-- Right: Details & CTAs -->
+          <div class="flex flex-col justify-between">
+            <div>
+              <!-- Brand & SKU -->
+              <div class="flex items-center justify-between text-xs mb-2">
+                <a id="detail-brand-link" href="products.html" class="font-bold uppercase tracking-wider text-green hover:underline">
+                  Brand
+                </a>
+                <span class="font-mono text-stone-400 text-xs" id="detail-sku">
+                  SKU
+                </span>
+              </div>
+
+              <!-- Full Title -->
+              <h1 id="detail-title" class="text-2xl sm:text-3xl font-extrabold text-stone-900 leading-tight mb-4">
+                Product Title
+              </h1>
+
+              <!-- Model & EAN Subtitle -->
+              <div id="detail-meta-row" class="flex flex-wrap items-center gap-4 text-xs text-stone-500 pb-6 border-b border-stone-100 mb-6">
+                <span id="detail-model">Model: N/A</span>
+                <span id="detail-ean">EAN: N/A</span>
+                <span id="detail-variant" class="hidden bg-stone-100 text-stone-800 px-2 py-0.5 rounded font-medium">Variant</span>
+              </div>
+
+              <!-- Price Box -->
+              <div class="bg-stone-50 rounded-2xl p-6 border border-stone-200/80 mb-6">
+                <div class="text-[11px] font-bold uppercase tracking-wider text-stone-400 mb-1">Trade Pricing</div>
+                <div class="text-2xl font-extrabold text-stone-900 mb-2">Price on request</div>
+                <p class="text-xs text-stone-600 leading-relaxed">
+                  Wholesale volume tiers and current Dubai warehouse availability provided immediately upon enquiry.
+                </p>
+              </div>
+
+              <!-- Action CTAs -->
+              <div class="flex flex-col sm:flex-row gap-3 mb-6">
+                <a id="detail-whatsapp-btn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp flex-1 text-xs font-bold py-3.5 shadow-sm">
+                  <svg class="w-4 h-4 text-emerald-300" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+                  <span>Enquire on WhatsApp</span>
+                </a>
+                <a id="detail-quote-btn" href="contact.html" class="btn btn-primary text-xs font-bold py-3.5 px-6">
+                  Request a quote
+                </a>
+              </div>
+
+              <!-- Secondary Actions: Call & Copy Link -->
+              <div class="flex items-center gap-4 text-xs font-medium text-stone-500">
+                <a href="tel:+97140000000" class="hover:text-green flex items-center gap-1.5">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                  <span>Call Trading Desk</span>
+                </a>
+                <span>·</span>
+                <button id="copy-link-btn" class="hover:text-green flex items-center gap-1.5 transition-colors">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
+                  <span id="copy-feedback-text">Copy link</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Specifications & Features Section -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-16">
+          <!-- Specifications Table -->
+          <div class="bg-white rounded-3xl border border-stone-200 p-8 shadow-xs">
+            <h2 class="text-lg font-bold text-stone-900 mb-6 flex items-center gap-2">
+              <svg class="w-5 h-5 text-green" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"></path></svg>
+              <span>Product Specifications</span>
+            </h2>
+            <div id="specs-table-container">
+              <!-- Rendered via JS -->
+            </div>
+          </div>
+
+          <!-- Key Features & Authenticity Guarantee -->
+          <div class="bg-white rounded-3xl border border-stone-200 p-8 shadow-xs flex flex-col justify-between">
+            <div>
+              <h2 class="text-lg font-bold text-stone-900 mb-6 flex items-center gap-2">
+                <svg class="w-5 h-5 text-green" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                <span>Key Highlights</span>
+              </h2>
+              <div id="features-container" class="space-y-3 text-xs text-stone-600 leading-relaxed mb-6">
+                <!-- Features or verified specs -->
+              </div>
+            </div>
+
+            <!-- Trust Box -->
+            <div class="bg-emerald-50/60 rounded-2xl p-5 border border-emerald-100 flex items-start gap-3">
+              <svg class="w-5 h-5 text-green flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+              <div class="text-xs text-stone-700 leading-relaxed">
+                <strong class="font-bold text-stone-900 block mb-0.5">Authenticity & Inspection</strong>
+                All items distributed by Whitefield Trading are brand-new, original regional or global stock. Physical inspection available at our Deira showroom.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Related Products Section -->
+        <div class="mb-12">
+          <div class="flex items-center justify-between mb-8">
+            <h2 class="text-2xl font-extrabold text-stone-900">Related Products</h2>
+            <a id="related-view-all" href="products.html" class="text-xs font-bold text-green hover:underline">
+              View all in category →
+            </a>
+          </div>
+          <div id="related-products-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
       </div>
     </div>
   </main>
 
-  <!-- Injected Footer -->
-  <footer id="site-footer" class="site-footer"></footer>
+  <!-- Mobile Sticky Bottom Bar -->
+  <div id="mobile-sticky-bar" class="hidden sm:hidden fixed bottom-0 left-0 right-0 bg-white/95 backdrop-blur-md border-t border-stone-200 p-3 z-40 flex items-center gap-3">
+    <a id="mobile-sticky-whatsapp" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp flex-1 text-xs font-bold py-2.5">
+      WhatsApp Enquiry
+    </a>
+    <a id="mobile-sticky-quote" href="contact.html" class="btn btn-primary text-xs font-bold py-2.5 px-4">
+      Quote
+    </a>
+  </div>
+
+  <!-- Footer -->
+  <div id="site-footer"></div>
+
+  <!-- Scripts -->
+  <script type="module" src="assets/js/product-detail.js"></script>
 </body>
 </html>

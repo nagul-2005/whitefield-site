@@ -1,2153 +1,1506 @@
 {
+  "W10001": {
+    "sku": "W10001",
+    "brand": "Anker",
+    "category": "Mobile Accessories",
+    "raw_name": "Anker Easy Fit Privacy Screen and Camera Lens Protectors Kit for iPhone 16 Pro",
+    "tokens": []
+  },
   "W10002": {
     "sku": "W10002",
-    "name": "Anker Soundcore Select 4 Go Portable Bluetooth Speaker (Red/White)",
     "brand": "Anker",
-    "model": "A31X1191",
     "category": "Audio",
-    "structured": {
-      "colour": "White"
-    },
-    "facts": [
-      "Colour: White"
+    "raw_name": "Anker Soundcore Select 4 Go Portable Bluetooth Speaker (Red/White)",
+    "tokens": [
+      "bluetooth",
+      "portable",
+      "red",
+      "speaker",
+      "white"
     ]
   },
   "W10003": {
     "sku": "W10003",
-    "name": "Anker Soundcore Select 4 Go Portable Bluetooth Speaker (White)",
     "brand": "Anker",
-    "model": "A31X1121",
     "category": "Audio",
-    "structured": {
-      "colour": "White"
-    },
-    "facts": [
-      "Colour: White"
+    "raw_name": "Anker Soundcore Select 4 Go Portable Bluetooth Speaker (White)",
+    "tokens": [
+      "bluetooth",
+      "portable",
+      "speaker",
+      "white"
     ]
   },
   "W10004": {
     "sku": "W10004",
-    "name": "Anker Soundcore Select 4 Go Portable Bluetooth Speaker in Black",
     "brand": "Anker",
-    "model": "A31X1111",
     "category": "Audio",
-    "structured": {
-      "colour": "Black"
-    },
-    "facts": [
-      "Colour: Black"
-    ]
-  },
-  "W10105": {
-    "sku": "W10105",
-    "name": "DJI Mic Mini (2 Tx + 1 Rx + Charging Case)",
-    "brand": "DJI",
-    "model": "DM3005",
-    "category": "Audio",
-    "structured": {},
-    "facts": []
-  },
-  "W10213": {
-    "sku": "W10213",
-    "name": "JBL Charge 6 Blue",
-    "brand": "JBL",
-    "model": "JBLCHARGE6BLU",
-    "category": "Audio",
-    "structured": {
-      "colour": "Blue"
-    },
-    "facts": [
-      "Colour: Blue"
-    ]
-  },
-  "W10209": {
-    "sku": "W10209",
-    "name": "JBL Charge 6 Purple",
-    "brand": "JBL",
-    "model": "JBLCHARGE6PURAM",
-    "category": "Audio",
-    "structured": {
-      "colour": "Purple"
-    },
-    "facts": [
-      "Colour: Purple"
-    ]
-  },
-  "W10210": {
-    "sku": "W10210",
-    "name": "JBL Charge 6 Red",
-    "brand": "JBL",
-    "model": "JBLCHARGE6REDAM",
-    "category": "Audio",
-    "structured": {
-      "colour": "Red"
-    },
-    "facts": [
-      "Colour: Red"
-    ]
-  },
-  "W10212": {
-    "sku": "W10212",
-    "name": "JBL Charge 6 White",
-    "brand": "JBL",
-    "model": "JBLCHARGE6WHTAM",
-    "category": "Audio",
-    "structured": {
-      "colour": "White"
-    },
-    "facts": [
-      "Colour: White"
-    ]
-  },
-  "W10218": {
-    "sku": "W10218",
-    "name": "JBL Flip 7 Portable Waterproof and Drop-Proof Bluetooth Speaker Black",
-    "brand": "JBL",
-    "model": "JBLFLIP7BLKAM",
-    "category": "Audio",
-    "structured": {
-      "colour": "Black"
-    },
-    "facts": [
-      "Colour: Black"
-    ]
-  },
-  "W10219": {
-    "sku": "W10219",
-    "name": "JBL Flip 7 Portable Waterproof and Drop-Proof Bluetooth Speaker Blue",
-    "brand": "JBL",
-    "model": "JBLFLIP7BLUEAM",
-    "category": "Audio",
-    "structured": {
-      "colour": "Blue"
-    },
-    "facts": [
-      "Colour: Blue"
-    ]
-  },
-  "W10220": {
-    "sku": "W10220",
-    "name": "JBL Flip 7 Portable Waterproof and Drop-Proof Bluetooth Speaker Pink",
-    "brand": "JBL",
-    "model": "JBLFLIP7PINKAM",
-    "category": "Audio",
-    "structured": {
-      "colour": "Pink"
-    },
-    "facts": [
-      "Colour: Pink"
-    ]
-  },
-  "W10221": {
-    "sku": "W10221",
-    "name": "JBL Flip 7 Portable Waterproof and Drop-Proof Bluetooth Speaker Purple",
-    "brand": "JBL",
-    "model": "JBLFLIP7PURAM",
-    "category": "Audio",
-    "structured": {
-      "colour": "Purple"
-    },
-    "facts": [
-      "Colour: Purple"
-    ]
-  },
-  "W10222": {
-    "sku": "W10222",
-    "name": "JBL Flip 7 Portable Waterproof and Drop-Proof Bluetooth Speaker Red",
-    "brand": "JBL",
-    "model": "JBLFLIP7REDAM",
-    "category": "Audio",
-    "structured": {
-      "colour": "Red"
-    },
-    "facts": [
-      "Colour: Red"
-    ]
-  },
-  "W10223": {
-    "sku": "W10223",
-    "name": "JBL Flip 7 Portable Waterproof and Drop-Proof Bluetooth Speaker Squad",
-    "brand": "JBL",
-    "model": "JBLFLIP7SQUAD",
-    "category": "Audio",
-    "structured": {},
-    "facts": []
-  },
-  "W10224": {
-    "sku": "W10224",
-    "name": "JBL Flip 7 Portable Waterproof and Drop-Proof Bluetooth Speaker White",
-    "brand": "JBL",
-    "model": "JBLFLIP7WHTAM",
-    "category": "Audio",
-    "structured": {
-      "colour": "White"
-    },
-    "facts": [
-      "Colour: White"
-    ]
-  },
-  "W10225": {
-    "sku": "W10225",
-    "name": "JBL Junior 320BT Wireless On-Ear Kids Headphones Blue",
-    "brand": "JBL",
-    "model": "JBLJR320BTBLU",
-    "category": "Audio",
-    "structured": {
-      "colour": "Blue"
-    },
-    "facts": [
-      "Colour: Blue"
-    ]
-  },
-  "W10226": {
-    "sku": "W10226",
-    "name": "JBL Junior 320BT Wireless On-Ear Kids Headphones Green",
-    "brand": "JBL",
-    "model": "JBLJR320BTGRN",
-    "category": "Audio",
-    "structured": {
-      "colour": "Green"
-    },
-    "facts": [
-      "Colour: Green"
-    ]
-  },
-  "W10228": {
-    "sku": "W10228",
-    "name": "JBL Live 670NC Wireless On-Ear Headphones - Blue",
-    "brand": "JBL",
-    "model": "JBLLIVE670NCBLU",
-    "category": "Audio",
-    "structured": {
-      "colour": "Blue"
-    },
-    "facts": [
-      "Colour: Blue"
-    ]
-  },
-  "W10229": {
-    "sku": "W10229",
-    "name": "JBL Live 670NC Wireless On-Ear Headphones - Sandstone (Sand)",
-    "brand": "JBL",
-    "model": "JBLLIVE670NCSAT",
-    "category": "Audio",
-    "structured": {},
-    "facts": []
-  },
-  "W10230": {
-    "sku": "W10230",
-    "name": "JBL Live 770NC Wireless Over-Ear Adaptive Noise Cancelling Headphones - Sandstone (Sand)",
-    "brand": "JBL",
-    "model": "JBLLIVE770NCSAT",
-    "category": "Audio",
-    "structured": {},
-    "facts": []
-  },
-  "W10232": {
-    "sku": "W10232",
-    "name": "JBL Tune 530BT Wireless On-Ear Headphones - Beige (Sand)",
-    "brand": "JBL",
-    "model": "JBLT530BTBEGEU",
-    "category": "Audio",
-    "structured": {
-      "colour": "Beige"
-    },
-    "facts": [
-      "Colour: Beige"
-    ]
-  },
-  "W10233": {
-    "sku": "W10233",
-    "name": "JBL Tune 530BT Wireless On-Ear Headphones - Black",
-    "brand": "JBL",
-    "model": "JBLT530BTBLKEU",
-    "category": "Audio",
-    "structured": {
-      "colour": "Black"
-    },
-    "facts": [
-      "Colour: Black"
-    ]
-  },
-  "W10234": {
-    "sku": "W10234",
-    "name": "JBL Tune 530BT Wireless On-Ear Headphones - Purple (Digital Lavender)",
-    "brand": "JBL",
-    "model": "JBLT530BTLAVEU",
-    "category": "Audio",
-    "structured": {
-      "colour": "Purple"
-    },
-    "facts": [
-      "Colour: Purple"
-    ]
-  },
-  "W10235": {
-    "sku": "W10235",
-    "name": "JBL Tune 530BT Wireless On-Ear Headphones - White",
-    "brand": "JBL",
-    "model": "JBLT530BTWHTEU",
-    "category": "Audio",
-    "structured": {
-      "colour": "White"
-    },
-    "facts": [
-      "Colour: White"
-    ]
-  },
-  "W10237": {
-    "sku": "W10237",
-    "name": "JBL Tune 730BT Wireless Over-Ear Headphones - Beige",
-    "brand": "JBL",
-    "model": "JBLT730BTBEG",
-    "category": "Audio",
-    "structured": {
-      "colour": "Beige"
-    },
-    "facts": [
-      "Colour: Beige"
-    ]
-  },
-  "W10238": {
-    "sku": "W10238",
-    "name": "JBL Tune 730BT Wireless Over-Ear Headphones - Black",
-    "brand": "JBL",
-    "model": "JBLT730BTBLK",
-    "category": "Audio",
-    "structured": {
-      "colour": "Black"
-    },
-    "facts": [
-      "Colour: Black"
-    ]
-  },
-  "W10239": {
-    "sku": "W10239",
-    "name": "JBL Tune 730BT Wireless Over-Ear Headphones - Blue",
-    "brand": "JBL",
-    "model": "JBLT730BTBLU",
-    "category": "Audio",
-    "structured": {
-      "colour": "Blue"
-    },
-    "facts": [
-      "Colour: Blue"
-    ]
-  },
-  "W10240": {
-    "sku": "W10240",
-    "name": "JBL Tune 730BT Wireless Over-Ear Headphones - White",
-    "brand": "JBL",
-    "model": "JBLT730BTWHT",
-    "category": "Audio",
-    "structured": {
-      "colour": "White"
-    },
-    "facts": [
-      "Colour: White"
-    ]
-  },
-  "W10241": {
-    "sku": "W10241",
-    "name": "JBL Tune 780NC Wireless Over-Ear Adaptive Noise Cancelling Headphones - Black",
-    "brand": "JBL",
-    "model": "JBLT780NCBLK",
-    "category": "Audio",
-    "structured": {
-      "colour": "Black"
-    },
-    "facts": [
-      "Colour: Black"
-    ]
-  },
-  "W10416": {
-    "sku": "W10416",
-    "name": "Sony ULT Field 3 Wireless Portable Bluetooth Speaker - Forest Grey",
-    "brand": "Sony",
-    "model": "SRS-ULT30",
-    "category": "Audio",
-    "structured": {
-      "colour": "Grey"
-    },
-    "facts": [
-      "Colour: Grey"
-    ]
-  },
-  "W10417": {
-    "sku": "W10417",
-    "name": "Sony ULT Field 3 Wireless Portable Bluetooth Speaker - Off White",
-    "brand": "Sony",
-    "model": "SRS-ULT30",
-    "category": "Audio",
-    "structured": {
-      "colour": "White"
-    },
-    "facts": [
-      "Colour: White"
-    ]
-  },
-  "W10418": {
-    "sku": "W10418",
-    "name": "Sony ULT WEAR Wireless Noise Cancelling Headphones - Off-White",
-    "brand": "Sony",
-    "model": "WH-ULT900N/WC",
-    "category": "Audio",
-    "structured": {
-      "colour": "White"
-    },
-    "facts": [
-      "Colour: White"
-    ]
-  },
-  "W10419": {
-    "sku": "W10419",
-    "name": "Sony WH-1000XM5 Premium Wireless Noise Cancelling Over-Ear Headphones - Silver",
-    "brand": "Sony",
-    "model": "WH-1000XM5/SM",
-    "category": "Audio",
-    "structured": {
-      "colour": "Silver"
-    },
-    "facts": [
-      "Colour: Silver"
-    ]
-  },
-  "W10423": {
-    "sku": "W10423",
-    "name": "Sony WH-CH520 Wireless On-Ear Headphones - Beige",
-    "brand": "Sony",
-    "model": "WH-CH520/CZ",
-    "category": "Audio",
-    "structured": {
-      "colour": "Beige"
-    },
-    "facts": [
-      "Colour: Beige"
-    ]
-  },
-  "W10424": {
-    "sku": "W10424",
-    "name": "Sony WH-CH520 Wireless On-Ear Headphones - Black",
-    "brand": "Sony",
-    "model": "WH-CH520/BZ",
-    "category": "Audio",
-    "structured": {
-      "colour": "Black"
-    },
-    "facts": [
-      "Colour: Black"
-    ]
-  },
-  "W10425": {
-    "sku": "W10425",
-    "name": "Sony WH-CH520 Wireless On-Ear Headphones - Blue",
-    "brand": "Sony",
-    "model": "WH-CH520/LZ",
-    "category": "Audio",
-    "structured": {
-      "colour": "Blue"
-    },
-    "facts": [
-      "Colour: Blue"
-    ]
-  },
-  "W10090": {
-    "sku": "W10090",
-    "name": "Camera Bag Benro",
-    "brand": "Benro",
-    "model": "ELS20BK",
-    "category": "Camera Accessories",
-    "structured": {},
-    "facts": []
-  },
-  "W10162": {
-    "sku": "W10162",
-    "name": "Fujifilm Instax Mini 10 Sheets",
-    "brand": "Fujifilm",
-    "model": "Instax Mini 10",
-    "category": "Camera Accessories",
-    "structured": {},
-    "facts": []
-  },
-  "W10163": {
-    "sku": "W10163",
-    "name": "Fujifilm Instax Mini 20 Sheets",
-    "brand": "Fujifilm",
-    "model": "Instax Mini 20",
-    "category": "Camera Accessories",
-    "structured": {},
-    "facts": []
-  },
-  "W10171": {
-    "sku": "W10171",
-    "name": "Fujifilm Instax Wide Instant Film 20 Sheets",
-    "brand": "Fujifilm",
-    "model": "Instax Wide 20",
-    "category": "Camera Accessories",
-    "structured": {},
-    "facts": []
-  },
-  "W10172": {
-    "sku": "W10172",
-    "name": "Fujifilm Instax Wide Instant Film-10 Sheets",
-    "brand": "Fujifilm",
-    "model": "Instax Wide 10",
-    "category": "Camera Accessories",
-    "structured": {},
-    "facts": []
-  },
-  "W10174": {
-    "sku": "W10174",
-    "name": "Fujifilm Square 10 Sheets",
-    "brand": "Fujifilm",
-    "model": "Instax Square 10",
-    "category": "Camera Accessories",
-    "structured": {},
-    "facts": []
-  },
-  "W10175": {
-    "sku": "W10175",
-    "name": "Fujifilm Square 20 Sheets",
-    "brand": "Fujifilm",
-    "model": "Instax Square 20",
-    "category": "Camera Accessories",
-    "structured": {},
-    "facts": []
-  },
-  "W10189": {
-    "sku": "W10189",
-    "name": "Hahnel Cleaning Kit",
-    "brand": "Hahnel",
-    "model": "",
-    "category": "Camera Accessories",
-    "structured": {},
-    "facts": []
-  },
-  "W10190": {
-    "sku": "W10190",
-    "name": "Hama Camera Stand Tripod",
-    "brand": "Hama",
-    "model": "STAR 61 153-3D",
-    "category": "Camera Accessories",
-    "structured": {},
-    "facts": []
-  },
-  "W10439": {
-    "sku": "W10439",
-    "name": "Sony Camera Grip GP-VPT3",
-    "brand": "Sony",
-    "model": "GP-VPT3",
-    "category": "Camera Accessories",
-    "structured": {},
-    "facts": []
-  },
-  "W10397": {
-    "sku": "W10397",
-    "name": "Sony ECM-G1 Ultracompact Shotgun Microphone - Black",
-    "brand": "Sony",
-    "model": "ECM-G1",
-    "category": "Camera Accessories",
-    "structured": {
-      "colour": "Black"
-    },
-    "facts": [
-      "Colour: Black"
-    ]
-  },
-  "W10401": {
-    "sku": "W10401",
-    "name": "Sony LCS-U21 Soft Carrying Case - Black",
-    "brand": "Sony",
-    "model": "LCS-U21B",
-    "category": "Camera Accessories",
-    "structured": {
-      "colour": "Black"
-    },
-    "facts": [
-      "Colour: Black"
-    ]
-  },
-  "W10091": {
-    "sku": "W10091",
-    "name": "Canon PowerShot V1 Premium Vlogger Kit",
-    "brand": "Canon",
-    "model": "6390C004",
-    "category": "Cameras",
-    "structured": {
-      "bundle_contents": "6390C004"
-    },
-    "facts": [
-      "Bundle: 6390C004"
-    ]
-  },
-  "W10143": {
-    "sku": "W10143",
-    "name": "D-Link Compact Full HD 1080p Pan & Tilt Wi-Fi Home Security Camera, Night Vision, 2-Way Audio, Smart Home Compatible, Black",
-    "brand": "D-Link",
-    "model": "DCS-6500LH",
-    "category": "Cameras",
-    "structured": {
-      "colour": "Black"
-    },
-    "facts": [
-      "Colour: Black"
-    ]
-  },
-  "W10132": {
-    "sku": "W10132",
-    "name": "DJI Osmo Pocket 3 Creator Combo – 1\" CMOS Sensor, 4K/120fps Video, 3-Axis Mechanical Stabilization, Vlogging Camera Kit, Black",
-    "brand": "DJI",
-    "model": "DMT02",
-    "category": "Cameras",
-    "structured": {
-      "screen_size": "1-inch",
-      "colour": "Black",
-      "bundle_contents": "Creator Combo"
-    },
-    "facts": [
-      "Screen Size: 1-inch",
-      "Colour: Black",
-      "Bundle: Creator Combo"
-    ]
-  },
-  "W10158": {
-    "sku": "W10158",
-    "name": "Fujifilm Digital Camera X-Half Black",
-    "brand": "Fujifilm",
-    "model": "X-Half",
-    "category": "Cameras",
-    "structured": {
-      "colour": "Black"
-    },
-    "facts": [
-      "Colour: Black"
-    ]
-  },
-  "W10159": {
-    "sku": "W10159",
-    "name": "Fujifilm Digital Camera X-Half Silver",
-    "brand": "Fujifilm",
-    "model": "X-Half",
-    "category": "Cameras",
-    "structured": {
-      "colour": "Silver"
-    },
-    "facts": [
-      "Colour: Silver"
-    ]
-  },
-  "W10160": {
-    "sku": "W10160",
-    "name": "Fujifilm Digital Camera X-M5 /15-45mm Kit Silver",
-    "brand": "Fujifilm",
-    "model": "X-M5",
-    "category": "Cameras",
-    "structured": {
-      "chip": "M5",
-      "colour": "Silver",
-      "bundle_contents": "Silver X-M5"
-    },
-    "facts": [
-      "Chip: M5",
-      "Colour: Silver",
-      "Bundle: Silver X-M5"
-    ]
-  },
-  "W10161": {
-    "sku": "W10161",
-    "name": "Fujifilm Digital Camera X-M5/15-45mm Kit Black",
-    "brand": "Fujifilm",
-    "model": "X-M5",
-    "category": "Cameras",
-    "structured": {
-      "chip": "M5",
-      "colour": "Black",
-      "bundle_contents": "Black X-M5"
-    },
-    "facts": [
-      "Chip: M5",
-      "Colour: Black",
-      "Bundle: Black X-M5"
-    ]
-  },
-  "W10156": {
-    "sku": "W10156",
-    "name": "Fujifilm Digital Camera X100vi Black",
-    "brand": "Fujifilm",
-    "model": "X100VI",
-    "category": "Cameras",
-    "structured": {
-      "colour": "Black"
-    },
-    "facts": [
-      "Colour: Black"
-    ]
-  },
-  "W10157": {
-    "sku": "W10157",
-    "name": "Fujifilm Digital Camera X100vi Silver",
-    "brand": "Fujifilm",
-    "model": "X100VI",
-    "category": "Cameras",
-    "structured": {
-      "colour": "Silver"
-    },
-    "facts": [
-      "Colour: Silver"
-    ]
-  },
-  "W10165": {
-    "sku": "W10165",
-    "name": "Fujifilm Instax Mini Evo Black",
-    "brand": "Fujifilm",
-    "model": "Instax Mini Evo",
-    "category": "Cameras",
-    "structured": {
-      "colour": "Black"
-    },
-    "facts": [
-      "Colour: Black"
-    ]
-  },
-  "W10170": {
-    "sku": "W10170",
-    "name": "Fujifilm Instax Wide Evo Black",
-    "brand": "Fujifilm",
-    "model": "Instax Wide Evo",
-    "category": "Cameras",
-    "structured": {
-      "colour": "Black"
-    },
-    "facts": [
-      "Colour: Black"
-    ]
-  },
-  "W10176": {
-    "sku": "W10176",
-    "name": "Fujifilm X-E5 /23mm Kit Black",
-    "brand": "Fujifilm",
-    "model": "X-E5",
-    "category": "Cameras",
-    "structured": {
-      "colour": "Black",
-      "bundle_contents": "Black X-E5"
-    },
-    "facts": [
-      "Colour: Black",
-      "Bundle: Black X-E5"
-    ]
-  },
-  "W10178": {
-    "sku": "W10178",
-    "name": "Fujifilm X-S20",
-    "brand": "Fujifilm",
-    "model": "X-S20",
-    "category": "Cameras",
-    "structured": {},
-    "facts": []
-  },
-  "W10180": {
-    "sku": "W10180",
-    "name": "Fujifilm X-T30 Iii Xc13-33mm Black",
-    "brand": "Fujifilm",
-    "model": "X-T30 III",
-    "category": "Cameras",
-    "structured": {
-      "colour": "Black"
-    },
-    "facts": [
-      "Colour: Black"
-    ]
-  },
-  "W10183": {
-    "sku": "W10183",
-    "name": "Fujifilm X-T50 Xc15 45mm Kit Black",
-    "brand": "Fujifilm",
-    "model": "X-T50",
-    "category": "Cameras",
-    "structured": {
-      "colour": "Black",
-      "bundle_contents": "Black X-T50"
-    },
-    "facts": [
-      "Colour: Black",
-      "Bundle: Black X-T50"
-    ]
-  },
-  "W10181": {
-    "sku": "W10181",
-    "name": "Fujifilm Xt30 Iii Xc13-33mm Charcoal Silver",
-    "brand": "Fujifilm",
-    "model": "X-T30 III",
-    "category": "Cameras",
-    "structured": {
-      "colour": "Silver"
-    },
-    "facts": [
-      "Colour: Silver"
-    ]
-  },
-  "W10182": {
-    "sku": "W10182",
-    "name": "Fujifilm Xt30 Iii Xc13-33mm Silver",
-    "brand": "Fujifilm",
-    "model": "X-T30 III",
-    "category": "Cameras",
-    "structured": {
-      "colour": "Silver"
-    },
-    "facts": [
-      "Colour: Silver"
-    ]
-  },
-  "W10262": {
-    "sku": "W10262",
-    "name": "Nikon Z 30 Mirrorless Digital Camera with NIKKOR Z DX 16-50mm f/3.5-6.3 VR Lens Kit",
-    "brand": "Nikon",
-    "model": "VLOG1650KIT",
-    "category": "Cameras",
-    "structured": {
-      "bundle_contents": "NIKKOR Z DX 16-50mm f/3.5-6.3 VR Lens Kit VLOG1650KIT"
-    },
-    "facts": [
-      "Bundle: NIKKOR Z DX 16-50mm f/3.5-6.3 VR Lens Kit VLOG1650KIT"
-    ]
-  },
-  "W10390": {
-    "sku": "W10390",
-    "name": "Sony Alpha ZV-E10K Mirrorless Camera",
-    "brand": "Sony",
-    "model": "",
-    "category": "Cameras",
-    "structured": {},
-    "facts": []
-  },
-  "W10438": {
-    "sku": "W10438",
-    "name": "YASHICA DigiMate Digital Camera - Black",
-    "brand": "Yashica",
-    "model": "YAS-DGM100-BK",
-    "category": "Cameras",
-    "structured": {
-      "colour": "Black"
-    },
-    "facts": [
-      "Colour: Black"
-    ]
-  },
-  "W10261": {
-    "sku": "W10261",
-    "name": "Nespresso OriginalLine Volluto (10 Coffee Capsules Sleeve)",
-    "brand": "Nespresso",
-    "model": "",
-    "category": "Home & Personal Care",
-    "structured": {},
-    "facts": []
-  },
-  "W10068": {
-    "sku": "W10068",
-    "name": "Apple TV Remote 2nd Gen Bluetooth 5.0, Touch-Enabled Clickpad, Silver",
-    "brand": "Apple",
-    "model": "MJFN3ZE/A",
-    "category": "Mobiles & Tablets",
-    "structured": {
-      "colour": "Silver",
-      "generation": "Gen 2"
-    },
-    "facts": [
-      "Colour: Silver",
-      "Generation: Gen 2"
-    ]
-  },
-  "W10072": {
-    "sku": "W10072",
-    "name": "Atari Flashback 12 Gold Edition Built In 130 Classic Games",
-    "brand": "Atari",
-    "model": "Gaming",
-    "category": "Gaming",
-    "structured": {
-      "colour": "Gold"
-    },
-    "facts": [
-      "Colour: Gold"
-    ]
-  },
-  "W10152": {
-    "sku": "W10152",
-    "name": "Fortnite – Cobalt Star Bundle + 1000 V-Bucks (PS5) PSN Key ARABIC",
-    "brand": "Sony",
-    "model": "",
-    "category": "Gaming",
-    "structured": {
-      "platform": "PS5"
-    },
-    "facts": [
-      "Platform: PS5"
-    ]
-  },
-  "W10153": {
-    "sku": "W10153",
-    "name": "Fortnite – Cobalt Star Bundle + 1000 V-Bucks (PS5) PSN Key ENGLISH",
-    "brand": "Sony",
-    "model": "",
-    "category": "Gaming",
-    "structured": {
-      "platform": "PS5"
-    },
-    "facts": [
-      "Platform: PS5"
-    ]
-  },
-  "W10154": {
-    "sku": "W10154",
-    "name": "Fortnite – Flowring Chaos Bundle + 1000 V-Bucks (PS5) PSN Key ARABIC",
-    "brand": "Sony",
-    "model": "",
-    "category": "Gaming",
-    "structured": {
-      "platform": "PS5"
-    },
-    "facts": [
-      "Platform: PS5"
-    ]
-  },
-  "W10155": {
-    "sku": "W10155",
-    "name": "Fortnite – Flowring Chaos Bundle + 1000 V-Bucks (PS5) PSN Key English",
-    "brand": "Sony",
-    "model": "",
-    "category": "Gaming",
-    "structured": {
-      "platform": "PS5"
-    },
-    "facts": [
-      "Platform: PS5"
-    ]
-  },
-  "W10184": {
-    "sku": "W10184",
-    "name": "Gaming CD Gift Box",
-    "brand": "Sony",
-    "model": "",
-    "category": "Gaming",
-    "structured": {},
-    "facts": []
-  },
-  "W10246": {
-    "sku": "W10246",
-    "name": "Kejora (Nintendo Switch) - Narrative Puzzle Platformer Soft Source Edition",
-    "brand": "Sony",
-    "model": "",
-    "category": "Gaming",
-    "structured": {
-      "platform": "Nintendo Switch"
-    },
-    "facts": [
-      "Platform: Nintendo Switch"
-    ]
-  },
-  "W10391": {
-    "sku": "W10391",
-    "name": "Sony DualSense® Charging Station (PlayStation 5)",
-    "brand": "Sony",
-    "model": "CFI-ZDS1",
-    "category": "Gaming",
-    "structured": {
-      "platform": "PS5"
-    },
-    "facts": [
-      "Platform: PS5"
-    ]
-  },
-  "W10392": {
-    "sku": "W10392",
-    "name": "Sony DualSense® Wireless Controller - 007 First Light™ Limited Edition (PlayStation 5)",
-    "brand": "Sony",
-    "model": "CFI-ZCT2W",
-    "category": "Gaming",
-    "structured": {
-      "platform": "PS5"
-    },
-    "facts": [
-      "Platform: PS5"
-    ]
-  },
-  "W10393": {
-    "sku": "W10393",
-    "name": "Sony DualSense® Wireless Controller - Alpine Green (Limited Edition)",
-    "brand": "Sony",
-    "model": "CFI-ZCT2W",
-    "category": "Gaming",
-    "structured": {
-      "colour": "Alpine Green"
-    },
-    "facts": [
-      "Colour: Alpine Green"
-    ]
-  },
-  "W10394": {
-    "sku": "W10394",
-    "name": "Sony DualSense® Wireless Controller - Death Stranding 2: On The Beach Limited Edition (PlayStation 5)",
-    "brand": "Sony",
-    "model": "CFI-ZCT2W",
-    "category": "Gaming",
-    "structured": {
-      "platform": "PS5"
-    },
-    "facts": [
-      "Platform: PS5"
-    ]
-  },
-  "W10396": {
-    "sku": "W10396",
-    "name": "Sony DualSense® Wireless Controller - Marathon™ Limited Edition (PlayStation 5)",
-    "brand": "Sony",
-    "model": "CFI-ZCT1W",
-    "category": "Gaming",
-    "structured": {
-      "platform": "PS5"
-    },
-    "facts": [
-      "Platform: PS5"
-    ]
-  },
-  "W10403": {
-    "sku": "W10403",
-    "name": "Sony PlayStation Portal Remote Player – 30th Anniversary Limited Edition",
-    "brand": "Sony",
-    "model": "30th Anniversary Portal",
-    "category": "Gaming",
-    "structured": {},
-    "facts": []
-  },
-  "W10413": {
-    "sku": "W10413",
-    "name": "Sony PS5 Digital Console 825GB",
-    "brand": "Sony",
-    "model": "",
-    "category": "Gaming",
-    "structured": {
-      "storage": "825GB",
-      "platform": "PS5"
-    },
-    "facts": [
-      "Storage: 825GB",
-      "Platform: PS5"
-    ]
-  },
-  "W10429": {
-    "sku": "W10429",
-    "name": "South Park: Snow Day! (Standard Edition) - PlayStation 5",
-    "brand": "Sony",
-    "model": "PPSA15574",
-    "category": "Gaming",
-    "structured": {
-      "platform": "PS5"
-    },
-    "facts": [
-      "Platform: PS5"
-    ]
-  },
-  "W10147": {
-    "sku": "W10147",
-    "name": "EA SPORTS FC 26 (Standard Edition) - Xbox Series X / Xbox One",
-    "brand": "Xbox",
-    "model": "EA SPORTS FC 26 XBOX",
-    "category": "Gaming",
-    "structured": {
-      "platform": "Xbox Series X"
-    },
-    "facts": [
-      "Platform: Xbox Series X"
-    ]
-  },
-  "W10369": {
-    "sku": "W10369",
-    "name": "PDP Victrix Gambit Prime Wired Tournament Controller (Xbox Series X|S, Xbox One & PC)",
-    "brand": "Xbox",
-    "model": "049-006-GY",
-    "category": "Gaming",
-    "structured": {
-      "platform": "Xbox Series X"
-    },
-    "facts": [
-      "Platform: Xbox Series X"
-    ]
-  },
-  "W10387": {
-    "sku": "W10387",
-    "name": "Sony 1000X THE COLLEXION Wireless Noise Cancelling Headphones - Black",
-    "brand": "Sony",
-    "model": "WH-1000X",
-    "category": "Audio",
-    "structured": {
-      "colour": "Black",
-      "pack_size": "1000-pack"
-    },
-    "facts": [
-      "Colour: Black",
-      "Pack Size: 1000-pack"
-    ]
-  },
-  "W10388": {
-    "sku": "W10388",
-    "name": "Sony 1000X THE COLLEXION Wireless Noise Cancelling Headphones - Platinum",
-    "brand": "Sony",
-    "model": "WH-1000X",
-    "category": "Audio",
-    "structured": {
-      "pack_size": "1000-pack"
-    },
-    "facts": [
-      "Pack Size: 1000-pack"
-    ]
-  },
-  "W10067": {
-    "sku": "W10067",
-    "name": "Apple Smart Keyboard for iPad (7th/8th/9th Generation) and iPad Air (3rd Generation) - Arabic Layout",
-    "brand": "Apple",
-    "model": "MX3L2AB/A",
-    "category": "Laptops & Accessories",
-    "structured": {
-      "keyboard_layout": "Arabic",
-      "generation": "Gen 9"
-    },
-    "facts": [
-      "Keyboard Layout: Arabic",
-      "Generation: Gen 9"
-    ]
-  },
-  "W10032": {
-    "sku": "W10032",
-    "name": "Apple MacBook Air 13\" M4 10-Core CPU/10-Core GPU, 16GB, 512GB, Midnight - Arabic / English Keyboard",
-    "brand": "Apple",
-    "model": "MW133AB/A",
-    "category": "Laptops & Accessories",
-    "structured": {
-      "chip": "M4",
-      "screen_size": "13-inch",
-      "colour": "Midnight",
-      "keyboard_layout": "Arabic/English"
-    },
-    "facts": [
-      "Chip: M4",
-      "Screen Size: 13-inch",
-      "Colour: Midnight",
-      "Keyboard Layout: Arabic/English"
-    ]
-  },
-  "W10034": {
-    "sku": "W10034",
-    "name": "Apple MacBook Air 13\" M4 10-Core CPU/10-Core GPU, 16GB, 512GB, Silver - Arabic / English Keyboard",
-    "brand": "Apple",
-    "model": "MW0X3AB/A",
-    "category": "Laptops & Accessories",
-    "structured": {
-      "chip": "M4",
-      "screen_size": "13-inch",
-      "colour": "Silver",
-      "keyboard_layout": "Arabic/English"
-    },
-    "facts": [
-      "Chip: M4",
-      "Screen Size: 13-inch",
-      "Colour: Silver",
-      "Keyboard Layout: Arabic/English"
-    ]
-  },
-  "W10037": {
-    "sku": "W10037",
-    "name": "Apple MacBook Air 13\" M4 10-Core CPU/8-Core GPU, 16GB, 256GB, Sky Blue - Arabic / English Keyboard",
-    "brand": "Apple",
-    "model": "MC6T4AB/A",
-    "category": "Laptops & Accessories",
-    "structured": {
-      "chip": "M4",
-      "screen_size": "13-inch",
-      "colour": "Sky Blue",
-      "keyboard_layout": "Arabic/English"
-    },
-    "facts": [
-      "Chip: M4",
-      "Screen Size: 13-inch",
-      "Colour: Sky Blue",
-      "Keyboard Layout: Arabic/English"
-    ]
-  },
-  "W10043": {
-    "sku": "W10043",
-    "name": "Apple MacBook Air 13-inch M4 Chip 10-Core CPU / 10-Core GPU,( 24GB RAM, 512GB SSD), Arabic & English Keyboard, Sky Blue",
-    "brand": "Apple",
-    "model": "MC6V4AB/A",
-    "category": "Laptops & Accessories",
-    "structured": {
-      "chip": "M4",
-      "ram": "24GB",
-      "screen_size": "13-inch",
-      "colour": "Sky Blue",
-      "keyboard_layout": "Arabic/English"
-    },
-    "facts": [
-      "Chip: M4",
-      "RAM: 24GB",
-      "Screen Size: 13-inch",
-      "Colour: Sky Blue",
-      "Keyboard Layout: Arabic/English"
-    ]
-  },
-  "W10044": {
-    "sku": "W10044",
-    "name": "Apple MacBook Air 13-inch M5 Chip 10-Core CPU / 10-Core GPU, (24GB RAM, 1TB SSD), Arabic & English Keyboard, Sky Blue",
-    "brand": "Apple",
-    "model": "MDHK4AB/A",
-    "category": "Laptops & Accessories",
-    "structured": {
-      "chip": "M5",
-      "ram": "24GB",
-      "screen_size": "13-inch",
-      "colour": "Sky Blue",
-      "keyboard_layout": "Arabic/English"
-    },
-    "facts": [
-      "Chip: M5",
-      "RAM: 24GB",
-      "Screen Size: 13-inch",
-      "Colour: Sky Blue",
-      "Keyboard Layout: Arabic/English"
-    ]
-  },
-  "W10039": {
-    "sku": "W10039",
-    "name": "Apple MacBook Air 13.6\" M4 (16GB/512GB, Sky Blue) - Arabic / English Keyboard",
-    "brand": "Apple",
-    "model": "MC6U4AB/A",
-    "category": "Laptops & Accessories",
-    "structured": {
-      "chip": "M4",
-      "ram": "16GB",
-      "storage": "512GB",
-      "screen_size": "13.6-inch",
-      "colour": "Sky Blue",
-      "keyboard_layout": "Arabic/English"
-    },
-    "facts": [
-      "Chip: M4",
-      "RAM: 16GB",
-      "Storage: 512GB",
-      "Screen Size: 13.6-inch",
-      "Colour: Sky Blue",
-      "Keyboard Layout: Arabic/English"
-    ]
-  },
-  "W10040": {
-    "sku": "W10040",
-    "name": "Apple MacBook Air 13.6\" M4 (16GB/512GB, Sky Blue) - English Keyboard",
-    "brand": "Apple",
-    "model": "MC6U4ZS/A",
-    "category": "Laptops & Accessories",
-    "structured": {
-      "chip": "M4",
-      "ram": "16GB",
-      "storage": "512GB",
-      "screen_size": "13.6-inch",
-      "colour": "Sky Blue",
-      "keyboard_layout": "Arabic/English"
-    },
-    "facts": [
-      "Chip: M4",
-      "RAM: 16GB",
-      "Storage: 512GB",
-      "Screen Size: 13.6-inch",
-      "Colour: Sky Blue",
-      "Keyboard Layout: Arabic/English"
-    ]
-  },
-  "W10041": {
-    "sku": "W10041",
-    "name": "Apple MacBook Air 13.6\" M4 (24GB/512GB, Starlight) - English Keyboard",
-    "brand": "Apple",
-    "model": "MC6A4ZS/A",
-    "category": "Laptops & Accessories",
-    "structured": {
-      "chip": "M4",
-      "ram": "24GB",
-      "storage": "512GB",
-      "screen_size": "13.6-inch",
-      "colour": "Starlight",
-      "keyboard_layout": "Arabic/English"
-    },
-    "facts": [
-      "Chip: M4",
-      "RAM: 24GB",
-      "Storage: 512GB",
-      "Screen Size: 13.6-inch",
-      "Colour: Starlight",
-      "Keyboard Layout: Arabic/English"
-    ]
-  },
-  "W10042": {
-    "sku": "W10042",
-    "name": "Apple MacBook Air 13.6\" M4 (24GB/512GB, Starlight) - Arabic / English Keyboard",
-    "brand": "Apple",
-    "model": "MC6A4AB/A",
-    "category": "Laptops & Accessories",
-    "structured": {
-      "chip": "M4",
-      "ram": "24GB",
-      "storage": "512GB",
-      "screen_size": "13.6-inch",
-      "colour": "Starlight",
-      "keyboard_layout": "Arabic/English"
-    },
-    "facts": [
-      "Chip: M4",
-      "RAM: 24GB",
-      "Storage: 512GB",
-      "Screen Size: 13.6-inch",
-      "Colour: Starlight",
-      "Keyboard Layout: Arabic/English"
-    ]
-  },
-  "W10045": {
-    "sku": "W10045",
-    "name": "Apple MacBook Air 15\" M4 10-Core CPU/10-Core GPU, 16GB, 256GB, Midnight - Arabic / English Keyboard",
-    "brand": "Apple",
-    "model": "MW1L3AB/A",
-    "category": "Laptops & Accessories",
-    "structured": {
-      "chip": "M4",
-      "screen_size": "15-inch",
-      "colour": "Midnight",
-      "keyboard_layout": "Arabic/English"
-    },
-    "facts": [
-      "Chip: M4",
-      "Screen Size: 15-inch",
-      "Colour: Midnight",
-      "Keyboard Layout: Arabic/English"
-    ]
-  },
-  "W10046": {
-    "sku": "W10046",
-    "name": "Apple MacBook Air 15-inch M4 Chip 10-Core CPU / 10-Core GPU, (16GB RAM, 256GB SSD), Arabic & English Keyboard, Sky Blue",
-    "brand": "Apple",
-    "model": "MC7A4AB/A",
-    "category": "Laptops & Accessories",
-    "structured": {
-      "chip": "M4",
-      "ram": "16GB",
-      "screen_size": "15-inch",
-      "colour": "Sky Blue",
-      "keyboard_layout": "Arabic/English"
-    },
-    "facts": [
-      "Chip: M4",
-      "RAM: 16GB",
-      "Screen Size: 15-inch",
-      "Colour: Sky Blue",
-      "Keyboard Layout: Arabic/English"
-    ]
-  },
-  "W10047": {
-    "sku": "W10047",
-    "name": "Apple MacBook Air 15-inch M4 Chip 10-Core CPU / 10-Core GPU, (24GB RAM, 512GB SSD), Arabic & English Keyboard, Midnight",
-    "brand": "Apple",
-    "model": "MC6L4AB/A",
-    "category": "Laptops & Accessories",
-    "structured": {
-      "chip": "M4",
-      "ram": "24GB",
-      "screen_size": "15-inch",
-      "colour": "Midnight",
-      "keyboard_layout": "Arabic/English"
-    },
-    "facts": [
-      "Chip: M4",
-      "RAM: 24GB",
-      "Screen Size: 15-inch",
-      "Colour: Midnight",
-      "Keyboard Layout: Arabic/English"
-    ]
-  },
-  "W10048": {
-    "sku": "W10048",
-    "name": "Apple MacBook Neo 13-inch (A18 Pro Chip, 8GB RAM, 256GB SSD) - Blush - Arabic / English Keyboard",
-    "brand": "Apple",
-    "model": "MHFH4AB/A",
-    "category": "Laptops & Accessories",
-    "structured": {
-      "chip": "A18 Pro",
-      "ram": "8GB",
-      "screen_size": "13-inch",
-      "keyboard_layout": "Arabic/English"
-    },
-    "facts": [
-      "Chip: A18 Pro",
-      "RAM: 8GB",
-      "Screen Size: 13-inch",
-      "Keyboard Layout: Arabic/English"
-    ]
-  },
-  "W10049": {
-    "sku": "W10049",
-    "name": "Apple MacBook Neo 13-inch (A18 Pro Chip, 8GB RAM, 256GB SSD) - Blush - English Keyboard",
-    "brand": "Apple",
-    "model": "MHFH4ZS/A",
-    "category": "Laptops & Accessories",
-    "structured": {
-      "chip": "A18 Pro",
-      "ram": "8GB",
-      "screen_size": "13-inch",
-      "keyboard_layout": "Arabic/English"
-    },
-    "facts": [
-      "Chip: A18 Pro",
-      "RAM: 8GB",
-      "Screen Size: 13-inch",
-      "Keyboard Layout: Arabic/English"
-    ]
-  },
-  "W10050": {
-    "sku": "W10050",
-    "name": "Apple MacBook Neo 13-inch (A18 Pro Chip, 8GB RAM, 256GB SSD) - Citrus - Arabic / English Keyboard",
-    "brand": "Apple",
-    "model": "MHFD4AB/A",
-    "category": "Laptops & Accessories",
-    "structured": {
-      "chip": "A18 Pro",
-      "ram": "8GB",
-      "screen_size": "13-inch",
-      "keyboard_layout": "Arabic/English"
-    },
-    "facts": [
-      "Chip: A18 Pro",
-      "RAM: 8GB",
-      "Screen Size: 13-inch",
-      "Keyboard Layout: Arabic/English"
-    ]
-  },
-  "W10053": {
-    "sku": "W10053",
-    "name": "Apple MacBook Neo 13-inch (A18 Pro Chip, 8GB RAM, 256GB SSD) - Indigo - English Keyboard",
-    "brand": "Apple",
-    "model": "MHFF4ZS/A",
-    "category": "Laptops & Accessories",
-    "structured": {
-      "chip": "A18 Pro",
-      "ram": "8GB",
-      "screen_size": "13-inch",
-      "keyboard_layout": "Arabic/English"
-    },
-    "facts": [
-      "Chip: A18 Pro",
-      "RAM: 8GB",
-      "Screen Size: 13-inch",
-      "Keyboard Layout: Arabic/English"
-    ]
-  },
-  "W10054": {
-    "sku": "W10054",
-    "name": "Apple MacBook Neo 13-inch (A18 Pro Chip, 8GB RAM, 256GB SSD) - Silver - Arabic / English Keyboard",
-    "brand": "Apple",
-    "model": "MHFA4AB/A",
-    "category": "Laptops & Accessories",
-    "structured": {
-      "chip": "A18 Pro",
-      "ram": "8GB",
-      "screen_size": "13-inch",
-      "colour": "Silver",
-      "keyboard_layout": "Arabic/English"
-    },
-    "facts": [
-      "Chip: A18 Pro",
-      "RAM: 8GB",
-      "Screen Size: 13-inch",
-      "Colour: Silver",
-      "Keyboard Layout: Arabic/English"
-    ]
-  },
-  "W10055": {
-    "sku": "W10055",
-    "name": "Apple MacBook Neo 13-inch (A18 Pro Chip, 8GB RAM, 256GB SSD) - Silver - English Keyboard",
-    "brand": "Apple",
-    "model": "MHFA4ZS/A",
-    "category": "Laptops & Accessories",
-    "structured": {
-      "chip": "A18 Pro",
-      "ram": "8GB",
-      "screen_size": "13-inch",
-      "colour": "Silver",
-      "keyboard_layout": "Arabic/English"
-    },
-    "facts": [
-      "Chip: A18 Pro",
-      "RAM: 8GB",
-      "Screen Size: 13-inch",
-      "Colour: Silver",
-      "Keyboard Layout: Arabic/English"
-    ]
-  },
-  "W10059": {
-    "sku": "W10059",
-    "name": "Apple MacBook Neo 13-inch Laptop with A18 Pro chip (8GB RAM, 512GB SSD) - Citrus - English Keyboard",
-    "brand": "Apple",
-    "model": "MHFE4ZS/A",
-    "category": "Laptops & Accessories",
-    "structured": {
-      "chip": "A18 Pro",
-      "ram": "8GB",
-      "screen_size": "13-inch",
-      "keyboard_layout": "Arabic/English",
-      "bundle_contents": "A18 Pro chip (8GB RAM"
-    },
-    "facts": [
-      "Chip: A18 Pro",
-      "RAM: 8GB",
-      "Screen Size: 13-inch",
-      "Keyboard Layout: Arabic/English",
-      "Bundle: A18 Pro chip (8GB RAM"
-    ]
-  },
-  "W10060": {
-    "sku": "W10060",
-    "name": "Apple MacBook Neo 13-inch Laptop with A18 Pro chip (8GB RAM, 512GB SSD) - Indigo - Arabic / English Keyboard",
-    "brand": "Apple",
-    "model": "MHFG4AB/A",
-    "category": "Laptops & Accessories",
-    "structured": {
-      "chip": "A18 Pro",
-      "ram": "8GB",
-      "screen_size": "13-inch",
-      "keyboard_layout": "Arabic/English",
-      "bundle_contents": "A18 Pro chip (8GB RAM"
-    },
-    "facts": [
-      "Chip: A18 Pro",
-      "RAM: 8GB",
-      "Screen Size: 13-inch",
-      "Keyboard Layout: Arabic/English",
-      "Bundle: A18 Pro chip (8GB RAM"
-    ]
-  },
-  "W10061": {
-    "sku": "W10061",
-    "name": "Apple MacBook Neo 13-inch Laptop with A18 Pro chip (8GB RAM, 512GB SSD) - Indigo - English Keyboard",
-    "brand": "Apple",
-    "model": "MHFG4ZS/A",
-    "category": "Laptops & Accessories",
-    "structured": {
-      "chip": "A18 Pro",
-      "ram": "8GB",
-      "screen_size": "13-inch",
-      "keyboard_layout": "Arabic/English",
-      "bundle_contents": "A18 Pro chip (8GB RAM"
-    },
-    "facts": [
-      "Chip: A18 Pro",
-      "RAM: 8GB",
-      "Screen Size: 13-inch",
-      "Keyboard Layout: Arabic/English",
-      "Bundle: A18 Pro chip (8GB RAM"
-    ]
-  },
-  "W10199": {
-    "sku": "W10199",
-    "name": "HP OMEN MAX Gaming Laptop 16 (Middle East / UAE Edition)",
-    "brand": "HP",
-    "model": "16-ak0000ne",
-    "category": "Laptops & Accessories",
-    "structured": {},
-    "facts": []
-  },
-  "W10200": {
-    "sku": "W10200",
-    "name": "HP OmniBook 7 Aero Next Gen AI 13.3\" Laptop – AMD Ryzen AI 5-340, 16GB LPDDR5x RAM, 512GB SSD, AMD Radeon 840M Graphics, 2K IPS Display, Windows 11 Home, Glacier Silver",
-    "brand": "HP",
-    "model": "BZ6A8EA",
-    "category": "Laptops & Accessories",
-    "structured": {
-      "storage": "16GB",
-      "screen_size": "13.3-inch",
-      "colour": "Silver",
-      "platform": "Windows"
-    },
-    "facts": [
-      "Storage: 16GB",
-      "Screen Size: 13.3-inch",
-      "Colour: Silver",
-      "Platform: Windows"
-    ]
-  },
-  "W10196": {
-    "sku": "W10196",
-    "name": "HP Everyday 16-inch Laptop Backpack – Water-Resistant 600D Recycled Polyester, Dedicated Padded Tech Compartment, Trolley Pass-Through, Odyssey Gray",
-    "brand": "HP",
-    "model": "A08JXAA",
-    "category": "Laptops & Accessories",
-    "structured": {
-      "screen_size": "16-inch",
-      "colour": "Gray"
-    },
-    "facts": [
-      "Screen Size: 16-inch",
-      "Colour: Gray"
-    ]
-  },
-  "W10001": {
-    "sku": "W10001",
-    "name": "Anker Easy Fit Privacy Screen and Camera Lens Protectors Kit for iPhone 16 Pro",
-    "brand": "Anker",
-    "model": "A720FHYA",
-    "category": "Mobile Accessories",
-    "structured": {
-      "bundle_contents": "for iPhone 16 Pro A720FHYA"
-    },
-    "facts": [
-      "Bundle: for iPhone 16 Pro A720FHYA"
+    "raw_name": "Anker Soundcore Select 4 Go Portable Bluetooth Speaker in Black",
+    "tokens": [
+      "black",
+      "bluetooth",
+      "portable",
+      "speaker"
     ]
   },
   "W10005": {
     "sku": "W10005",
-    "name": "Apple 20W USB-C Power Adapter - White",
     "brand": "Apple",
-    "model": "MUVT3ZE/A",
     "category": "Mobile Accessories",
-    "structured": {
-      "colour": "White"
-    },
-    "facts": [
-      "Colour: White"
+    "raw_name": "Apple 20W USB-C Power Adapter - White",
+    "tokens": [
+      "white"
     ]
   },
   "W10006": {
     "sku": "W10006",
-    "name": "Apple 240W USB-C Charge Cable (2m) - White",
     "brand": "Apple",
-    "model": "MYQT3ZE/A",
     "category": "Mobile Accessories",
-    "structured": {
-      "colour": "White"
-    },
-    "facts": [
-      "Colour: White"
+    "raw_name": "Apple 240W USB-C Charge Cable (2m) - White",
+    "tokens": [
+      "white"
     ]
   },
   "W10007": {
     "sku": "W10007",
-    "name": "Apple 40W Dynamic Power Adapter with 60W Max - White",
     "brand": "Apple",
-    "model": "MGTV4ZE/A",
     "category": "Mobile Accessories",
-    "structured": {
-      "colour": "White",
-      "bundle_contents": "60W Max - White MGTV4ZE/A"
-    },
-    "facts": [
-      "Colour: White",
-      "Bundle: 60W Max - White MGTV4ZE/A"
+    "raw_name": "Apple 40W Dynamic Power Adapter with 60W Max - White",
+    "tokens": [
+      "white"
     ]
   },
   "W10008": {
     "sku": "W10008",
-    "name": "Apple 60W USB-C Charge Cable (1m) - White",
     "brand": "Apple",
-    "model": "MW493ZE/A",
     "category": "Mobile Accessories",
-    "structured": {
-      "colour": "White"
-    },
-    "facts": [
-      "Colour: White"
-    ]
-  },
-  "W10030": {
-    "sku": "W10030",
-    "name": "Apple Lightning To USB Cable (1m)",
-    "brand": "Apple",
-    "model": "MUQW3ZE/A",
-    "category": "Mobile Accessories",
-    "structured": {},
-    "facts": []
-  },
-  "W10066": {
-    "sku": "W10066",
-    "name": "Apple Magic Keyboard White",
-    "brand": "Apple",
-    "model": "",
-    "category": "Laptops & Accessories",
-    "structured": {
-      "colour": "White"
-    },
-    "facts": [
-      "Colour: White"
-    ]
-  },
-  "W10069": {
-    "sku": "W10069",
-    "name": "Apple USB-C To Lightning Cable (1m)",
-    "brand": "Apple",
-    "model": "MUQ93ZE/A",
-    "category": "Mobile Accessories",
-    "structured": {},
-    "facts": []
-  },
-  "W10070": {
-    "sku": "W10070",
-    "name": "Apple USB-C To Lightning Cable (2m)",
-    "brand": "Apple",
-    "model": "MW2R3ZE/A",
-    "category": "Mobile Accessories",
-    "structured": {},
-    "facts": []
-  },
-  "W10027": {
-    "sku": "W10027",
-    "name": "Apple iPhone 14 Plus Braun",
-    "brand": "Apple",
-    "model": "MPPD3ZE/A",
-    "category": "Mobile Accessories",
-    "structured": {},
-    "facts": []
-  },
-  "W10149": {
-    "sku": "W10149",
-    "name": "ESR Classic Pro (HaloLock) MagSafe 4-in-1 Case Set for iPhone 16 Pro – Military-Grade Drop Protection, 1500g Magnetic Force, Translucent Matte Clear",
-    "brand": "ESR",
-    "model": "ESR878",
-    "category": "Mobile Accessories",
-    "structured": {},
-    "facts": []
-  },
-  "W10378": {
-    "sku": "W10378",
-    "name": "Samsung Galaxy Z Fold7 Clear Grip Case (with Front Screen Anti-Reflecting Film)",
-    "brand": "Samsung",
-    "model": "EF-QF966CTEGWW",
-    "category": "Mobile Accessories",
-    "structured": {
-      "bundle_contents": "Front Screen Anti-Reflecting Film) EF-QF966CTEGWW"
-    },
-    "facts": [
-      "Bundle: Front Screen Anti-Reflecting Film) EF-QF966CTEGWW"
-    ]
-  },
-  "W10208": {
-    "sku": "W10208",
-    "name": "iPhone 17e 256 Soft Pink",
-    "brand": "Apple",
-    "model": "MHRQ4AH/A",
-    "category": "Mobiles & Tablets",
-    "structured": {
-      "colour": "Pink"
-    },
-    "facts": [
-      "Colour: Pink"
-    ]
-  },
-  "W10192": {
-    "sku": "W10192",
-    "name": "HMD Barbie Phone",
-    "brand": "HMD",
-    "model": "TA-1681DS",
-    "category": "Mobiles & Tablets",
-    "structured": {},
-    "facts": []
-  },
-  "W10257": {
-    "sku": "W10257",
-    "name": "Motorola Buds Bass Posy Green",
-    "brand": "Motorola",
-    "model": "",
-    "category": "Audio",
-    "structured": {
-      "colour": "Green"
-    },
-    "facts": [
-      "Colour: Green"
-    ]
-  },
-  "W10194": {
-    "sku": "W10194",
-    "name": "HP 37 Black Original Ultra Ink Advantage Cartridge",
-    "brand": "HP",
-    "model": "7FP45AE",
-    "category": "Storage, Office & Software",
-    "structured": {
-      "colour": "Black"
-    },
-    "facts": [
-      "Colour: Black"
-    ]
-  },
-  "W10195": {
-    "sku": "W10195",
-    "name": "HP 938e EvoMore Black Original Ink Cartridge",
-    "brand": "HP",
-    "model": "4S6Y2PE",
-    "category": "Storage, Office & Software",
-    "structured": {
-      "colour": "Black"
-    },
-    "facts": [
-      "Colour: Black"
-    ]
-  },
-  "W10085": {
-    "sku": "W10085",
-    "name": "Braun Series 3 Electric Beard Trimmer, 40 Length Settings, 50-Min Cordless Runtime, Black/Blue",
-    "brand": "Braun",
-    "model": "BT3520",
-    "category": "Home & Personal Care",
-    "structured": {
-      "colour": "Black",
-      "generation": "Gen 3"
-    },
-    "facts": [
-      "Colour: Black",
-      "Generation: Gen 3"
-    ]
-  },
-  "W10087": {
-    "sku": "W10087",
-    "name": "Braun Silk-épil 9 SkinSpa 9-080 All-in-One Wet & Dry Epilator, 4 Attachments, White",
-    "brand": "Braun",
-    "model": "SE9080",
-    "category": "Home & Personal Care",
-    "structured": {
-      "colour": "White"
-    },
-    "facts": [
-      "Colour: White"
-    ]
-  },
-  "W10376": {
-    "sku": "W10376",
-    "name": "Remington Hair Strigtner s3500",
-    "brand": "Remington",
-    "model": "S3500",
-    "category": "Home & Personal Care",
-    "structured": {},
-    "facts": []
-  },
-  "W10076": {
-    "sku": "W10076",
-    "name": "Bissel Upright Vcleaner",
-    "brand": "Bissel",
-    "model": "3175V",
-    "category": "Home & Personal Care",
-    "structured": {},
-    "facts": []
-  },
-  "W10083": {
-    "sku": "W10083",
-    "name": "BLACK+DECKER Multi-Cyclonic Bagless Vacuum Cleaner, 1480W, 1.8L Capacity, Black",
-    "brand": "Black&Decker",
-    "model": "VM1480-B5",
-    "category": "Home & Personal Care",
-    "structured": {
-      "colour": "Black"
-    },
-    "facts": [
-      "Colour: Black"
-    ]
-  },
-  "W10080": {
-    "sku": "W10080",
-    "name": "BLACK+DECKER Kitchen Want",
-    "brand": "Black&Decker",
-    "model": "BCKM1012KB",
-    "category": "Home & Personal Care",
-    "structured": {
-      "colour": "Black"
-    },
-    "facts": [
-      "Colour: Black"
-    ]
-  },
-  "W10151": {
-    "sku": "W10151",
-    "name": "Eufy Smart Scale C1 Wireless Body Fat Scale – Bluetooth, 12 Core Body Measurements, Anti-Slip Top Plate, G-Shaped Sensors, Black",
-    "brand": "Eufy",
-    "model": "T9146",
-    "category": "Home & Personal Care",
-    "structured": {
-      "colour": "Black"
-    },
-    "facts": [
-      "Colour: Black"
-    ]
-  },
-  "W10242": {
-    "sku": "W10242",
-    "name": "Karcher SC 3 EasyFix",
-    "brand": "Karcher",
-    "model": "",
-    "category": "Home & Personal Care",
-    "structured": {},
-    "facts": []
-  },
-  "W10243": {
-    "sku": "W10243",
-    "name": "Karcher SC 4 EasyFix",
-    "brand": "Karcher",
-    "model": "",
-    "category": "Home & Personal Care",
-    "structured": {},
-    "facts": []
-  },
-  "W10254": {
-    "sku": "W10254",
-    "name": "Microsoft Windows 10 Pro",
-    "brand": "Microsoft",
-    "model": "",
-    "category": "Storage, Office & Software",
-    "structured": {
-      "platform": "Windows"
-    },
-    "facts": [
-      "Platform: Windows"
-    ]
-  },
-  "W10231": {
-    "sku": "W10231",
-    "name": "JBL PartyBox 310 Portable Bluetooth Party Speaker",
-    "brand": "JBL",
-    "model": "JBLPARTYBOX310",
-    "category": "Audio",
-    "structured": {},
-    "facts": []
-  },
-  "W10250": {
-    "sku": "W10250",
-    "name": "Lexar 128GB Professional SILVER PLUS SDXC UHS-I Card",
-    "brand": "Lexar",
-    "model": "LSDSIPL128G-BNNNG",
-    "category": "Storage, Office & Software",
-    "structured": {
-      "storage": "128GB",
-      "colour": "Silver"
-    },
-    "facts": [
-      "Storage: 128GB",
-      "Colour: Silver"
-    ]
-  },
-  "W10251": {
-    "sku": "W10251",
-    "name": "Lexar Professional SILVER PLUS microSDXC UHS-I Card - 128GB (with SD Adapter)",
-    "brand": "Lexar",
-    "model": "LMSSIPL128G-BNANG",
-    "category": "Storage, Office & Software",
-    "structured": {
-      "storage": "128GB",
-      "colour": "Silver",
-      "bundle_contents": "SD Adapter) LMSSIPL128G-BNANG"
-    },
-    "facts": [
-      "Storage: 128GB",
-      "Colour: Silver",
-      "Bundle: SD Adapter) LMSSIPL128G-BNANG"
-    ]
-  },
-  "W10380": {
-    "sku": "W10380",
-    "name": "SanDisk Extreme PRO microSDXC UHS-I Memory Card - 128GB (with SD Adapter)",
-    "brand": "SanDisk",
-    "model": "SDSQXCY-128G-GN6MA",
-    "category": "Storage, Office & Software",
-    "structured": {
-      "storage": "128GB",
-      "bundle_contents": "SD Adapter) SDSQXCY-128G-GN6MA"
-    },
-    "facts": [
-      "Storage: 128GB",
-      "Bundle: SD Adapter) SDSQXCY-128G-GN6MA"
-    ]
-  },
-  "W10381": {
-    "sku": "W10381",
-    "name": "SanDisk Extreme SDXC UHS-I Memory Card - 256GB",
-    "brand": "SanDisk",
-    "model": "SDSDXVV-256G-GNCIN",
-    "category": "Storage, Office & Software",
-    "structured": {
-      "storage": "256GB"
-    },
-    "facts": [
-      "Storage: 256GB"
-    ]
-  },
-  "W10415": {
-    "sku": "W10415",
-    "name": "Sony SF-E Series UHS-II SDXC Memory Card - 64GB",
-    "brand": "Sony",
-    "model": "SF-E64/T",
-    "category": "Storage, Office & Software",
-    "structured": {
-      "storage": "64GB"
-    },
-    "facts": [
-      "Storage: 64GB"
+    "raw_name": "Apple 60W USB-C Charge Cable (1m) - White",
+    "tokens": [
+      "white"
     ]
   },
   "W10020": {
     "sku": "W10020",
-    "name": "Apple iPad Pro M4 11 In Wi-Fi 1tb Space Black",
     "brand": "Apple",
-    "model": "MVVE3AB/A",
     "category": "Mobiles & Tablets",
-    "structured": {
-      "chip": "M4",
-      "storage": "1TB",
-      "screen_size": "11-inch",
-      "colour": "Space Black"
-    },
-    "facts": [
-      "Chip: M4",
-      "Storage: 1TB",
-      "Screen Size: 11-inch",
-      "Colour: Space Black"
+    "raw_name": "Apple iPad Pro M4 11 In Wi-Fi 1tb Space Black",
+    "tokens": [
+      "11in",
+      "1tb",
+      "black",
+      "m4",
+      "space black",
+      "wi-fi"
     ]
   },
   "W10022": {
     "sku": "W10022",
-    "name": "Apple iPad Pro M4 13 In Wi-Fi 1tb Space Black",
     "brand": "Apple",
-    "model": "MVX63AB/A",
     "category": "Mobiles & Tablets",
-    "structured": {
-      "chip": "M4",
-      "storage": "1TB",
-      "screen_size": "13-inch",
-      "colour": "Space Black"
-    },
-    "facts": [
-      "Chip: M4",
-      "Storage: 1TB",
-      "Screen Size: 13-inch",
-      "Colour: Space Black"
+    "raw_name": "Apple iPad Pro M4 13 In Wi-Fi 1tb Space Black",
+    "tokens": [
+      "13in",
+      "1tb",
+      "black",
+      "m4",
+      "space black",
+      "wi-fi"
     ]
   },
   "W10023": {
     "sku": "W10023",
-    "name": "Apple iPad Pro M4 13 In Wi-Fi 1tb Nano Space Black",
     "brand": "Apple",
-    "model": "MWRF3AB/A",
     "category": "Mobiles & Tablets",
-    "structured": {
-      "chip": "M4",
-      "storage": "1TB",
-      "screen_size": "13-inch",
-      "colour": "Space Black"
-    },
-    "facts": [
-      "Chip: M4",
-      "Storage: 1TB",
-      "Screen Size: 13-inch",
-      "Colour: Space Black"
+    "raw_name": "Apple iPad Pro M4 13 In Wi-Fi 1tb Nano Space Black",
+    "tokens": [
+      "13in",
+      "1tb",
+      "black",
+      "m4",
+      "space black",
+      "wi-fi"
     ]
   },
   "W10024": {
     "sku": "W10024",
-    "name": "Apple iPad Pro M4 13 In Wi-Fi 1tb Silver",
     "brand": "Apple",
-    "model": "MVX73AB/A",
     "category": "Mobiles & Tablets",
-    "structured": {
-      "chip": "M4",
-      "storage": "1TB",
-      "screen_size": "13-inch",
-      "colour": "Silver"
-    },
-    "facts": [
-      "Chip: M4",
-      "Storage: 1TB",
-      "Screen Size: 13-inch",
-      "Colour: Silver"
+    "raw_name": "Apple iPad Pro M4 13 In Wi-Fi 1tb Silver",
+    "tokens": [
+      "13in",
+      "1tb",
+      "m4",
+      "silver",
+      "wi-fi"
     ]
   },
   "W10026": {
     "sku": "W10026",
-    "name": "Apple iPad Pro M4 13 In Wi-Fi 512 Silver",
     "brand": "Apple",
-    "model": "MVX53AB/A",
     "category": "Mobiles & Tablets",
-    "structured": {
-      "chip": "M4",
-      "screen_size": "13-inch",
-      "colour": "Silver"
-    },
-    "facts": [
-      "Chip: M4",
-      "Screen Size: 13-inch",
-      "Colour: Silver"
+    "raw_name": "Apple iPad Pro M4 13 In Wi-Fi 512 Silver",
+    "tokens": [
+      "13in",
+      "m4",
+      "silver",
+      "wi-fi"
+    ]
+  },
+  "W10027": {
+    "sku": "W10027",
+    "brand": "Apple",
+    "category": "Mobile Accessories",
+    "raw_name": "Apple iPhone 14 Plus Braun",
+    "tokens": []
+  },
+  "W10030": {
+    "sku": "W10030",
+    "brand": "Apple",
+    "category": "Mobile Accessories",
+    "raw_name": "Apple Lightning To USB Cable (1m)",
+    "tokens": []
+  },
+  "W10032": {
+    "sku": "W10032",
+    "brand": "Apple",
+    "category": "Laptops & Accessories",
+    "raw_name": "Apple MacBook Air 13\" M4 10-Core CPU/10-Core GPU, 16GB, 512GB, Midnight - Arabic / English Keyboard",
+    "tokens": [
+      "16gb",
+      "512gb",
+      "m4",
+      "midnight"
+    ]
+  },
+  "W10034": {
+    "sku": "W10034",
+    "brand": "Apple",
+    "category": "Laptops & Accessories",
+    "raw_name": "Apple MacBook Air 13\" M4 10-Core CPU/10-Core GPU, 16GB, 512GB, Silver - Arabic / English Keyboard",
+    "tokens": [
+      "16gb",
+      "512gb",
+      "m4",
+      "silver"
+    ]
+  },
+  "W10037": {
+    "sku": "W10037",
+    "brand": "Apple",
+    "category": "Laptops & Accessories",
+    "raw_name": "Apple MacBook Air 13\" M4 10-Core CPU/8-Core GPU, 16GB, 256GB, Sky Blue - Arabic / English Keyboard",
+    "tokens": [
+      "16gb",
+      "256gb",
+      "blue",
+      "m4"
+    ]
+  },
+  "W10039": {
+    "sku": "W10039",
+    "brand": "Apple",
+    "category": "Laptops & Accessories",
+    "raw_name": "Apple MacBook Air 13.6\" M4 (16GB/512GB, Sky Blue) - Arabic / English Keyboard",
+    "tokens": [
+      "16gb",
+      "512gb",
+      "blue",
+      "m4"
+    ]
+  },
+  "W10040": {
+    "sku": "W10040",
+    "brand": "Apple",
+    "category": "Laptops & Accessories",
+    "raw_name": "Apple MacBook Air 13.6\" M4 (16GB/512GB, Sky Blue) - English Keyboard",
+    "tokens": [
+      "16gb",
+      "512gb",
+      "blue",
+      "m4"
+    ]
+  },
+  "W10041": {
+    "sku": "W10041",
+    "brand": "Apple",
+    "category": "Laptops & Accessories",
+    "raw_name": "Apple MacBook Air 13.6\" M4 (24GB/512GB, Starlight) - English Keyboard",
+    "tokens": [
+      "24gb",
+      "512gb",
+      "m4",
+      "starlight"
+    ]
+  },
+  "W10042": {
+    "sku": "W10042",
+    "brand": "Apple",
+    "category": "Laptops & Accessories",
+    "raw_name": "Apple MacBook Air 13.6\" M4 (24GB/512GB, Starlight) - Arabic / English Keyboard",
+    "tokens": [
+      "24gb",
+      "512gb",
+      "m4",
+      "starlight"
+    ]
+  },
+  "W10043": {
+    "sku": "W10043",
+    "brand": "Apple",
+    "category": "Laptops & Accessories",
+    "raw_name": "Apple MacBook Air 13-inch M4 Chip 10-Core CPU / 10-Core GPU,( 24GB RAM, 512GB SSD), Arabic & English Keyboard, Sky Blue",
+    "tokens": [
+      "13-inch",
+      "24gb",
+      "512gb",
+      "blue",
+      "m4"
+    ]
+  },
+  "W10044": {
+    "sku": "W10044",
+    "brand": "Apple",
+    "category": "Laptops & Accessories",
+    "raw_name": "Apple MacBook Air 13-inch M5 Chip 10-Core CPU / 10-Core GPU, (24GB RAM, 1TB SSD), Arabic & English Keyboard, Sky Blue",
+    "tokens": [
+      "13-inch",
+      "1tb",
+      "24gb",
+      "blue"
+    ]
+  },
+  "W10045": {
+    "sku": "W10045",
+    "brand": "Apple",
+    "category": "Laptops & Accessories",
+    "raw_name": "Apple MacBook Air 15\" M4 10-Core CPU/10-Core GPU, 16GB, 256GB, Midnight - Arabic / English Keyboard",
+    "tokens": [
+      "16gb",
+      "256gb",
+      "m4",
+      "midnight"
+    ]
+  },
+  "W10046": {
+    "sku": "W10046",
+    "brand": "Apple",
+    "category": "Laptops & Accessories",
+    "raw_name": "Apple MacBook Air 15-inch M4 Chip 10-Core CPU / 10-Core GPU, (16GB RAM, 256GB SSD), Arabic & English Keyboard, Sky Blue",
+    "tokens": [
+      "15-inch",
+      "16gb",
+      "256gb",
+      "blue",
+      "m4"
+    ]
+  },
+  "W10047": {
+    "sku": "W10047",
+    "brand": "Apple",
+    "category": "Laptops & Accessories",
+    "raw_name": "Apple MacBook Air 15-inch M4 Chip 10-Core CPU / 10-Core GPU, (24GB RAM, 512GB SSD), Arabic & English Keyboard, Midnight",
+    "tokens": [
+      "15-inch",
+      "24gb",
+      "512gb",
+      "m4",
+      "midnight"
+    ]
+  },
+  "W10048": {
+    "sku": "W10048",
+    "brand": "Apple",
+    "category": "Laptops & Accessories",
+    "raw_name": "Apple MacBook Neo 13-inch (A18 Pro Chip, 8GB RAM, 256GB SSD) - Blush - Arabic / English Keyboard",
+    "tokens": [
+      "13-inch",
+      "256gb",
+      "8gb"
+    ]
+  },
+  "W10049": {
+    "sku": "W10049",
+    "brand": "Apple",
+    "category": "Laptops & Accessories",
+    "raw_name": "Apple MacBook Neo 13-inch (A18 Pro Chip, 8GB RAM, 256GB SSD) - Blush - English Keyboard",
+    "tokens": [
+      "13-inch",
+      "256gb",
+      "8gb"
+    ]
+  },
+  "W10050": {
+    "sku": "W10050",
+    "brand": "Apple",
+    "category": "Laptops & Accessories",
+    "raw_name": "Apple MacBook Neo 13-inch (A18 Pro Chip, 8GB RAM, 256GB SSD) - Citrus - Arabic / English Keyboard",
+    "tokens": [
+      "13-inch",
+      "256gb",
+      "8gb"
+    ]
+  },
+  "W10053": {
+    "sku": "W10053",
+    "brand": "Apple",
+    "category": "Laptops & Accessories",
+    "raw_name": "Apple MacBook Neo 13-inch (A18 Pro Chip, 8GB RAM, 256GB SSD) - Indigo - English Keyboard",
+    "tokens": [
+      "13-inch",
+      "256gb",
+      "8gb"
+    ]
+  },
+  "W10054": {
+    "sku": "W10054",
+    "brand": "Apple",
+    "category": "Laptops & Accessories",
+    "raw_name": "Apple MacBook Neo 13-inch (A18 Pro Chip, 8GB RAM, 256GB SSD) - Silver - Arabic / English Keyboard",
+    "tokens": [
+      "13-inch",
+      "256gb",
+      "8gb",
+      "silver"
+    ]
+  },
+  "W10055": {
+    "sku": "W10055",
+    "brand": "Apple",
+    "category": "Laptops & Accessories",
+    "raw_name": "Apple MacBook Neo 13-inch (A18 Pro Chip, 8GB RAM, 256GB SSD) - Silver - English Keyboard",
+    "tokens": [
+      "13-inch",
+      "256gb",
+      "8gb",
+      "silver"
+    ]
+  },
+  "W10059": {
+    "sku": "W10059",
+    "brand": "Apple",
+    "category": "Laptops & Accessories",
+    "raw_name": "Apple MacBook Neo 13-inch Laptop with A18 Pro chip (8GB RAM, 512GB SSD) - Citrus - English Keyboard",
+    "tokens": [
+      "13-inch",
+      "512gb",
+      "8gb"
+    ]
+  },
+  "W10060": {
+    "sku": "W10060",
+    "brand": "Apple",
+    "category": "Laptops & Accessories",
+    "raw_name": "Apple MacBook Neo 13-inch Laptop with A18 Pro chip (8GB RAM, 512GB SSD) - Indigo - Arabic / English Keyboard",
+    "tokens": [
+      "13-inch",
+      "512gb",
+      "8gb"
+    ]
+  },
+  "W10061": {
+    "sku": "W10061",
+    "brand": "Apple",
+    "category": "Laptops & Accessories",
+    "raw_name": "Apple MacBook Neo 13-inch Laptop with A18 Pro chip (8GB RAM, 512GB SSD) - Indigo - English Keyboard",
+    "tokens": [
+      "13-inch",
+      "512gb",
+      "8gb"
+    ]
+  },
+  "W10066": {
+    "sku": "W10066",
+    "brand": "Apple",
+    "category": "Laptops & Accessories",
+    "raw_name": "Apple Magic Keyboard White",
+    "tokens": [
+      "white"
+    ]
+  },
+  "W10067": {
+    "sku": "W10067",
+    "brand": "Apple",
+    "category": "Laptops & Accessories",
+    "raw_name": "Apple Smart Keyboard for iPad (7th/8th/9th Generation) and iPad Air (3rd Generation) - Arabic Layout",
+    "tokens": []
+  },
+  "W10068": {
+    "sku": "W10068",
+    "brand": "Apple",
+    "category": "Storage, Office & Software",
+    "raw_name": "Apple TV Remote 2nd Gen Bluetooth 5.0, Touch-Enabled Clickpad, Silver",
+    "tokens": [
+      "bluetooth",
+      "silver"
+    ]
+  },
+  "W10069": {
+    "sku": "W10069",
+    "brand": "Apple",
+    "category": "Mobile Accessories",
+    "raw_name": "Apple USB-C To Lightning Cable (1m)",
+    "tokens": []
+  },
+  "W10070": {
+    "sku": "W10070",
+    "brand": "Apple",
+    "category": "Mobile Accessories",
+    "raw_name": "Apple USB-C To Lightning Cable (2m)",
+    "tokens": []
+  },
+  "W10072": {
+    "sku": "W10072",
+    "brand": "Atari",
+    "category": "Gaming",
+    "raw_name": "Atari Flashback 12 Gold Edition Built In 130 Classic Games",
+    "tokens": [
+      "gold"
+    ]
+  },
+  "W10076": {
+    "sku": "W10076",
+    "brand": "Bissel",
+    "category": "Home & Personal Care",
+    "raw_name": "Bissel Upright Vcleaner",
+    "tokens": []
+  },
+  "W10080": {
+    "sku": "W10080",
+    "brand": "Black&Decker",
+    "category": "Home & Personal Care",
+    "raw_name": "Black And Decker Kitchen Want",
+    "tokens": [
+      "black"
+    ]
+  },
+  "W10083": {
+    "sku": "W10083",
+    "brand": "Black&Decker",
+    "category": "Home & Personal Care",
+    "raw_name": "BLACK+DECKER Multi-Cyclonic Bagless Vacuum Cleaner, 1480W, 1.8L Capacity, Black",
+    "tokens": [
+      "black"
+    ]
+  },
+  "W10085": {
+    "sku": "W10085",
+    "brand": "Braun",
+    "category": "Home & Personal Care",
+    "raw_name": "Braun Series 3 Electric Beard Trimmer, 40 Length Settings, 50-Min Cordless Runtime, Black/Blue",
+    "tokens": [
+      "black",
+      "blue"
+    ]
+  },
+  "W10087": {
+    "sku": "W10087",
+    "brand": "Braun",
+    "category": "Home & Personal Care",
+    "raw_name": "Braun Silk-épil 9 SkinSpa 9-080 All-in-One Wet & Dry Epilator, 4 Attachments, White",
+    "tokens": [
+      "white"
+    ]
+  },
+  "W10090": {
+    "sku": "W10090",
+    "brand": "Benro",
+    "category": "Camera Accessories",
+    "raw_name": "Camera Bag Benro",
+    "tokens": []
+  },
+  "W10091": {
+    "sku": "W10091",
+    "brand": "Canon",
+    "category": "Cameras",
+    "raw_name": "Canon PowerShot V1 Premium Vlogger Kit",
+    "tokens": []
+  },
+  "W10105": {
+    "sku": "W10105",
+    "brand": "DJI",
+    "category": "Audio",
+    "raw_name": "Dji Mic Mini (2 Tx + 1 Rx + Charging Case)",
+    "tokens": []
+  },
+  "W10132": {
+    "sku": "W10132",
+    "brand": "DJI",
+    "category": "Cameras",
+    "raw_name": "DJI Osmo Pocket 3 Creator Combo – 1\" CMOS Sensor, 4K/120fps Video, 3-Axis Mechanical Stabilization, Vlogging Camera Kit, Black",
+    "tokens": [
+      "black"
+    ]
+  },
+  "W10143": {
+    "sku": "W10143",
+    "brand": "D-Link",
+    "category": "Cameras",
+    "raw_name": "D-Link Compact Full HD 1080p Pan & Tilt Wi-Fi Home Security Camera, Night Vision, 2-Way Audio, Smart Home Compatible, Black",
+    "tokens": [
+      "black",
+      "wi-fi"
+    ]
+  },
+  "W10147": {
+    "sku": "W10147",
+    "brand": "Xbox",
+    "category": "Gaming",
+    "raw_name": "EA SPORTS FC 26 (Standard Edition) - Xbox Series X / Xbox One",
+    "tokens": []
+  },
+  "W10149": {
+    "sku": "W10149",
+    "brand": "ESR",
+    "category": "Mobile Accessories",
+    "raw_name": "ESR Classic Pro (HaloLock) MagSafe 4-in-1 Case Set for iPhone 16 Pro – Military-Grade Drop Protection, 1500g Magnetic Force, Translucent Matte Clear",
+    "tokens": []
+  },
+  "W10151": {
+    "sku": "W10151",
+    "brand": "Eufy",
+    "category": "Home & Personal Care",
+    "raw_name": "Eufy Smart Scale C1 Wireless Body Fat Scale – Bluetooth, 12 Core Body Measurements, Anti-Slip Top Plate, G-Shaped Sensors, Black",
+    "tokens": [
+      "black",
+      "bluetooth",
+      "wireless"
+    ]
+  },
+  "W10152": {
+    "sku": "W10152",
+    "brand": "Sony",
+    "category": "Gaming",
+    "raw_name": "Fortnite – Cobalt Star Bundle + 1000 V-Bucks (PS5) PSN Key ARABIC",
+    "tokens": [
+      "bundle"
+    ]
+  },
+  "W10153": {
+    "sku": "W10153",
+    "brand": "Sony",
+    "category": "Gaming",
+    "raw_name": "Fortnite – Cobalt Star Bundle + 1000 V-Bucks (PS5) PSN Key ENGLISH",
+    "tokens": [
+      "bundle"
+    ]
+  },
+  "W10154": {
+    "sku": "W10154",
+    "brand": "Sony",
+    "category": "Gaming",
+    "raw_name": "Fortnite – Flowring Chaos Bundle + 1000 V-Bucks (PS5) PSN Key ARABIC",
+    "tokens": [
+      "bundle"
+    ]
+  },
+  "W10155": {
+    "sku": "W10155",
+    "brand": "Sony",
+    "category": "Gaming",
+    "raw_name": "Fortnite – Flowring Chaos Bundle + 1000 V-Bucks (PS5) PSN Key English",
+    "tokens": [
+      "bundle"
+    ]
+  },
+  "W10156": {
+    "sku": "W10156",
+    "brand": "Fujifilm",
+    "category": "Cameras",
+    "raw_name": "Fujifilm Digital Camera X100vi Black",
+    "tokens": [
+      "black"
+    ]
+  },
+  "W10157": {
+    "sku": "W10157",
+    "brand": "Fujifilm",
+    "category": "Cameras",
+    "raw_name": "Fujifilm Digital Camera X100vi Silver",
+    "tokens": [
+      "silver"
+    ]
+  },
+  "W10158": {
+    "sku": "W10158",
+    "brand": "Fujifilm",
+    "category": "Cameras",
+    "raw_name": "Fujifilm Digital Camera X-Half Black",
+    "tokens": [
+      "black"
+    ]
+  },
+  "W10159": {
+    "sku": "W10159",
+    "brand": "Fujifilm",
+    "category": "Cameras",
+    "raw_name": "Fujifilm Digital Camera X-Half Silver",
+    "tokens": [
+      "silver"
+    ]
+  },
+  "W10160": {
+    "sku": "W10160",
+    "brand": "Fujifilm",
+    "category": "Cameras",
+    "raw_name": "Fujifilm Digital Camera X-M5 /15-45mm Kit Silver",
+    "tokens": [
+      "silver"
+    ]
+  },
+  "W10161": {
+    "sku": "W10161",
+    "brand": "Fujifilm",
+    "category": "Cameras",
+    "raw_name": "Fujifilm Digital Camera X-M5/15-45mm Kit Black",
+    "tokens": [
+      "black"
+    ]
+  },
+  "W10162": {
+    "sku": "W10162",
+    "brand": "Fujifilm",
+    "category": "Camera Accessories",
+    "raw_name": "Fujifilm Instax Mini 10 Sheets",
+    "tokens": []
+  },
+  "W10163": {
+    "sku": "W10163",
+    "brand": "Fujifilm",
+    "category": "Camera Accessories",
+    "raw_name": "Fujifilm Instax Mini 20 Sheets",
+    "tokens": []
+  },
+  "W10165": {
+    "sku": "W10165",
+    "brand": "Fujifilm",
+    "category": "Cameras",
+    "raw_name": "Fujifilm Instax Mini Evo Black",
+    "tokens": [
+      "black"
+    ]
+  },
+  "W10170": {
+    "sku": "W10170",
+    "brand": "Fujifilm",
+    "category": "Cameras",
+    "raw_name": "Fujifilm Instax Wide Evo Black",
+    "tokens": [
+      "black"
+    ]
+  },
+  "W10171": {
+    "sku": "W10171",
+    "brand": "Fujifilm",
+    "category": "Camera Accessories",
+    "raw_name": "Fujifilm Instax Wide Instant Film 20 Sheets",
+    "tokens": []
+  },
+  "W10172": {
+    "sku": "W10172",
+    "brand": "Fujifilm",
+    "category": "Camera Accessories",
+    "raw_name": "Fujifilm Instax Wide Instant Film-10 Sheets",
+    "tokens": []
+  },
+  "W10174": {
+    "sku": "W10174",
+    "brand": "Fujifilm",
+    "category": "Camera Accessories",
+    "raw_name": "Fujifilm Square 10 Sheets",
+    "tokens": []
+  },
+  "W10175": {
+    "sku": "W10175",
+    "brand": "Fujifilm",
+    "category": "Camera Accessories",
+    "raw_name": "Fujifilm Square 20 Sheets",
+    "tokens": []
+  },
+  "W10176": {
+    "sku": "W10176",
+    "brand": "Fujifilm",
+    "category": "Cameras",
+    "raw_name": "Fujifilm X-E5 /23mm Kit Black",
+    "tokens": [
+      "black"
+    ]
+  },
+  "W10178": {
+    "sku": "W10178",
+    "brand": "Fujifilm",
+    "category": "Cameras",
+    "raw_name": "Fujifilm X-S20",
+    "tokens": []
+  },
+  "W10180": {
+    "sku": "W10180",
+    "brand": "Fujifilm",
+    "category": "Cameras",
+    "raw_name": "Fujifilm X-T30 Iii Xc13-33mm Black",
+    "tokens": [
+      "black"
+    ]
+  },
+  "W10181": {
+    "sku": "W10181",
+    "brand": "Fujifilm",
+    "category": "Cameras",
+    "raw_name": "Fujifilm Xt30 Iii Xc13-33mm Charcoal Silver",
+    "tokens": [
+      "silver"
+    ]
+  },
+  "W10182": {
+    "sku": "W10182",
+    "brand": "Fujifilm",
+    "category": "Cameras",
+    "raw_name": "Fujifilm Xt30 Iii Xc13-33mm Silver",
+    "tokens": [
+      "silver"
+    ]
+  },
+  "W10183": {
+    "sku": "W10183",
+    "brand": "Fujifilm",
+    "category": "Cameras",
+    "raw_name": "Fujifilm X-T50 Xc15 45mm Kit Black",
+    "tokens": [
+      "black"
+    ]
+  },
+  "W10184": {
+    "sku": "W10184",
+    "brand": "Sony",
+    "category": "Gaming",
+    "raw_name": "Gaming Cd Gift Box",
+    "tokens": []
+  },
+  "W10189": {
+    "sku": "W10189",
+    "brand": "Hahnel",
+    "category": "Camera Accessories",
+    "raw_name": "Hahnel Cleaning Kit",
+    "tokens": []
+  },
+  "W10190": {
+    "sku": "W10190",
+    "brand": "Hama",
+    "category": "Camera Accessories",
+    "raw_name": "Hama Camera Stand Tripod",
+    "tokens": []
+  },
+  "W10192": {
+    "sku": "W10192",
+    "brand": "HMD",
+    "category": "Mobiles & Tablets",
+    "raw_name": "HMD Barbie Phone",
+    "tokens": []
+  },
+  "W10194": {
+    "sku": "W10194",
+    "brand": "HP",
+    "category": "Storage, Office & Software",
+    "raw_name": "HP 37 Black Original Ultra Ink Advantage Cartridge",
+    "tokens": [
+      "black"
+    ]
+  },
+  "W10195": {
+    "sku": "W10195",
+    "brand": "HP",
+    "category": "Storage, Office & Software",
+    "raw_name": "HP 938e EvoMore Black Original Ink Cartridge",
+    "tokens": [
+      "black"
+    ]
+  },
+  "W10196": {
+    "sku": "W10196",
+    "brand": "HP",
+    "category": "Laptops & Accessories",
+    "raw_name": "HP Everyday 16-inch Laptop Backpack – Water-Resistant 600D Recycled Polyester, Dedicated Padded Tech Compartment, Trolley Pass-Through, Odyssey Gray",
+    "tokens": [
+      "16-inch"
+    ]
+  },
+  "W10199": {
+    "sku": "W10199",
+    "brand": "HP",
+    "category": "Laptops & Accessories",
+    "raw_name": "HP OMEN MAX Gaming Laptop 16 (Middle East / UAE Edition)",
+    "tokens": []
+  },
+  "W10200": {
+    "sku": "W10200",
+    "brand": "HP",
+    "category": "Laptops & Accessories",
+    "raw_name": "HP OmniBook 7 Aero Next Gen AI 13.3\" Laptop – AMD Ryzen AI 5-340, 16GB LPDDR5x RAM, 512GB SSD, AMD Radeon 840M Graphics, 2K IPS Display, Windows 11 Home, Glacier Silver",
+    "tokens": [
+      "16gb",
+      "512gb",
+      "ryzen",
+      "silver"
     ]
   },
   "W10205": {
     "sku": "W10205",
-    "name": "Insta360 Luna Ultra 8K Dual-Lens Gimbal Camera Creator Bundle (Cosmic Black)",
     "brand": "Insta360",
-    "model": "",
     "category": "Cameras",
-    "structured": {
-      "colour": "Black"
-    },
-    "facts": [
-      "Colour: Black"
+    "raw_name": "Insta360 Luna Ultra 8K Dual-Lens Gimbal Camera Creator Bundle (Cosmic Black)",
+    "tokens": [
+      "black",
+      "bundle"
     ]
   },
   "W10206": {
     "sku": "W10206",
-    "name": "Insta360 Luna Ultra Standard Bundle – 8K Dual Leica Gimbal Camera, 1\" Sensor, Detachable 2\" OLED Touchscreen, Cosmic Black",
     "brand": "Insta360",
-    "model": "CINSABTA",
     "category": "Cameras",
-    "structured": {
-      "screen_size": "1-inch",
-      "colour": "Black"
-    },
-    "facts": [
-      "Screen Size: 1-inch",
-      "Colour: Black"
+    "raw_name": "Insta360 Luna Ultra Standard Bundle – 8K Dual Leica Gimbal Camera, 1\" Sensor, Detachable 2\" OLED Touchscreen, Cosmic Black",
+    "tokens": [
+      "black",
+      "bundle"
+    ]
+  },
+  "W10208": {
+    "sku": "W10208",
+    "brand": "Apple",
+    "category": "Mobiles & Tablets",
+    "raw_name": "iPhone 17e 256 Soft Pink",
+    "tokens": []
+  },
+  "W10209": {
+    "sku": "W10209",
+    "brand": "JBL",
+    "category": "Audio",
+    "raw_name": "JBL Charge 6 Purple",
+    "tokens": [
+      "purple"
+    ]
+  },
+  "W10210": {
+    "sku": "W10210",
+    "brand": "JBL",
+    "category": "Audio",
+    "raw_name": "JBL Charge 6 Red",
+    "tokens": [
+      "red"
+    ]
+  },
+  "W10212": {
+    "sku": "W10212",
+    "brand": "JBL",
+    "category": "Audio",
+    "raw_name": "JBL Charge 6 White",
+    "tokens": [
+      "white"
+    ]
+  },
+  "W10213": {
+    "sku": "W10213",
+    "brand": "JBL",
+    "category": "Audio",
+    "raw_name": "JBL Charge 6 Blue",
+    "tokens": [
+      "blue"
+    ]
+  },
+  "W10218": {
+    "sku": "W10218",
+    "brand": "JBL",
+    "category": "Audio",
+    "raw_name": "JBL Flip 7 Portable Waterproof and Drop-Proof Bluetooth Speaker Black",
+    "tokens": [
+      "black",
+      "bluetooth",
+      "drop-proof",
+      "portable",
+      "speaker",
+      "waterproof"
+    ]
+  },
+  "W10219": {
+    "sku": "W10219",
+    "brand": "JBL",
+    "category": "Audio",
+    "raw_name": "JBL Flip 7 Portable Waterproof and Drop-Proof Bluetooth Speaker Blue",
+    "tokens": [
+      "blue",
+      "bluetooth",
+      "drop-proof",
+      "portable",
+      "speaker",
+      "waterproof"
+    ]
+  },
+  "W10220": {
+    "sku": "W10220",
+    "brand": "JBL",
+    "category": "Audio",
+    "raw_name": "JBL Flip 7 Portable Waterproof and Drop-Proof Bluetooth Speaker Pink",
+    "tokens": [
+      "bluetooth",
+      "drop-proof",
+      "portable",
+      "speaker",
+      "waterproof"
+    ]
+  },
+  "W10221": {
+    "sku": "W10221",
+    "brand": "JBL",
+    "category": "Audio",
+    "raw_name": "JBL Flip 7 Portable Waterproof and Drop-Proof Bluetooth Speaker Purple",
+    "tokens": [
+      "bluetooth",
+      "drop-proof",
+      "portable",
+      "purple",
+      "speaker",
+      "waterproof"
+    ]
+  },
+  "W10222": {
+    "sku": "W10222",
+    "brand": "JBL",
+    "category": "Audio",
+    "raw_name": "JBL Flip 7 Portable Waterproof and Drop-Proof Bluetooth Speaker Red",
+    "tokens": [
+      "bluetooth",
+      "drop-proof",
+      "portable",
+      "red",
+      "speaker",
+      "waterproof"
+    ]
+  },
+  "W10223": {
+    "sku": "W10223",
+    "brand": "JBL",
+    "category": "Audio",
+    "raw_name": "JBL Flip 7 Portable Waterproof and Drop-Proof Bluetooth Speaker Squad",
+    "tokens": [
+      "bluetooth",
+      "drop-proof",
+      "portable",
+      "speaker",
+      "waterproof"
+    ]
+  },
+  "W10224": {
+    "sku": "W10224",
+    "brand": "JBL",
+    "category": "Audio",
+    "raw_name": "JBL Flip 7 Portable Waterproof and Drop-Proof Bluetooth Speaker White",
+    "tokens": [
+      "bluetooth",
+      "drop-proof",
+      "portable",
+      "speaker",
+      "waterproof",
+      "white"
+    ]
+  },
+  "W10225": {
+    "sku": "W10225",
+    "brand": "JBL",
+    "category": "Audio",
+    "raw_name": "JBL Junior 320BT Wireless On-Ear Kids Headphones Blue",
+    "tokens": [
+      "blue",
+      "wireless"
+    ]
+  },
+  "W10226": {
+    "sku": "W10226",
+    "brand": "JBL",
+    "category": "Audio",
+    "raw_name": "JBL Junior 320BT Wireless On-Ear Kids Headphones Green",
+    "tokens": [
+      "wireless"
+    ]
+  },
+  "W10228": {
+    "sku": "W10228",
+    "brand": "JBL",
+    "category": "Audio",
+    "raw_name": "JBL Live 670NC Wireless On-Ear Headphones - Blue",
+    "tokens": [
+      "blue",
+      "wireless"
+    ]
+  },
+  "W10229": {
+    "sku": "W10229",
+    "brand": "JBL",
+    "category": "Audio",
+    "raw_name": "JBL Live 670NC Wireless On-Ear Headphones - Sandstone (Sand)",
+    "tokens": [
+      "wireless"
+    ]
+  },
+  "W10230": {
+    "sku": "W10230",
+    "brand": "JBL",
+    "category": "Audio",
+    "raw_name": "JBL Live 770NC Wireless Over-Ear Adaptive Noise Cancelling Headphones - Sandstone (Sand)",
+    "tokens": [
+      "noise cancelling",
+      "wireless"
+    ]
+  },
+  "W10231": {
+    "sku": "W10231",
+    "brand": "JBL",
+    "category": "Audio",
+    "raw_name": "JBL PartyBox 310 Portable Bluetooth Party Speaker",
+    "tokens": [
+      "bluetooth",
+      "portable",
+      "speaker"
+    ]
+  },
+  "W10232": {
+    "sku": "W10232",
+    "brand": "JBL",
+    "category": "Audio",
+    "raw_name": "JBL Tune 530BT Wireless On-Ear Headphones - Beige (Sand)",
+    "tokens": [
+      "wireless"
+    ]
+  },
+  "W10233": {
+    "sku": "W10233",
+    "brand": "JBL",
+    "category": "Audio",
+    "raw_name": "JBL Tune 530BT Wireless On-Ear Headphones - Black",
+    "tokens": [
+      "black",
+      "wireless"
+    ]
+  },
+  "W10234": {
+    "sku": "W10234",
+    "brand": "JBL",
+    "category": "Audio",
+    "raw_name": "JBL Tune 530BT Wireless On-Ear Headphones - Purple (Digital Lavender)",
+    "tokens": [
+      "lavender",
+      "purple",
+      "wireless"
+    ]
+  },
+  "W10235": {
+    "sku": "W10235",
+    "brand": "JBL",
+    "category": "Audio",
+    "raw_name": "JBL Tune 530BT Wireless On-Ear Headphones - White",
+    "tokens": [
+      "white",
+      "wireless"
     ]
   },
   "W10236": {
     "sku": "W10236",
-    "name": "JBL Tune 530BT Wireless Over-Ear Headphones - Blue",
     "brand": "JBL",
-    "model": "",
     "category": "Audio",
-    "structured": {
-      "colour": "Blue"
-    },
-    "facts": [
-      "Colour: Blue"
+    "raw_name": "JBL Tune 530BT Wireless Over -Ear Headphones- Blue",
+    "tokens": [
+      "blue",
+      "wireless"
+    ]
+  },
+  "W10237": {
+    "sku": "W10237",
+    "brand": "JBL",
+    "category": "Audio",
+    "raw_name": "JBL Tune 730BT Wireless Over-Ear Headphones - Beige",
+    "tokens": [
+      "wireless"
+    ]
+  },
+  "W10238": {
+    "sku": "W10238",
+    "brand": "JBL",
+    "category": "Audio",
+    "raw_name": "JBL Tune 730BT Wireless Over-Ear Headphones - Black",
+    "tokens": [
+      "black",
+      "wireless"
+    ]
+  },
+  "W10239": {
+    "sku": "W10239",
+    "brand": "JBL",
+    "category": "Audio",
+    "raw_name": "JBL Tune 730BT Wireless Over-Ear Headphones - Blue",
+    "tokens": [
+      "blue",
+      "wireless"
+    ]
+  },
+  "W10240": {
+    "sku": "W10240",
+    "brand": "JBL",
+    "category": "Audio",
+    "raw_name": "JBL Tune 730BT Wireless Over-Ear Headphones - White",
+    "tokens": [
+      "white",
+      "wireless"
+    ]
+  },
+  "W10241": {
+    "sku": "W10241",
+    "brand": "JBL",
+    "category": "Audio",
+    "raw_name": "JBL Tune 780NC Wireless Over-Ear Adaptive Noise Cancelling Headphones - Black",
+    "tokens": [
+      "black",
+      "noise cancelling",
+      "wireless"
+    ]
+  },
+  "W10242": {
+    "sku": "W10242",
+    "brand": "Karcher",
+    "category": "Home & Personal Care",
+    "raw_name": "Karcher SC 3 EasyFix",
+    "tokens": []
+  },
+  "W10243": {
+    "sku": "W10243",
+    "brand": "Karcher",
+    "category": "Home & Personal Care",
+    "raw_name": "Karcher SC 4 EasyFix",
+    "tokens": []
+  },
+  "W10246": {
+    "sku": "W10246",
+    "brand": "Sony",
+    "category": "Gaming",
+    "raw_name": "Kejora (Nintendo Switch) - Narrative Puzzle Platformer Soft Source Edition",
+    "tokens": []
+  },
+  "W10250": {
+    "sku": "W10250",
+    "brand": "Lexar",
+    "category": "Storage, Office & Software",
+    "raw_name": "Lexar 128GB Professional SILVER PLUS SDXC UHS-I Card",
+    "tokens": [
+      "128gb",
+      "silver"
+    ]
+  },
+  "W10251": {
+    "sku": "W10251",
+    "brand": "Lexar",
+    "category": "Storage, Office & Software",
+    "raw_name": "Lexar Professional SILVER PLUS microSDXC UHS-I Card - 128GB (with SD Adapter)",
+    "tokens": [
+      "128gb",
+      "silver"
+    ]
+  },
+  "W10254": {
+    "sku": "W10254",
+    "brand": "Microsoft",
+    "category": "Storage, Office & Software",
+    "raw_name": "Microsoft Windows 10 Pro",
+    "tokens": []
+  },
+  "W10257": {
+    "sku": "W10257",
+    "brand": "Motorola",
+    "category": "Audio",
+    "raw_name": "Motorola Buds Bass Posy Green",
+    "tokens": []
+  },
+  "W10261": {
+    "sku": "W10261",
+    "brand": "Nespresso",
+    "category": "Home & Personal Care",
+    "raw_name": "Nespresso OriginalLine Volluto (10 Coffee Capsules Sleeve)",
+    "tokens": []
+  },
+  "W10262": {
+    "sku": "W10262",
+    "brand": "Nikon",
+    "category": "Cameras",
+    "raw_name": "Nikon Z 30 Mirrorless Digital Camera with NIKKOR Z DX 16-50mm f/3.5-6.3 VR Lens Kit",
+    "tokens": []
+  },
+  "W10369": {
+    "sku": "W10369",
+    "brand": "Xbox",
+    "category": "Gaming",
+    "raw_name": "PDP Victrix Gambit Prime Wired Tournament Controller (Xbox Series X|S, Xbox One & PC)",
+    "tokens": [
+      "controller"
+    ]
+  },
+  "W10376": {
+    "sku": "W10376",
+    "brand": "Remington",
+    "category": "Home & Personal Care",
+    "raw_name": "Remington Hair Strigtner s3500",
+    "tokens": []
+  },
+  "W10378": {
+    "sku": "W10378",
+    "brand": "Samsung",
+    "category": "Mobile Accessories",
+    "raw_name": "Samsung Galaxy Z Fold7 Clear Grip Case (with Front Screen Anti-Reflecting Film)",
+    "tokens": []
+  },
+  "W10380": {
+    "sku": "W10380",
+    "brand": "SanDisk",
+    "category": "Storage, Office & Software",
+    "raw_name": "SanDisk Extreme PRO microSDXC UHS-I Memory Card - 128GB (with SD Adapter)",
+    "tokens": [
+      "128gb"
+    ]
+  },
+  "W10381": {
+    "sku": "W10381",
+    "brand": "SanDisk",
+    "category": "Storage, Office & Software",
+    "raw_name": "SanDisk Extreme SDXC UHS-I Memory Card - 256GB",
+    "tokens": [
+      "256gb"
     ]
   },
   "W10382": {
     "sku": "W10382",
-    "name": "Silhouettes New York Sky Sunglasses Gold",
     "brand": "Silhouettes",
-    "model": "",
     "category": "Wearables",
-    "structured": {
-      "colour": "Gold"
-    },
-    "facts": [
-      "Colour: Gold"
+    "raw_name": "Silhouettes New York Sky Sunglasses Gold",
+    "tokens": [
+      "gold"
     ]
   },
   "W10383": {
     "sku": "W10383",
-    "name": "Silhouettes New York Sky Sunglasses Green",
     "brand": "Silhouettes",
-    "model": "",
     "category": "Wearables",
-    "structured": {
-      "colour": "Green"
-    },
-    "facts": [
-      "Colour: Green"
+    "raw_name": "Silhouettes New York Sky Sunglasses Green",
+    "tokens": []
+  },
+  "W10387": {
+    "sku": "W10387",
+    "brand": "Sony",
+    "category": "Audio",
+    "raw_name": "Sony 1000X THE COLLEXION Wireless Noise Cancelling Headphones - Black",
+    "tokens": [
+      "black",
+      "noise cancelling",
+      "wireless"
     ]
+  },
+  "W10388": {
+    "sku": "W10388",
+    "brand": "Sony",
+    "category": "Audio",
+    "raw_name": "Sony 1000X THE COLLEXION Wireless Noise Cancelling Headphones - Platinum",
+    "tokens": [
+      "noise cancelling",
+      "wireless"
+    ]
+  },
+  "W10390": {
+    "sku": "W10390",
+    "brand": "Sony",
+    "category": "Cameras",
+    "raw_name": "Sony Alpha Zv-E10k Mirrorless Camera",
+    "tokens": []
+  },
+  "W10391": {
+    "sku": "W10391",
+    "brand": "Sony",
+    "category": "Gaming",
+    "raw_name": "Sony DualSense® Charging Station (PlayStation 5)",
+    "tokens": []
+  },
+  "W10392": {
+    "sku": "W10392",
+    "brand": "Sony",
+    "category": "Gaming",
+    "raw_name": "Sony DualSense® Wireless Controller - 007 First Light™ Limited Edition (PlayStation 5)",
+    "tokens": [
+      "controller",
+      "wireless"
+    ]
+  },
+  "W10393": {
+    "sku": "W10393",
+    "brand": "Sony",
+    "category": "Gaming",
+    "raw_name": "Sony DualSense® Wireless Controller - Alpine Green (Limited Edition)",
+    "tokens": [
+      "controller",
+      "wireless"
+    ]
+  },
+  "W10394": {
+    "sku": "W10394",
+    "brand": "Sony",
+    "category": "Gaming",
+    "raw_name": "Sony DualSense® Wireless Controller - Death Stranding 2: On The Beach Limited Edition (PlayStation 5)",
+    "tokens": [
+      "controller",
+      "wireless"
+    ]
+  },
+  "W10396": {
+    "sku": "W10396",
+    "brand": "Sony",
+    "category": "Gaming",
+    "raw_name": "Sony DualSense® Wireless Controller - Marathon™ Limited Edition (PlayStation 5)",
+    "tokens": [
+      "controller",
+      "wireless"
+    ]
+  },
+  "W10397": {
+    "sku": "W10397",
+    "brand": "Sony",
+    "category": "Camera Accessories",
+    "raw_name": "Sony ECM-G1 Ultracompact Shotgun Microphone - Black",
+    "tokens": [
+      "black"
+    ]
+  },
+  "W10401": {
+    "sku": "W10401",
+    "brand": "Sony",
+    "category": "Camera Accessories",
+    "raw_name": "Sony LCS-U21 Soft Carrying Case - Black",
+    "tokens": [
+      "black"
+    ]
+  },
+  "W10403": {
+    "sku": "W10403",
+    "brand": "Sony",
+    "category": "Gaming",
+    "raw_name": "Sony PlayStation Portal Remote Player – 30th Anniversary Limited Edition",
+    "tokens": []
+  },
+  "W10413": {
+    "sku": "W10413",
+    "brand": "Sony",
+    "category": "Gaming",
+    "raw_name": "Sony Ps5 Digital Console 825GB",
+    "tokens": [
+      "825gb"
+    ]
+  },
+  "W10415": {
+    "sku": "W10415",
+    "brand": "Sony",
+    "category": "Storage, Office & Software",
+    "raw_name": "Sony SF-E Series UHS-II SDXC Memory Card - 64GB",
+    "tokens": [
+      "64gb"
+    ]
+  },
+  "W10416": {
+    "sku": "W10416",
+    "brand": "Sony",
+    "category": "Audio",
+    "raw_name": "Sony ULT Field 3 Wireless Portable Bluetooth Speaker - Forest Grey",
+    "tokens": [
+      "bluetooth",
+      "portable",
+      "speaker",
+      "wireless"
+    ]
+  },
+  "W10417": {
+    "sku": "W10417",
+    "brand": "Sony",
+    "category": "Audio",
+    "raw_name": "Sony ULT Field 3 Wireless Portable Bluetooth Speaker - Off White",
+    "tokens": [
+      "bluetooth",
+      "portable",
+      "speaker",
+      "white",
+      "wireless"
+    ]
+  },
+  "W10418": {
+    "sku": "W10418",
+    "brand": "Sony",
+    "category": "Audio",
+    "raw_name": "Sony ULT WEAR Wireless Noise Cancelling Headphones - Off-White",
+    "tokens": [
+      "noise cancelling",
+      "white",
+      "wireless"
+    ]
+  },
+  "W10419": {
+    "sku": "W10419",
+    "brand": "Sony",
+    "category": "Audio",
+    "raw_name": "Sony WH-1000XM5 Premium Wireless Noise Cancelling Over-Ear Headphones - Silver",
+    "tokens": [
+      "noise cancelling",
+      "silver",
+      "wireless"
+    ]
+  },
+  "W10423": {
+    "sku": "W10423",
+    "brand": "Sony",
+    "category": "Audio",
+    "raw_name": "Sony WH-CH520 Wireless On-Ear Headphones - Beige",
+    "tokens": [
+      "wireless"
+    ]
+  },
+  "W10424": {
+    "sku": "W10424",
+    "brand": "Sony",
+    "category": "Audio",
+    "raw_name": "Sony WH-CH520 Wireless On-Ear Headphones - Black",
+    "tokens": [
+      "black",
+      "wireless"
+    ]
+  },
+  "W10425": {
+    "sku": "W10425",
+    "brand": "Sony",
+    "category": "Audio",
+    "raw_name": "Sony WH-CH520 Wireless On-Ear Headphones - Blue",
+    "tokens": [
+      "blue",
+      "wireless"
+    ]
+  },
+  "W10429": {
+    "sku": "W10429",
+    "brand": "Sony",
+    "category": "Gaming",
+    "raw_name": "South Park: Snow Day! (Standard Edition) - PlayStation 5",
+    "tokens": []
+  },
+  "W10438": {
+    "sku": "W10438",
+    "brand": "Yashica",
+    "category": "Cameras",
+    "raw_name": "YASHICA DigiMate Digital Camera - Black",
+    "tokens": [
+      "black"
+    ]
+  },
+  "W10439": {
+    "sku": "W10439",
+    "brand": "Sony",
+    "category": "Camera Accessories",
+    "raw_name": "Sony Camera Grip GP-VPT3",
+    "tokens": []
   }
 }

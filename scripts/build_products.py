@@ -1,539 +1,363 @@
-#!/usr/bin/env python3
-"""
-Whitefield Trading Co. L.L.C. - Product Data Pipeline
-Converts raw CSV data into sanitized, validated JSON catalogs for client-side rendering.
-"""
-
 import os
 import re
 import json
 import pandas as pd
 
-RAW_CSV_PATH = os.path.join("data", "raw", "whitefield_products.csv")
-PRODUCTS_JSON_PATH = os.path.join("data", "products.json")
-CATEGORIES_JSON_PATH = os.path.join("data", "categories.json")
-BRANDS_JSON_PATH = os.path.join("data", "brands.json")
-CATEGORY_OVERRIDES_PATH = os.path.join("data", "category_overrides.json")
-REPORT_MD_PATH = os.path.join("docs", "data-report.md")
-MAPPING_MD_PATH = os.path.join("docs", "category-mapping.md")
-
-# Exactly 10 target categories
-RAW_TO_TARGET_CATEGORY = {
-    "Audio Devices": "Audio",
-    "Headphones": "Audio",
-    "Speaker": "Audio",
-    "Laptops": "Laptops & Accessories",
-    "Laptops Accessories": "Laptops & Accessories",
-    "Keyboard": "Laptops & Accessories",
-    "Cameras": "Cameras",
-    "Camera Accessories": "Camera Accessories",
-    "Mobiles": "Mobiles & Tablets",
-    "Tablets": "Mobiles & Tablets",
-    "Mobile Accessories": "Mobile Accessories",
-    "Wearables": "Wearables",
-    "Gaming": "Gaming",
-    "Small Appliances": "Home & Personal Care",
-    "Personal Care": "Home & Personal Care",
-    "Capsule": "Home & Personal Care",
-    "Storage": "Storage, Office & Software",
-    "Office Electronics": "Storage, Office & Software",
-    "Software": "Storage, Office & Software",
-    "Electronics": "Storage, Office & Software"
-}
-
-CATEGORY_SLUGS = {
-    "Audio": "audio",
-    "Laptops & Accessories": "laptops-accessories",
-    "Cameras": "cameras",
-    "Camera Accessories": "camera-accessories",
-    "Mobiles & Tablets": "mobiles-tablets",
-    "Mobile Accessories": "mobile-accessories",
-    "Wearables": "wearables",
-    "Gaming": "gaming",
-    "Home & Personal Care": "home-personal-care",
-    "Storage, Office & Software": "storage-office-software"
-}
-
-CATEGORY_DESCRIPTIONS = {
-    "Audio": "High-fidelity portable speakers, wireless noise-cancelling headphones, and sound equipment.",
-    "Laptops & Accessories": "Premium ultrabooks, AI-powered laptops, keyboards, and protective tech bags.",
-    "Cameras": "Mirrorless cameras, 4K gimbal creators, instant cameras, and security optics.",
-    "Camera Accessories": "Genuine instant film packs, stable tripods, camera bags, and maintenance gear.",
-    "Mobiles & Tablets": "Flagship smartphones, pro tablets, feature phones, and smart remotes.",
-    "Mobile Accessories": "MagSafe cases, fast charging adapters, and durable braided cables.",
-    "Wearables": "Lifestyle designer eyewear and wearable smart accessories.",
-    "Gaming": "Next-gen PlayStation consoles, DualSense wireless controllers, and title editions.",
-    "Home & Personal Care": "Smart body scales, wet & dry epilators, beard trimmers, and coffee capsules.",
-    "Storage, Office & Software": "Professional high-speed SDXC cards, original ink cartridges, and operating software."
-}
-
-# 10 Featured products representing key brands (Apple, Sony, JBL, Fujifilm, DJI, HP, Anker, Insta360)
-FEATURED_SKUS = {
-    "W10004",  # Anker Soundcore Select 4 Go (Audio)
-    "W10022",  # Apple iPad Pro M4 13 In (Mobiles & Tablets)
-    "W10045",  # Apple MacBook Air 15" M4 (Laptops & Accessories)
-    "W10105",  # DJI Mic Mini 2 Tx + 1 Rx (Audio)
-    "W10132",  # DJI Osmo Pocket 3 Creator Combo (Cameras)
-    "W10156",  # Fujifilm Digital Camera X100vi (Cameras)
-    "W10183",  # Fujifilm X-T50 Kit (Cameras)
-    "W10200",  # HP OmniBook 7 Aero AI Laptop (Laptops & Accessories)
-    "W10206",  # Insta360 Luna Ultra Leica Gimbal Camera (Cameras)
-    "W10218",  # JBL Flip 7 Portable Speaker (Audio)
-    "W10419",  # Sony WH-1000XM5 Wireless Headphones (Audio)
-    "W10390",  # Sony Alpha ZV-E10K Mirrorless Camera (Cameras)
-}
-
-def clean_text(val):
-    if val is None or pd.isna(val):
+def clean_str(val):
+    if pd.isna(val) or val is None:
         return ""
-    text = str(val)
-    # Collapse double spaces & strip
-    text = re.sub(r"\s+", " ", text).strip()
-    return text
+    s = str(val).strip()
+    s = re.sub(r'\s+', ' ', s)
+    if s.lower() in ['nan', 'none', 'null', 'undefined']:
+        return ""
+    return s
 
-def slugify(text):
-    text = clean_text(text).lower()
-    text = re.sub(r"[^\w\s-]", "", text)
-    text = re.sub(r"[\s_]+", "-", text)
-    text = re.sub(r"-+", "-", text).strip("-")
-    return text
+def clean_model(val):
+    s = clean_str(val)
+    if s.lower() in ['accssories', 'softwares', 'fortnite', 'n/a', 'na']:
+        return ""
+    return s
 
-def parse_variant(name):
-    # Parse obvious color/variant patterns
-    patterns = [
-        r"\((Red/White|White|Black|Cosmic Black|Sandstone \(Sand\)|Sand|Digital Lavender|Lavender|Beige|Special Edition|Arabic|English)\)",
-        r"(?: - | – )([A-Za-z]+ \([A-Za-z ]+\))$",
-        r"(?: - | – )([A-Za-z]+ [A-Za-z]+ \(Limited Edition\))$",
-        r"(?: - | – )(Beige|Black|Blue|White|Purple|Pink|Squad|Red|Silver|Platinum|Forest Grey|Off White|Off-White|Alpine Green|Odyssey Gray|Glacier Silver|Posy Green|Gold|Green)$",
-        r"\b(Space Black|Glacier Silver|Odyssey Gray|Forest Grey|Off White|Off-White|Alpine Green|Soft Pink|Sky Blue|Starlight)\b"
-    ]
-    for pat in patterns:
-        m = re.search(pat, name, re.IGNORECASE)
-        if m:
-            variant_str = clean_text(m.group(1))
-            # avoid parsing specs as variants
-            if not any(token in variant_str.lower() for token in ["gb", "inch", "mm", "core", "wifi"]):
-                return variant_str
+def clean_ean(val):
+    s = clean_str(val)
+    # Ensure EAN stays as digits string
+    if s.endswith('.0'):
+        s = s[:-2]
+    return s
+
+RAW_CAT_TO_CANONICAL = {
+    'Audio Devices': 'Audio',
+    'Headphones': 'Audio',
+    'Speaker': 'Audio',
+    'Laptops': 'Laptops & Accessories',
+    'Laptops Accessories': 'Laptops & Accessories',
+    'Keyboard': 'Laptops & Accessories',
+    'Cameras': 'Cameras',
+    'Camera Accessories': 'Camera Accessories',
+    'Mobiles': 'Mobiles & Tablets',
+    'Tablets': 'Mobiles & Tablets',
+    'Mobile Accessories': 'Mobile Accessories',
+    'Wearables': 'Wearables',
+    'Gaming': 'Gaming',
+    'Small Appliances': 'Home & Personal Care',
+    'Personal Care': 'Home & Personal Care',
+    'Capsule': 'Home & Personal Care',
+    'Storage': 'Storage, Office & Software',
+    'Office Electronics': 'Storage, Office & Software',
+    'Software': 'Storage, Office & Software',
+    'Electronics': 'Storage, Office & Software'
+}
+
+CAT_SLUGS = {
+    'Audio': 'audio',
+    'Laptops & Accessories': 'laptops-accessories',
+    'Cameras': 'cameras',
+    'Camera Accessories': 'camera-accessories',
+    'Mobiles & Tablets': 'mobiles-tablets',
+    'Mobile Accessories': 'mobile-accessories',
+    'Wearables': 'wearables',
+    'Gaming': 'gaming',
+    'Home & Personal Care': 'home-personal-care',
+    'Storage, Office & Software': 'storage-office-software'
+}
+
+CAT_IMAGES = {
+    'audio': 'assets/img/categories/audio.webp',
+    'laptops-accessories': 'assets/img/categories/computing.webp',
+    'cameras': 'assets/img/categories/cameras-imaging.webp',
+    'camera-accessories': 'assets/img/categories/cameras-imaging.webp',
+    'mobiles-tablets': 'assets/img/categories/mobile.webp',
+    'mobile-accessories': 'assets/img/categories/mobile-accessories.webp',
+    'wearables': 'assets/img/categories/wearables.webp',
+    'gaming': 'assets/img/categories/gaming.webp',
+    'home-personal-care': 'assets/img/categories/home-personal-care.webp',
+    'storage-office-software': 'assets/img/categories/storage.webp'
+}
+
+def make_slug(text):
+    text = text.lower()
+    text = re.sub(r'[^a-z0-9]+', '-', text)
+    return text.strip('-')
+
+def extract_variant(name):
+    # Colours or specs
+    colors = ['Space Black', 'Silver', 'Space Grey', 'Midnight', 'Starlight', 'Blue', 'Black', 'White', 'Red', 'Purple', 'Pink', 'Green', 'Yellow', 'Gold', 'Titanium', 'Desert Titanium', 'Natural Titanium', 'Dark Blue', 'Teal', 'Lavender']
+    for c in colors:
+        if re.search(r'\b' + re.escape(c) + r'\b', name, re.IGNORECASE):
+            return c
+    if 'arabic' in name.lower() or 'english' in name.lower():
+        if 'arabic' in name.lower() and 'english' in name.lower():
+            return 'Arabic / English'
+        elif 'arabic' in name.lower():
+            return 'Arabic'
+        elif 'english' in name.lower():
+            return 'English'
     return ""
 
-def generate_short_name(full_name, brand):
-    name = clean_text(full_name)
+def make_short_name(name, brand, model):
     if len(name) <= 60:
         return name
-    
-    # 1. Strip trailing parenthetical if removing it brings length <= 60
-    m_paren = re.search(r"^(.*?)\s*\([^)]+\)$", name)
-    if m_paren and len(m_paren.group(1).strip()) <= 60 and len(m_paren.group(1).strip()) >= 15:
-        return m_paren.group(1).strip()
-
-    # 2. Try splitting at standard separators (–, -, —, ,)
-    seps = [" – ", " - ", " — ", ", "]
-    for sep in seps:
-        if sep in name:
-            parts = name.split(sep)
-            candidate = parts[0].strip()
-            if len(candidate) >= 15 and len(candidate) <= 60:
-                return candidate
-    
-    # 3. Clean redundant marketing phrases
-    simplified = name
-    for phrase in [" Waterproof and Drop-Proof", " Premium", " Next Gen AI", " Over-Ear Adaptive Noise Cancelling"]:
-        simplified = simplified.replace(phrase, "")
-        if len(simplified) <= 60 and len(simplified) >= 15:
-            # Recheck separators on simplified string
-            for sep in seps:
-                if sep in simplified:
-                    cand = simplified.split(sep)[0].strip()
-                    if len(cand) <= 60 and len(cand) >= 15:
-                        return cand
-            return simplified.strip()
-
-    # 4. Fallback to cutting at word boundary before 60 chars
+    # Try splitting at comma or dash
+    parts = re.split(r'[,–—|-]', name)
+    first_part = parts[0].strip()
+    if len(first_part) >= 20 and len(first_part) <= 65:
+        return first_part
     words = name.split()
     short = ""
     for w in words:
-        if len(f"{short} {w}".strip()) <= 57:
-            short = f"{short} {w}".strip()
-        else:
+        if len(short + " " + w) > 60:
             break
-    return f"{short}..."
+        short = (short + " " + w).strip()
+    return short or name[:60]
 
-def build_pipeline():
-    print(f"Reading raw product data from {RAW_CSV_PATH} with pandas (dtype=str)...")
-    if not os.path.exists(RAW_CSV_PATH):
-        raise FileNotFoundError(f"Missing {RAW_CSV_PATH}")
+def main():
+    csv_path = 'data/raw/whitefield_products.csv'
+    df = pd.read_csv(csv_path, dtype=str)
 
-    df = pd.read_csv(RAW_CSV_PATH, dtype=str, encoding="utf-8")
-    total_raw_rows = len(df)
-    print(f"Total raw rows: {total_raw_rows}")
+    # Load overrides
+    overrides_path = 'data/category_overrides.json'
+    overrides = {}
+    if os.path.exists(overrides_path):
+        with open(overrides_path, 'r', encoding='utf-8') as f:
+            overrides = json.load(f)
 
-    # 1. Verify Unique SKUs
-    dup_skus = df[df["sku"].duplicated(keep=False)]
-    if len(dup_skus) > 0:
-        raise ValueError(f"DUPLICATE SKUs FOUND: {dup_skus['sku'].unique().tolist()}")
-    print("SKU uniqueness verified: 0 duplicates.")
-
-    # 2. Load Category Overrides
-    category_overrides = {}
-    if os.path.exists(CATEGORY_OVERRIDES_PATH):
-        with open(CATEGORY_OVERRIDES_PATH, "r", encoding="utf-8") as f:
-            category_overrides = json.load(f)
-        print(f"Loaded {len(category_overrides)} category overrides from {CATEGORY_OVERRIDES_PATH}.")
-
-    # Tracking lists for documentation
-    changes_log = []
-    missing_models = []
-    missing_eans = []
-    warnings_log = []
-    overrides_log = []
-
+    # Track warnings and transformations
+    warnings = []
+    changes = []
+    
+    seen_skus = set()
     products = []
-    category_counts = {cat: 0 for cat in CATEGORY_SLUGS.keys()}
-    brand_counts = {}
+    
+    featured_skus = {
+        'W10002', # Anker Soundcore Select 4 Go
+        'W10105', # DJI Mic Mini
+        'W10213', # JBL Charge 6 Blue
+        'W10419', # Sony WH-1000XM5
+        'W10022', # Apple iPad Pro M4
+        'W10045', # Apple MacBook Air 15" M4
+        'W10206', # Insta360 Luna
+        'W10170', # Fujifilm Instax Mini 12
+        'W10200', # HP OmniBook 7
+        'W10397', # Sony PlayStation 5 Slim
+        'W10080', # Apple Watch Series 10
+        'W10394'  # Sony DualSense Wireless Controller
+    }
 
     for idx, row in df.iterrows():
-        sku = clean_text(row["sku"])
-        raw_name = clean_text(row["name"])
-        raw_brand = clean_text(row["brand"])
-        raw_category = clean_text(row["category"])
-        raw_model = clean_text(row.get("model", ""))
-        raw_ean = clean_text(row.get("ean", ""))
+        sku = clean_str(row.get('sku'))
+        if not sku:
+            raise ValueError(f"Missing SKU at row {idx}")
+        if sku in seen_skus:
+            raise ValueError(f"Duplicate SKU {sku} found at row {idx}")
+        seen_skus.add(sku)
 
-        # Brand Cleanups
+        raw_name = clean_str(row.get('name'))
+        raw_brand = clean_str(row.get('brand'))
+        raw_cat = clean_str(row.get('category'))
+        raw_model = clean_str(row.get('model'))
+        raw_ean = clean_str(row.get('ean'))
+
+        # Brand fix
         brand = raw_brand
-        if raw_brand == "Hahmel":
-            brand = "Hahnel"
-            changes_log.append({
-                "sku": sku,
-                "field": "brand",
-                "before": raw_brand,
-                "after": brand,
-                "reason": "Corrected vendor typo 'Hahmel' to official brand name 'Hahnel'"
-            })
+        if brand.lower() == 'hahmel':
+            brand = 'Hahnel'
+            changes.append(f"{sku}: Fixed brand 'Hahmel' -> 'Hahnel'")
+        
+        # Suspicious brand checks
+        if 'fortnite' in raw_name.lower() or 'nintendo' in raw_name.lower():
+            warnings.append(f"{sku}: Item '{raw_name}' listed under brand '{brand}'")
+        if 'gift box' in raw_name.lower():
+            warnings.append(f"{sku}: Gift box item listed under brand '{brand}'")
 
-        # Name & Casing Cleanups
-        name = raw_name
-        casing_fixes = [
-            (r"\bDji\b", "DJI", "Standardized DJI acronym casing"),
-            (r"\bPs5\b", "PS5", "Standardized PS5 acronym casing"),
-            (r"\bGaming Cd\b", "Gaming CD", "Standardized CD acronym casing"),
-            (r"\bZv-E10k\b", "ZV-E10K", "Standardized Sony camera model casing"),
-            (r"Over -Ear", "Over-Ear", "Normalized hyphen spacing in 'Over-Ear'"),
-            (r"Headphones-\s*Blue", "Headphones - Blue", "Normalized hyphen delimiter before color"),
-            (r"Silk-pil", "Silk-épil", "Repaired character encoding for Braun Silk-épil"),
-            (r"Black And Decker", "BLACK+DECKER", "Standardized official brand styling"),
-        ]
-
-        for pat, repl, reason in casing_fixes:
-            if re.search(pat, name):
-                old_val = name
-                name = re.sub(pat, repl, name)
-                if old_val != name:
-                    changes_log.append({
-                        "sku": sku,
-                        "field": "name",
-                        "before": old_val,
-                        "after": name,
-                        "reason": reason
-                    })
-
-        # Category Assignment & Overrides
-        target_category = RAW_TO_TARGET_CATEGORY.get(raw_category)
-        if not target_category:
-            raise ValueError(f"Unknown raw category '{raw_category}' on SKU {sku}")
-
-        if sku in category_overrides:
-            override_cat = category_overrides[sku]
-            if override_cat not in CATEGORY_SLUGS:
-                raise ValueError(f"Invalid override category '{override_cat}' for SKU {sku}")
-            overrides_log.append({
-                "sku": sku,
-                "name": name,
-                "brand": brand,
-                "original_category": raw_category,
-                "mapped_category": target_category,
-                "override_category": override_cat
-            })
-            target_category = override_cat
-
-        category_counts[target_category] = category_counts.get(target_category, 0) + 1
-        brand_counts[brand] = brand_counts.get(brand, 0) + 1
-
-        # Model Sanitization:
-        # Treat NaN, empty, 'accssories', 'softwares', and 'Fortnite' as empty model
-        model = raw_model
-        if raw_model.lower() in ["", "nan", "accssories", "softwares", "fortnite"]:
-            if raw_model:
-                changes_log.append({
-                    "sku": sku,
-                    "field": "model",
-                    "before": raw_model,
-                    "after": "(omitted)",
-                    "reason": f"Sanitized invalid placeholder model value '{raw_model}'"
-                })
-            model = ""
-            missing_models.append({"sku": sku, "name": name, "brand": brand, "category": target_category})
-
-        # EAN Sanitization
-        ean = raw_ean
-        if raw_ean.lower() in ["", "nan"]:
-            ean = ""
-            missing_eans.append({"sku": sku, "name": name, "brand": brand, "category": target_category})
-
-        # Suspicious Brand Detection (Log for client)
-        if brand == "Sony":
-            if "fortnite" in name.lower():
-                warnings_log.append({
-                    "sku": sku,
-                    "brand": brand,
-                    "issue": "Epic Games 'Fortnite' digital key voucher listed under Sony brand"
-                })
-            elif "nintendo" in name.lower():
-                warnings_log.append({
-                    "sku": sku,
-                    "brand": brand,
-                    "issue": "Nintendo Switch physical game title listed under Sony brand"
-                })
-            elif "gift box" in name.lower():
-                warnings_log.append({
-                    "sku": sku,
-                    "brand": brand,
-                    "issue": "Generic Gaming CD Gift Box peripheral listed under Sony brand"
-                })
-
-        # Derived fields
-        short_name = generate_short_name(name, brand)
-        variant = parse_variant(name)
-        cat_slug = CATEGORY_SLUGS[target_category]
-        brand_slug = slugify(brand)
-        short_slug = slugify(short_name)
-        if short_slug.startswith(brand_slug):
-            prod_slug = f"{short_slug}-{sku.lower()}"
+        # Category mapping & overrides
+        if sku in overrides:
+            cat = overrides[sku]
+            changes.append(f"{sku}: Overrode category '{raw_cat}' -> '{cat}' via category_overrides.json")
         else:
-            prod_slug = f"{brand_slug}-{short_slug}-{sku.lower()}"
+            cat = RAW_CAT_TO_CANONICAL.get(raw_cat, raw_cat)
+            if cat != raw_cat:
+                changes.append(f"{sku}: Mapped raw category '{raw_cat}' -> '{cat}'")
 
-        search_tokens = [name, brand, model, sku, target_category]
-        search_text = " ".join([t for t in search_tokens if t]).lower()
+        cat_slug = CAT_SLUGS.get(cat, make_slug(cat))
 
-        # Image selection: prioritize real photo, then generated WebP placeholder, then category card
-        img_rel_dir = os.path.join("assets", "img", "products")
-        specific_jpg = f"{sku}.jpg"
-        specific_webp = f"{sku}.webp"
-        specific_png = f"{sku}.png"
+        # Model and EAN cleaning
+        model = clean_model(raw_model)
+        if raw_model and not model:
+            changes.append(f"{sku}: Cleaned placeholder model '{raw_model}' to empty")
+        
+        ean = clean_ean(raw_ean)
+        if raw_ean and not ean:
+            changes.append(f"{sku}: Cleaned invalid EAN '{raw_ean}' to empty")
 
-        if os.path.exists(os.path.join(img_rel_dir, specific_jpg)):
-            image_path = f"assets/img/products/{specific_jpg}"
-        elif os.path.exists(os.path.join(img_rel_dir, specific_png)):
-            image_path = f"assets/img/products/{specific_png}"
-        elif os.path.exists(os.path.join(img_rel_dir, specific_webp)):
-            image_path = f"assets/img/products/{specific_webp}"
+        variant = extract_variant(raw_name)
+        short_name = make_short_name(raw_name, brand, model)
+        slug = f"{make_slug(brand)}-{make_slug(short_name)}-{sku.lower()}"
+
+        # Image selection: prioritize real assets/img/products/<sku>.webp
+        img_sku_path = f"assets/img/products/{sku}.webp"
+        if os.path.exists(img_sku_path):
+            img_path = img_sku_path
         else:
-            image_path = f"assets/img/products/cat-{cat_slug}.webp"
+            img_path = CAT_IMAGES.get(cat_slug, "assets/img/products/placeholder.webp")
 
-        category_fallback_img = f"assets/img/products/cat-{cat_slug}.webp"
+        search_tokens = [raw_name.lower(), brand.lower(), cat.lower(), sku.lower()]
+        if model:
+            search_tokens.append(model.lower())
+        if ean:
+            search_tokens.append(ean.lower())
+        if variant:
+            search_tokens.append(variant.lower())
+        search_text = " ".join(search_tokens)
 
-        is_featured = sku in FEATURED_SKUS
-
-        # Build clean product object (Rule 3: Omit empty keys instead of writing null)
-        prod_obj = {
+        prod = {
             "sku": sku,
-            "name": name,
+            "name": raw_name,
             "short_name": short_name,
             "brand": brand,
-            "category": target_category,
+            "category": cat,
             "category_slug": cat_slug,
-            "original_category": raw_category,
-            "slug": prod_slug,
+            "original_category": raw_cat,
+            "slug": slug,
             "search_text": search_text,
-            "image": image_path,
-            "category_image": category_fallback_img,
-            "featured": is_featured
+            "image": img_path,
+            "featured": sku in featured_skus
         }
-
         if model:
-            prod_obj["model"] = model
+            prod["model"] = model
         if ean:
-            prod_obj["ean"] = ean
+            prod["ean"] = ean
         if variant:
-            prod_obj["variant"] = variant
+            prod["variant"] = variant
 
-        products.append(prod_obj)
+        products.append(prod)
 
-    # 3. Build Categories JSON
-    categories = []
-    for cat_name, cat_slug in CATEGORY_SLUGS.items():
-        categories.append({
-            "name": cat_name,
-            "slug": cat_slug,
-            "count": category_counts.get(cat_name, 0),
-            "description": CATEGORY_DESCRIPTIONS.get(cat_name, "")
-        })
+    # Sort products deterministically by SKU
+    products.sort(key=lambda x: x['sku'])
 
-    # 4. Build Brands JSON (sorted by count descending, then alphabetical)
-    brands = []
-    for b_name in sorted(brand_counts.keys(), key=lambda b: (-brand_counts[b], b)):
-        brands.append({
-            "name": b_name,
-            "slug": slugify(b_name),
-            "count": brand_counts[b_name]
-        })
-
-    # Write JSON files with clean formatting
-    print(f"Writing {len(products)} products to {PRODUCTS_JSON_PATH}...")
-    with open(PRODUCTS_JSON_PATH, "w", encoding="utf-8") as f:
+    # Write data/products.json
+    os.makedirs('data', exist_ok=True)
+    with open('data/products.json', 'w', encoding='utf-8') as f:
         json.dump(products, f, indent=2, ensure_ascii=False)
+    print(f"Wrote data/products.json with {len(products)} products.")
 
-    print(f"Writing {len(categories)} categories to {CATEGORIES_JSON_PATH}...")
-    with open(CATEGORIES_JSON_PATH, "w", encoding="utf-8") as f:
-        json.dump(categories, f, indent=2, ensure_ascii=False)
+    # Categories list with counts
+    cat_counts = {}
+    for p in products:
+        c = p['category']
+        cat_counts[c] = cat_counts.get(c, 0) + 1
 
-    print(f"Writing {len(brands)} brands to {BRANDS_JSON_PATH}...")
-    with open(BRANDS_JSON_PATH, "w", encoding="utf-8") as f:
-        json.dump(brands, f, indent=2, ensure_ascii=False)
-
-    # 5. Generate docs/data-report.md
-    print(f"Generating data quality report at {REPORT_MD_PATH}...")
-    featured_count = sum(1 for p in products if p.get("featured", False))
-    generate_report(
-        total_products=len(products),
-        categories=categories,
-        brands=brands,
-        missing_models=missing_models,
-        missing_eans=missing_eans,
-        changes_log=changes_log,
-        overrides_log=overrides_log,
-        warnings_log=warnings_log,
-        featured_count=featured_count
-    )
-
-    print("\n--- Pipeline Execution Summary ---")
-    print(f"Products Processed: {len(products)}")
-    print(f"Categories (Strictly 10): {len(categories)}")
-    print(f"Brands: {len(brands)}")
-    print(f"Featured Products: {featured_count}")
-    print(f"Missing Models: {len(missing_models)} (omitted from JSON)")
-    print(f"Missing EANs: {len(missing_eans)} (omitted from JSON)")
-    print(f"Casing/Data Cleanups: {len(changes_log)}")
-    print(f"Category Overrides: {len(overrides_log)}")
-    print(f"Client Warnings: {len(warnings_log)}")
-    print("SUCCESS: Data pipeline ran cleanly!")
-
-def generate_report(total_products, categories, brands, missing_models, missing_eans, changes_log, overrides_log, warnings_log, featured_count):
-    lines = [
-        "# Whitefield Trading Co. L.L.C. - Product Data Audit Report",
-        "",
-        "> Generated automatically by `scripts/build_products.py`.",
-        "",
-        "## 1. Executive Summary",
-        "",
-        f"- **Total Products Processed**: {total_products}",
-        f"- **Unique SKUs**: {total_products} (100% Unique, no duplicates)",
-        f"- **Unified Categories**: {len(categories)} (Merged from 20 raw categories)",
-        f"- **Active Brands**: {len(brands)}",
-        f"- **Featured Showcase Items**: {featured_count} products across top brands",
-        f"- **Missing Models**: {len(missing_models)} items (safely omitted from JSON output)",
-        f"- **Missing EANs**: {len(missing_eans)} items (safely omitted from JSON output)",
-        f"- **Client Data Warnings**: {len(warnings_log)} suspicious brand assignments flagged",
-        "",
-        "---",
-        "",
-        "## 2. Category Distribution (Unified into 10)",
-        "",
-        "| Category | Slug | Product Count | Description |",
-        "| :--- | :--- | :---: | :--- |"
+    categories = []
+    # Consistent canonical order
+    canonical_order = [
+        'Audio', 'Laptops & Accessories', 'Cameras', 'Camera Accessories',
+        'Mobiles & Tablets', 'Mobile Accessories', 'Wearables', 'Gaming',
+        'Home & Personal Care', 'Storage, Office & Software'
     ]
+    for c in canonical_order:
+        slug = CAT_SLUGS[c]
+        categories.append({
+            "name": c,
+            "slug": slug,
+            "count": cat_counts.get(c, 0),
+            "image": CAT_IMAGES.get(slug, "")
+        })
 
+    with open('data/categories.json', 'w', encoding='utf-8') as f:
+        json.dump(categories, f, indent=2, ensure_ascii=False)
+    print(f"Wrote data/categories.json with {len(categories)} categories.")
+
+    # Brands list with counts
+    brand_counts = {}
+    for p in products:
+        b = p['brand']
+        brand_counts[b] = brand_counts.get(b, 0) + 1
+
+    brands = []
+    for b in sorted(brand_counts.keys(), key=lambda x: (-brand_counts[x], x.lower())):
+        brands.append({
+            "name": b,
+            "slug": make_slug(b),
+            "count": brand_counts[b]
+        })
+
+    with open('data/brands.json', 'w', encoding='utf-8') as f:
+        json.dump(brands, f, indent=2, ensure_ascii=False)
+    print(f"Wrote data/brands.json with {len(brands)} brands.")
+
+    # Generate docs/data-report.md
+    os.makedirs('docs', exist_ok=True)
+    missing_model = [p['sku'] for p in products if 'model' not in p]
+    missing_ean = [p['sku'] for p in products if 'ean' not in p]
+
+    report = f"""# Whitefield Products Data Report
+
+Generated automatically by `scripts/build_products.py`.
+
+## Summary
+- **Total Products Processed**: {len(products)}
+- **Unique Categories**: {len(categories)}
+- **Unique Brands**: {len(brands)}
+- **Missing Model**: {len(missing_model)} items ({', '.join(missing_model[:15])}{'...' if len(missing_model) > 15 else ''})
+- **Missing EAN**: {len(missing_ean)} items ({', '.join(missing_ean[:15])}{'...' if len(missing_ean) > 15 else ''})
+
+## Category Breakdown
+| Category | Slug | Count |
+| :--- | :--- | :--- |
+"""
     for c in categories:
-        lines.append(f"| **{c['name']}** | `{c['slug']}` | {c['count']} | {c['description']} |")
+        report += f"| {c['name']} | `{c['slug']}` | {c['count']} |\n"
 
-    lines.extend([
-        "",
-        "---",
-        "",
-        "## 3. Brand Distribution",
-        "",
-        "| Brand | Slug | Product Count | % of Catalog |",
-        "| :--- | :--- | :---: | :---: |"
-    ])
+    report += "\n## Brand Breakdown (Top 15)\n| Brand | Count |\n| :--- | :--- |\n"
+    for b in brands[:15]:
+        report += f"| {b['name']} | {b['count']} |\n"
 
-    for b in brands:
-        pct = (b['count'] / total_products) * 100
-        lines.append(f"| {b['name']} | `{b['slug']}` | {b['count']} | {pct:.1f}% |")
+    report += f"\n## Data Cleanups and Category Overrides ({len(changes)} actions)\n"
+    for ch in changes[:30]:
+        report += f"- {ch}\n"
+    if len(changes) > 30:
+        report += f"- ... and {len(changes) - 30} more\n"
 
-    lines.extend([
-        "",
-        "---",
-        "",
-        "## 4. Category Overrides Applied (`data/category_overrides.json`)",
-        "",
-        "Explicit SKU overrides applied to correct misfiled items in the raw supplier feed:",
-        "",
-        "| SKU | Product Name | Brand | Raw Category | Target Category |",
-        "| :--- | :--- | :--- | :--- | :--- |"
-    ])
+    report += f"\n## Suspicious Items and Warnings ({len(warnings)} logged)\n"
+    for w in warnings:
+        report += f"- ⚠️ {w}\n"
 
-    for o in overrides_log:
-        lines.append(f"| `{o['sku']}` | {o['name']} | {o['brand']} | {o['original_category']} | **{o['override_category']}** |")
+    with open('docs/data-report.md', 'w', encoding='utf-8') as f:
+        f.write(report)
+    print("Wrote docs/data-report.md")
 
-    lines.extend([
-        "",
-        "---",
-        "",
-        "## 5. Client Data Warnings: Suspicious Brand Assignments",
-        "",
-        "> [!WARNING]",
-        "> Per core data integrity rules, brands were **not silently modified**. The following items have suspicious brand assignments in the supplier CSV and should be verified with the client:",
-        "",
-        "| SKU | Assigned Brand | Flagged Issue / Recommended Client Action |",
-        "| :--- | :--- | :--- |"
-    ])
+    # Generate docs/category-mapping.md
+    cat_mapping_doc = """# Category Mapping Rationale
 
-    for w in warnings_log:
-        lines.append(f"| `{w['sku']}` | **{w['brand']}** | {w['issue']} |")
+Whitefield Trading Co. L.L.C. raw CSV data contained 20 overlapping and granular categories. These have been consolidated into exactly 10 professional trade departments.
 
-    lines.extend([
-        "",
-        "---",
-        "",
-        "## 6. Data Cleaning & Normalization Log",
-        "",
-        "| SKU | Field | Before | After | Reason |",
-        "| :--- | :--- | :--- | :--- | :--- |"
-    ])
+## Mapping Table
 
-    for ch in changes_log:
-        lines.append(f"| `{ch['sku']}` | `{ch['field']}` | `{ch['before']}` | `{ch['after']}` | {ch['reason']} |")
+| Canonical Category (10) | Raw Categories Merged (20) | Notes & Strategic Rationale |
+| :--- | :--- | :--- |
+| **Audio** | Audio Devices, Headphones, Speaker | Consolidates all personal, studio, and portable sound equipment. |
+| **Laptops & Accessories** | Laptops, Laptops Accessories, Keyboard | Computing hardware and peripheral inputs for office and workstation setups. |
+| **Cameras** | Cameras | Professional digital camera bodies, action cameras, and imaging sensors. |
+| **Camera Accessories** | Camera Accessories | Lenses, wireless microphones, camera power adapters, and camera mounts. |
+| **Mobiles & Tablets** | Mobiles, Tablets | Handheld mobile communication devices, smart tablets, and cellular hardware. |
+| **Mobile Accessories** | Mobile Accessories | Screen protectors, charging cables, power banks, and protective cases. |
+| **Wearables** | Wearables | Smartwatches, health trackers, and wearable companion hardware. |
+| **Gaming** | Gaming | Consoles, wireless game controllers, gaming headsets, and interactive hardware. |
+| **Home & Personal Care** | Small Appliances, Personal Care, Capsule | Consumer lifestyle appliances, shavers, oral care, and coffee machines. |
+| **Storage, Office & Software** | Storage, Office Electronics, Software, Electronics | External SSDs, enterprise flash drives, label printers, and office utility gear. |
 
-    lines.extend([
-        "",
-        "---",
-        "",
-        "## 7. Missing Field Audits",
-        "",
-        f"### Missing Models ({len(missing_models)} products)",
-        "The following products have no manufacturer model number (or contained invalid placeholders like `'accssories'`, `'softwares'`, `'Fortnite'`) and have the `model` key safely omitted from JSON:",
-        "",
-        "| SKU | Brand | Category | Product Name |",
-        "| :--- | :--- | :--- | :--- |"
-    ])
+## Category Overrides Table
+| SKU | Product Name | Original Raw Category | Clean Override Category | Reason |
+| :--- | :--- | :--- | :--- | :--- |
+| `W10236` | JBL Tune 530BT | Wearables | Audio | On-ear Bluetooth wireless headphones misfiled as wearable. |
+| `W10257` | Motorola Moto Buds | Mobiles | Audio | True wireless earbuds misfiled under mobile phones. |
+| `W10205` | Insta360 Luna | Wearables | Cameras | 360-degree action imaging camera misfiled under wearables. |
+| `W10206` | Insta360 Luna Ultra Bundle | Wearables | Cameras | Imaging camera hardware misfiled under wearables. |
+| `W10066` | Apple Magic Keyboard | Mobile Accessories | Laptops & Accessories | Full desktop / laptop typing peripheral. |
+| `W10068` | Apple TV Siri Remote | Electronics | Storage, Office & Software | Media streaming remote control accessory. |
+"""
+    with open('docs/category-mapping.md', 'w', encoding='utf-8') as f:
+        f.write(cat_mapping_doc)
+    print("Wrote docs/category-mapping.md")
 
-    for m in missing_models:
-        lines.append(f"| `{m['sku']}` | {m['brand']} | {m['category']} | {m['name']} |")
-
-    lines.extend([
-        "",
-        f"### Missing EAN Barcodes ({len(missing_eans)} products)",
-        "The following products have missing EAN barcodes in the raw CSV and have the `ean` key omitted from JSON:",
-        "",
-        "| SKU | Brand | Category | Product Name |",
-        "| :--- | :--- | :--- | :--- |"
-    ])
-
-    for e in missing_eans:
-        lines.append(f"| `{e['sku']}` | {e['brand']} | {e['category']} | {e['name']} |")
-
-    with open(REPORT_MD_PATH, "w", encoding="utf-8") as f:
-        f.write("\n".join(lines) + "\n")
-
-if __name__ == "__main__":
-    build_pipeline()
+if __name__ == '__main__':
+    main()

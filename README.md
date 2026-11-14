@@ -1,89 +1,145 @@
-# Whitefield Trading – Product Showcase Website
+# Whitefield Trading Co. L.L.C. - Web Application
 
-A 5-page static website for Whitefield Trading Co. L.L.C. (Deira, Dubai), built as the test task for the AI Engineer Intern role at Westland Roots LLP.
+A static web showcase and wholesale lead-generation application for **Whitefield Trading Co. L.L.C.**, an electronics trading and distribution company based in Deira, Dubai, United Arab Emirates.
 
-> **Confidential:** the product data in this project belongs to Whitefield Trading. This repository is private. Please do not share or publish it.
+Developed as a test task for the AI Engineer Intern role at Westland Roots LLP.
 
-**Live preview:** https://whitefield-trading.vercel.app/
+---
 
-## Pages
-| Page | File |
-| --- | --- |
-| Home | `index.html` |
-| Products | `products.html` |
-| Product detail | `product.html?sku=W10230` |
-| About Us | `about.html` |
-| Contact Us | `contact.html` |
+## 1. Project Overview
+- **Type**: 5-Page Static Commercial Showcase (Vanilla HTML5, CSS3, ES Modules).
+- **Brand Palette**: Deep Emerald (`#033D21`), Off-White (`#F6F4EF`), and Gold Accent (`#E0A950`).
+- **Core Strategy**: A lead-generation catalog showing "Price on request" on all items with direct WhatsApp enquiry buttons, formal RFQ quote forms, and tap-to-call phone lines.
+- **Data Source**: 157 commercial electronics items dynamically parsed from `data/raw/whitefield_products.csv`.
+- **Live Deployment**: [https://whitefield-trading.vercel.app](https://whitefield-trading.vercel.app)
 
-There is also an internal AI review page, `review.html`, which is not linked in the menu.
+---
 
-## Features
-- All 157 products load from `data/products.json` (nothing is hard-coded in HTML)
-- Filter by category and brand, search by name, model or SKU, and sort A–Z
-- "Price on request" and a pre-filled WhatsApp enquiry on every product
-- Quote form with email and WhatsApp fallback
-- AI-generated product content (title, description, features, tags) for all products, checked in code and approved by a human before it appears on the site
-- Mobile-first layout, RTL-ready CSS, SEO tags and a sitemap
+## 2. Directory Tree
+```text
+whitefield-site/
+├── .env.example               # Template for LLM API keys (git-ignored)
+├── .gitignore                  # Enforces secrets, caches & node_modules exclusion
+├── README.md                   # Complete architectural guide
+├── index.html                  # Home page
+├── products.html               # Products catalogue with multi-filter sidebar & search
+├── product.html                # Reusable product detail template (?sku=W10002)
+├── about.html                  # Company story, trading pillars & showroom
+├── contact.html                # Lead RFQ form with mailto/WhatsApp fallback & Google Map
+├── review.html                 # Offline AI content review and approval tool
+├── robots.txt                  # Robots exclusion configuration
+├── sitemap.xml                 # XML sitemap with all 161 URLs
+├── vercel.json                 # Production caching and security headers
+├── assets/
+│   ├── css/
+│   │   ├── main.css            # Base design system & custom properties
+│   │   ├── tailwind.css        # Responsive layout utilities
+│   │   └── main.min.css        # Production minified bundle
+│   ├── img/
+│   │   ├── categories/         # 10 photographic category department assets
+│   │   ├── hero/               # Hero photography
+│   │   └── products/           # 157 studio WebP product assets (<SKU>.webp)
+│   ├── js/
+│   │   ├── config.js           # Central constants (WhatsApp, Phone, Email, Form, INDEXABLE)
+│   │   ├── layout.js           # Shared header, footer, drawer & live search engine
+│   │   ├── render.js           # Reusable product card renderer
+│   │   ├── search.js           # Alphanumeric token normalization search engine
+│   │   ├── home.js             # Home page logic
+│   │   ├── products.js         # Products catalog & filtering logic
+│   │   ├── product-detail.js   # Detail page logic & JSON-LD generator
+│   │   ├── about.js            # About page logic
+│   │   ├── contact.js          # Contact form handler & fallbacks
+│   │   └── i18n/
+│   │       └── en.js           # English UI dictionary
+│   └── logo/                   # Optimized WebP/PNG brand logos & favicons
+├── data/
+│   ├── raw/
+│   │   └── whitefield_products.csv  # 157 original raw CSV records
+│   ├── category_overrides.json # Manual SKU fixes for misfiled products
+│   ├── products.json           # Cleaned 157-product catalog
+│   ├── categories.json         # 10 consolidated trade categories with counts
+│   ├── brands.json             # 32 catalog brands with counts
+│   ├── product_facts.json      # Extracted deterministic technical tokens
+│   ├── ai_content.json         # Generated AI marketing metadata
+│   └── ai_content.approved.json # Human-approved AI content
+├── docs/
+│   ├── ai-accuracy.md          # Verification audit table (10 sample SKUs)
+│   ├── category-mapping.md     # 20-to-10 category consolidation rationale
+│   ├── data-report.md          # ETL data pipeline execution report
+│   ├── images.md               # Asset optimization guide
+│   ├── lighthouse.md           # Mobile performance audit scores (90+)
+│   ├── open-questions.md       # Client [CONFIRM] questions & placeholders
+│   ├── recording-script.md     # 4-minute walkthrough video script
+│   └── submission-email.md     # Submission cover email
+├── prompts/
+│   └── product_content_prompt.md # Strict anti-hallucination system prompt
+├── reports/
+│   └── ai_validation_report.md # AI guardrail validation report
+└── scripts/
+    ├── build_products.py       # ETL data pipeline script
+    ├── extract_facts.py        # Deterministic fact extraction script
+    ├── generate_content.py     # Gemini content generator with guardrails
+    ├── generate_sitemap.py     # XML sitemap generator
+    └── minify_assets.py        # CSS minification script
+```
 
-## Tech
-Plain HTML, CSS and JavaScript (no frameworks). Python scripts prepare the data and are run on my computer only. The live site is fully static.
+---
 
-## Run locally
+## 3. Running Locally
+No Node.js, build step, or server configuration required. Simply run standard Python HTTP server:
+
 ```bash
+# Navigate to the project root
+cd whitefield-site
+
+# Start a local web server on port 8000
 python -m http.server 8000
 ```
-Open http://localhost:8000
+Open your browser to `http://localhost:8000`.
 
-## Folder overview
+---
+
+## 4. How to Update Products & Images
+1. **Update Catalog CSV**: Replace `data/raw/whitefield_products.csv`.
+2. **Re-run ETL Pipeline**:
+   ```bash
+   python scripts/build_products.py
+   ```
+   This regenerates `data/products.json`, `data/categories.json`, and `data/brands.json`.
+3. **Add Real Photos**: Save high-resolution images to `assets/img/products/<SKU>.webp` (or `.jpg`, `.png`). The build script automatically detects them and binds them to the product record.
+
+---
+
+## 5. Site Configuration (`assets/js/config.js`)
+All global parameters are managed in `assets/js/config.js`:
+- `WHATSAPP_NUMBER`: Set to client's official WhatsApp number (e.g. `971500000000`).
+- `PHONE`: Official landline or trading desk number (e.g. `+971 4 000 0000`).
+- `EMAIL`: Sales desk email (`shemeer@whitefieldtrading.com`).
+- `FORM_ENDPOINT`: Formspree or custom POST endpoint URL.
+- `INDEXABLE`: Boolean (`false` for staging/preview; set to `true` to enable search engine indexing).
+
+---
+
+## 6. AI Content Pipeline & Human-in-the-Loop Review
+To generate or re-validate AI content:
+```bash
+# Extract facts from catalog data
+python scripts/extract_facts.py
+
+# Generate AI metadata using Gemini API
+python scripts/generate_content.py --all
 ```
-assets/   css, js, images, logos
-data/     raw CSV, products.json, categories.json, AI content
-scripts/  Python build and AI scripts
-prompts/  AI prompt
-docs/     data report, AI accuracy log, Lighthouse results
-```
+Open `review.html` in your browser to inspect character counts, view flags, approve/reject records, and export `data/ai_content.approved.json`.
 
-## Update the products
-1. Put the new CSV in `data/raw/`
-2. Run `python scripts/build_products.py`
-3. Run `python scripts/generate_sitemap.py`
+---
 
-To add real photos, save them as `assets/img/products/<SKU>.webp` (or `.jpg`). A missing image falls back to a placeholder.
+## 7. Bilingual Arabic (العربية) Support
+The application is architected for internationalization:
+1. All styling uses **CSS Logical Properties** (`margin-inline`, `padding-inline`, `text-align: start`, `border-inline-start`).
+2. Toggling `dir="rtl"` and `lang="ar"` on the `<html>` root flawlessly mirrors the complete layout without CSS overrides.
+3. String dictionaries reside in `assets/js/i18n/en.js`. An `assets/js/i18n/ar.js` file can be dropped in with zero code changes.
 
-## Configuration
-Edit `assets/js/config.js` to set the WhatsApp number, phone, email, form endpoint and the `INDEXABLE` flag. The WhatsApp and phone numbers are placeholders until the client confirms them.
+---
 
-## Data cleaning and categories
-The 20 raw categories were merged into 10. The mapping, fixes (typos, junk model values, misfiled items) and questions for the client are in `docs/data-report.md` and `docs/category-mapping.md`.
-
-## AI content pipeline
-1. `scripts/extract_facts.py` pulls specs that are already stated in each product name
-2. `scripts/generate_content.py` asks an LLM to write content using only those facts
-3. Code checks the output (title length, feature and tag counts, any number not in the facts, risky claims)
-4. I review and approve the content in `review.html`; only approved items show on the site
-
-How it was checked is in `docs/ai-accuracy.md`.
-
-Set the API key in a `.env` file (copy `.env.example`). The key is never committed.
-
-## SEO and indexing
-The preview is set to `noindex` on purpose because the data is confidential. To go live, set `INDEXABLE = true` in `config.js`, run `python scripts/generate_sitemap.py`, and redeploy.
-
-## Lighthouse (mobile)
-| Page | Performance | Accessibility | Best Practices | SEO |
-| --- | --- | --- | --- | --- |
-| Home | _ | _ | _ | _ |
-| Products | _ | _ | _ | _ |
-| Product detail | _ | _ | _ | _ |
-| About | _ | _ | _ | _ |
-| Contact | _ | _ | _ | _ |
-
-## Known limitations
-- Phone and WhatsApp numbers are placeholders
-- The contact form needs a real Formspree ID to send emails
-- Product images are placeholders until real photos are added
-
-## Deployment
-Deployed on Vercel from a private GitHub repository.
-
-Author: Nagul Pranav D
+## 8. Git Commit Author
+Authored by: `Nagul Pranav D <drenugadevidurai@gmail.com>`

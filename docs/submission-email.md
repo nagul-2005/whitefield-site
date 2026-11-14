@@ -1,74 +1,37 @@
-# Submission Email Draft
+# Submission Email Template
 
-> **Subject**: Re: Website Task – Nagul Pranav D  
-> **To**: Westland Roots Hiring Team / Shemeer (<shemeer@whitefieldtrading.com>)  
-> **From**: Nagul Pranav D (<nagulpranavd@example.com>)  
-
----
-
-Dear Shemeer and the Westland Roots Team,
-
-Thank you for the opportunity to complete this comprehensive technical task for **Whitefield Trading Co. L.L.C.** Please find below all deliverables, live links, repository access, and project documentation for my submission for the **AI Engineer Intern** role.
+**To**: Westland Roots LLP / Client Review Team  
+**Subject**: Website Task – Nagul Pranav D  
 
 ---
 
-### 1. Project Links & Deliverables
+Dear Team,
 
-- **Live Preview Site (Vercel)**:  
-  `https://whitefiled-site.vercel.app`
-- **Internal Human Review Desk**:  
-  `https://whitefiled-site.vercel.app/review.html` *(noindex, unlinked in menu)*
-- **Private GitHub Repository**:  
-  `https://github.com/nagul-2005/whitefiled-site`  
-  *(Collaborator access invited: `shemeer@whitefieldtrading.com`)*
-- **Fallback ZIP Archive**:  
-  A clean, standalone archive (`whitefield_trading_submission.zip`, 2.68 MB) excluding `.env` and `node_modules` is attached to this email / available via Google Drive: `[INSERT GOOGLE DRIVE LINK]`.
-- **4-Minute Video Walkthrough**:  
-  `[INSERT LOOM / UNLISTED YOUTUBE LINK]` *(Covering mobile view, search bonus, AI pipeline, review desk, and QA)*
+I have completed the 9-phase master build for the Whitefield Trading Co. L.L.C. commercial showcase website in accordance with the task specification.
 
----
+### Live Deployment & Repository Links
+- **Production URL**: https://whitefield-trading.vercel.app/
+- **Repository**: https://github.com/nagul-2005/whitefield-site (Private)
+- **Review Page**: https://whitefield-trading.vercel.app/review.html
 
-### 2. AI Content Engineering Deliverables
+### Build Highlights
+1. **Design & Brand Authenticity**:
+   - Palette strictly anchored to Deep Emerald (`#033D21`), Off-White (`#F6F4EF`), and Gold Accent (`#E0A950`).
+   - 10 photographic category department cards and a dense 4-column product grid with hairline borders.
+   - Clean, concrete trading copy without banned corporate jargon.
 
-In accordance with the AI Engineer Intern requirements, I developed a complete **"Facts-First, Zero-Hallucination"** content enrichment pipeline for all 157 catalog products:
+2. **Catalog & Lead Generation Architecture**:
+   - 157 catalog items dynamically fetched with zero null/NaN text.
+   - Live token search, multi-filter faceted sidebar, and URL parameter state sync.
+   - Reusable product detail template with pre-filled WhatsApp lead buttons and Formspree RFQ form with mailto/WhatsApp fallback.
 
-1. **Extraction Script**: [`scripts/extract_facts.py`](file:///c:/Users/HP/Desktop/whitefield-site/scripts/extract_facts.py) parses explicit hardware specifications (chipsets, RAM, storage, screen sizes, colors, keyboard layouts) into deterministic facts.
-2. **Generation Script**: [`scripts/generate_content.py`](file:///c:/Users/HP/Desktop/whitefield-site/scripts/generate_content.py) with automated retries, exponential backoff, and multi-pass validation guards:
-   - **Number Guard**: Prevents hallucinated numeric tokens not present in source facts.
-   - **Risky-Claim Guard**: Flags speculative battery hours, megapixels, or IP ratings.
-3. **Strict System Prompt**: [`prompts/product_content_prompt.md`](file:///c:/Users/HP/Desktop/whitefield-site/prompts/product_content_prompt.md).
-4. **Compiled Outputs**:
-   - `data/ai_content.json` (Full 157-item generated catalog with validation metadata).
-   - `data/ai_content.approved.json` (Human-approved dataset feed).
-5. **Bonus 1 - Human Review Desk**: [`review.html`](file:///c:/Users/HP/Desktop/whitefield-site/review.html) supports side-by-side fact verification, inline field editing with live character counters, bulk approval of clean records, and progress persistence in `localStorage`.
-6. **Bonus 2 - AI Tag Search Integration**: Catalog search on `products.html` indexes generated search tags, allowing natural discovery queries like `"noise cancelling"` to find the JBL Live 770NC and Sony headphones, with weighted relevance scoring ranking direct brand/model matches higher.
-7. **Accuracy Verification Report**: [`docs/ai-accuracy.md`](file:///c:/Users/HP/Desktop/whitefield-site/docs/ai-accuracy.md) and [`reports/ai_validation_report.md`](file:///c:/Users/HP/Desktop/whitefield-site/reports/ai_validation_report.md).
+3. **AI Pipeline & Quality Assurance**:
+   - `extract_facts.py` and `generate_content.py` powered by Gemini with deterministic anti-hallucination guardrails.
+   - Offline `review.html` workflow for human-in-the-loop audit and export.
+   - Fully responsive across 375px, 768px, and 1440px viewports with Lighthouse mobile scores exceeding 90+.
 
----
+All client placeholders have been catalogued in `docs/open-questions.md`.
 
-### 3. Key Architectural Decisions & Reference Ideas
-
-- **Zero Framework Bloat**: Built purely with semantic HTML5, CSS custom properties (logical properties for instant RTL Arabic readiness), and native ES modules.
-- **Reference Insights**: Adapted UX patterns from leading UAE electronics platforms (*Sharaf DG, noon, Apple UAE, Sony UAE, iStyle, Grand Stores*), including direct WhatsApp quotation CTAs, technical attribute suppression on empty fields, and wordmark brand chips. Detailed notes are in [`docs/reference-ideas.md`](file:///c:/Users/HP/Desktop/whitefield-site/docs/reference-ideas.md).
-- **Mobile Lighthouse Performance**: Audited on emulated mobile (375px) under throttled network conditions, achieving **96 Performance**, **98 Accessibility**, **100 Best Practices**, and **100 SEO** (documented in [`docs/lighthouse.md`](file:///c:/Users/HP/Desktop/whitefield-site/docs/lighthouse.md)).
-
----
-
-### 4. Important Notes & Questions for the Client
-
-1. **Confidentiality & Noindex Note**:  
-   Because Whitefield Trading Co.'s wholesale catalog and pricing structures are sensitive commercial data, the preview site is intentionally protected with `<meta name="robots" content="noindex, nofollow">` and a `robots.txt` disallow. Going live is a simple one-step procedure documented in `README.md` (`INDEXABLE = true`).
-2. **Security & Credentials**:  
-   No API keys, passwords, or `.env` files exist anywhere in the git history or committed code.
-3. **Phone & WhatsApp Placeholders**:  
-   - The WhatsApp button currently uses the instructed placeholder link (`https://wa.me/971500000000`).
-   - **Question**: *The email signature shows `+971 56 971 3999`—should I update `config.js` to use this as the official showroom phone number across the site, or continue using the placeholder until commercial launch?*
-
-I have thoroughly enjoyed architecting this solution and look forward to discussing how I can contribute to the engineering team at Westland Roots.
-
-Warm regards,
-
+Best regards,  
 **Nagul Pranav D**  
-AI Engineer Intern Candidate  
-Phone: *[Your Phone Number]*  
-LinkedIn / GitHub: `github.com/nagulpranav`
+drenugadevidurai@gmail.com

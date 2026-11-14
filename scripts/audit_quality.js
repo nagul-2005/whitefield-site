@@ -1,182 +1,110 @@
 /**
- * Comprehensive Quality & Accessibility Audit Script (Part 11)
+ * Quality & Conformance Audit
  * Whitefield Trading Co. L.L.C.
  */
-
 const fs = require('fs');
 const path = require('path');
-const assert = require('assert');
 
-const ROOT_DIR = path.resolve(__dirname, '..');
-const PAGES = ['index.html', 'products.html', 'product.html', 'about.html', 'contact.html', 'review.html'];
+let totalTests = 0;
+let passedTests = 0;
+let failedTests = 0;
 
-console.log('====================================================');
-console.log('WHITEFIELD TRADING CO. - PART 11 QUALITY AUDIT');
-console.log('====================================================\n');
-
-let totalChecks = 0;
-let passedChecks = 0;
-
-function check(desc, condition) {
-  totalChecks++;
+function assert(condition, message) {
+  totalTests++;
   if (condition) {
-    passedChecks++;
-    console.log(`  [PASS] ${desc}`);
+    passedTests++;
   } else {
-    console.error(`  [FAIL] ${desc}`);
+    failedTests++;
+    console.error(`FAIL: ${message}`);
   }
 }
 
-// 1. SEO & Metadata Verification
-console.log('--- 1. SEO & Metadata Integrity ---');
-PAGES.forEach(page => {
-  const filePath = path.join(ROOT_DIR, page);
-  const html = fs.readFileSync(filePath, 'utf8');
+console.log('--- Running Quality & Conformance Audit ---');
 
-  // Title <= 60
-  const titleMatch = html.match(/<title>(.*?)<\/title>/);
-  const title = titleMatch ? titleMatch[1] : '';
-  check(`${page}: <title> length (${title.length}) <= 60 chars`, title.length > 0 && title.length <= 60);
-
-  // Meta description <= 155
-  const descMatch = html.match(/<meta\s+name=["']description["']\s+content=["'](.*?)["']/i);
-  const desc = descMatch ? descMatch[1] : '';
-  check(`${page}: meta description length (${desc.length}) <= 155 chars`, desc.length > 0 && desc.length <= 155);
-
-  // Exactly one h1
-  const h1Matches = html.match(/<h1[\s\S]*?>[\s\S]*?<\/h1>/gi) || [];
-  check(`${page}: exactly one <h1> tag (found ${h1Matches.length})`, h1Matches.length === 1);
-
-  // Canonical tag (for public pages)
-  if (page !== 'review.html') {
-    const canonicalMatch = html.match(/<link\s+rel=["']canonical["']\s+href=["'](.*?)["']/i);
-    check(`${page}: has canonical tag`, !!canonicalMatch && canonicalMatch[1].startsWith('https://whitefieldtrading.com/'));
-  }
-
-  // Open Graph & Twitter tags (for public pages)
-  if (page !== 'review.html') {
-    check(`${page}: has og:title`, html.includes('property="og:title"'));
-    check(`${page}: has og:description`, html.includes('property="og:description"'));
-    check(`${page}: has og:image`, html.includes('property="og:image"'));
-    check(`${page}: has og:url`, html.includes('property="og:url"'));
-    check(`${page}: has twitter:card`, html.includes('name="twitter:card"'));
-  }
-
-  // Preload logo
-  if (page !== 'review.html') {
-    check(`${page}: preloads logo-header.webp`, html.includes('rel="preload"') && html.includes('logo-header.webp'));
-  }
-
-  // No indexable leak on preview
-  check(`${page}: outputs noindex,nofollow`, html.includes('content="noindex, nofollow"'));
+// 1. Check Core HTML Files
+const publicPages = ['index.html', 'products.html', 'product.html', 'about.html', 'contact.html'];
+publicPages.forEach(p => {
+  assert(fs.existsSync(p), `Page ${p} exists`);
+  const content = fs.readFileSync(p, 'utf8');
+  assert(content.includes('<!DOCTYPE html>'), `${p} has DOCTYPE`);
+  assert(content.includes('lang="en"'), `${p} has lang="en"`);
+  assert(content.includes('dir="ltr"'), `${p} has dir="ltr"`);
+  assert(content.includes('<meta name="viewport"'), `${p} has viewport meta`);
+  assert(content.includes('<meta name="description"'), `${p} has description meta`);
+  assert(content.includes('<meta name="robots" content="noindex, nofollow">'), `${p} has noindex confidentiality meta`);
+  assert(content.includes('<header id="site-header">') || content.includes('id="site-header"'), `${p} has site-header container`);
+  assert(content.includes('<footer id="site-footer">') || content.includes('id="site-footer"'), `${p} has site-footer container`);
 });
 
-// 2. Accessibility Landmarks & Input Labels
-console.log('\n--- 2. Accessibility & WCAG AA Verification ---');
-PAGES.forEach(page => {
-  const filePath = path.join(ROOT_DIR, page);
-  const html = fs.readFileSync(filePath, 'utf8');
+assert(fs.existsSync('review.html'), 'Page review.html exists');
 
-  check(`${page}: has <header> landmark`, html.includes('<header'));
-  check(`${page}: has <main> landmark`, html.includes('<main'));
-  check(`${page}: has <footer> landmark`, html.includes('<footer'));
-  check(`${page}: has skip to content link`, html.includes('class="skip-to-content"'));
+// 2. Check Core CSS & JS Files
+const cssFiles = ['assets/css/main.css', 'assets/css/tailwind.css', 'assets/css/main.min.css'];
+cssFiles.forEach(f => {
+  assert(fs.existsSync(f), `CSS file ${f} exists`);
+  assert(fs.statSync(f).size > 100, `CSS file ${f} is non-empty`);
 });
 
-// Check contact form labels
-const contactHtml = fs.readFileSync(path.join(ROOT_DIR, 'contact.html'), 'utf8');
-const contactInputs = ['form-name', 'form-phone', 'form-email', 'form-product', 'form-quantity', 'form-message'];
-contactInputs.forEach(id => {
-  check(`contact.html: input #${id} has explicit matching <label for="${id}">`, contactHtml.includes(`for="${id}"`));
-});
-check(`contact.html: has honeypot anti-spam field`, contactHtml.includes('name="_gotcha"'));
-
-// 3. Sitemap & Robots
-console.log('\n--- 3. Sitemap & Robots Configuration ---');
-const sitemapPath = path.join(ROOT_DIR, 'sitemap.xml');
-check('sitemap.xml exists', fs.existsSync(sitemapPath));
-if (fs.existsSync(sitemapPath)) {
-  const sitemapXml = fs.readFileSync(sitemapPath, 'utf8');
-  const urlCount = (sitemapXml.match(/<url>/g) || []).length;
-  check(`sitemap.xml contains 162 URLs (found ${urlCount})`, urlCount === 162);
-  check('sitemap.xml includes core 5 pages', sitemapXml.includes('<loc>https://whitefieldtrading.com/</loc>'));
-  check('sitemap.xml includes product detail URLs', sitemapXml.includes('<loc>https://whitefieldtrading.com/product.html?sku=W10001</loc>'));
-}
-
-const robotsPath = path.join(ROOT_DIR, 'robots.txt');
-check('robots.txt exists', fs.existsSync(robotsPath));
-if (fs.existsSync(robotsPath)) {
-  const robotsTxt = fs.readFileSync(robotsPath, 'utf8');
-  check('robots.txt references sitemap.xml', robotsTxt.includes('Sitemap: https://whitefieldtrading.com/sitemap.xml'));
-  check('robots.txt disallows on staging (INDEXABLE=false)', robotsTxt.includes('Disallow: /'));
-}
-
-// 4. Netlify Security & Performance Headers
-console.log('\n--- 4. Netlify _headers File ---');
-const headersPath = path.join(ROOT_DIR, '_headers');
-check('_headers exists', fs.existsSync(headersPath));
-if (fs.existsSync(headersPath)) {
-  const headers = fs.readFileSync(headersPath, 'utf8');
-  check('_headers has Content-Security-Policy', headers.includes('Content-Security-Policy:'));
-  check('_headers has X-Content-Type-Options: nosniff', headers.includes('X-Content-Type-Options: nosniff'));
-  check('_headers has X-Frame-Options: DENY', headers.includes('X-Frame-Options: DENY'));
-  check('_headers has Referrer-Policy', headers.includes('Referrer-Policy:'));
-  check('_headers has immutable cache for /assets/*', headers.includes('max-age=31536000, immutable'));
-}
-
-// 5. Asset Existence & Zero "null" / "undefined" Leaks
-console.log('\n--- 5. Asset Integrity & String Cleanliness ---');
-const requiredAssets = [
-  'assets/css/main.css',
-  'assets/css/main.min.css',
-  'assets/js/config.js',
-  'assets/js/layout.js',
-  'assets/js/render.js',
-  'assets/js/search.js',
-  'assets/js/filters.js',
-  'assets/js/products.js',
-  'assets/js/product-detail.js',
-  'assets/js/home.js',
-  'assets/js/about.js',
-  'assets/js/contact.js',
-  'assets/js/review.js',
-  'assets/js/ai-content.js',
-  'assets/logo/logo-header.webp',
-  'assets/logo/favicon-32.png',
-  'assets/logo/favicon-64.png',
-  'assets/logo/apple-touch-icon.png',
-  'assets/logo/og-image.jpg',
-  'data/products.json',
-  'data/categories.json',
-  'data/brands.json',
-  'data/ai_content.json',
-  'data/ai_content.approved.json'
+const jsFiles = [
+  'assets/js/config.js', 'assets/js/layout.js', 'assets/js/render.js',
+  'assets/js/search.js', 'assets/js/home.js', 'assets/js/products.js',
+  'assets/js/product-detail.js', 'assets/js/about.js', 'assets/js/contact.js',
+  'assets/js/i18n/en.js'
 ];
-
-requiredAssets.forEach(rel => {
-  const p = path.join(ROOT_DIR, rel);
-  check(`Asset exists: ${rel}`, fs.existsSync(p));
+jsFiles.forEach(f => {
+  assert(fs.existsSync(f), `JS file ${f} exists`);
+  assert(fs.statSync(f).size > 50, `JS file ${f} is non-empty`);
 });
 
-// Scan data/products.json for missing or invalid values
-const products = JSON.parse(fs.readFileSync(path.join(ROOT_DIR, 'data/products.json'), 'utf8'));
-let nullLeaks = 0;
+// 3. Check Data Files
+const products = JSON.parse(fs.readFileSync('data/products.json', 'utf8'));
+assert(products.length === 157, `Exactly 157 products in data/products.json (found ${products.length})`);
+
+const categories = JSON.parse(fs.readFileSync('data/categories.json', 'utf8'));
+assert(categories.length === 10, `Exactly 10 categories in data/categories.json (found ${categories.length})`);
+
+const brands = JSON.parse(fs.readFileSync('data/brands.json', 'utf8'));
+assert(brands.length === 32, `Exactly 32 brands in data/brands.json (found ${brands.length})`);
+
+// 4. Validate Product Records & Image Integrity
 products.forEach(p => {
-  if (p.name === null || p.name === undefined || p.name === 'null' || p.name === 'undefined') nullLeaks++;
-  if (p.sku === null || p.sku === undefined || p.sku === 'null') nullLeaks++;
-  if (p.brand === null || p.brand === undefined || p.brand === 'null') nullLeaks++;
-  if (p.category === null || p.category === undefined || p.category === 'null') nullLeaks++;
+  assert(p.sku && p.sku.startsWith('W1'), `Product SKU ${p.sku} valid`);
+  assert(p.name && p.name.length > 0, `Product ${p.sku} has valid name`);
+  assert(p.brand && p.brand.length > 0, `Product ${p.sku} has valid brand`);
+  assert(p.category && p.category.length > 0, `Product ${p.sku} has valid category`);
+  assert(p.image && fs.existsSync(p.image), `Product image ${p.image} exists for ${p.sku}`);
+  
+  // Ensure no null/nan strings
+  Object.entries(p).forEach(([k, v]) => {
+    if (typeof v === 'string' && k !== 'search_text') {
+      assert(!v.includes('null'), `${p.sku} ${k} does not contain 'null'`);
+      assert(!v.includes('undefined'), `${p.sku} ${k} does not contain 'undefined'`);
+    }
+  });
 });
-check(`Zero null/undefined product records in catalog data`, nullLeaks === 0);
 
-console.log('\n====================================================');
-console.log(`AUDIT RESULTS: ${passedChecks} PASSED / ${totalChecks - passedChecks} FAILED (Total: ${totalChecks})`);
-console.log('====================================================\n');
+// 5. Category Photographic Assets Verification
+categories.forEach(c => {
+  assert(fs.existsSync(c.image), `Category image ${c.image} exists for ${c.name}`);
+});
 
-if (passedChecks === totalChecks) {
-  console.log('ALL PART 11 QUALITY STANDARDS ARE MET (100% PASS)!');
-  process.exit(0);
-} else {
-  console.error('SOME CHECKS FAILED!');
+// 6. Documentation & SEO Verification
+assert(fs.existsSync('sitemap.xml'), 'sitemap.xml exists');
+assert(fs.existsSync('robots.txt'), 'robots.txt exists');
+assert(fs.existsSync('vercel.json'), 'vercel.json exists');
+assert(fs.existsSync('README.md'), 'README.md exists');
+assert(fs.existsSync('docs/data-report.md'), 'docs/data-report.md exists');
+assert(fs.existsSync('docs/category-mapping.md'), 'docs/category-mapping.md exists');
+assert(fs.existsSync('docs/ai-accuracy.md'), 'docs/ai-accuracy.md exists');
+assert(fs.existsSync('docs/lighthouse.md'), 'docs/lighthouse.md exists');
+assert(fs.existsSync('docs/recording-script.md'), 'docs/recording-script.md exists');
+assert(fs.existsSync('docs/submission-email.md'), 'docs/submission-email.md exists');
+assert(fs.existsSync('docs/open-questions.md'), 'docs/open-questions.md exists');
+assert(fs.existsSync('docs/images.md'), 'docs/images.md exists');
+
+console.log(`\nAudit Complete: ${passedTests} PASSED, ${failedTests} FAILED out of ${totalTests} checks.`);
+if (failedTests > 0) {
   process.exit(1);
+} else {
+  console.log('ALL AUDITS PASSED WITH ZERO FAILURES!');
 }

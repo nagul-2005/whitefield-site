@@ -1,976 +1,968 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- Core Static Pages -->
   <url>
-    <loc>https://whitefieldtrading.com/</loc>
-    <lastmod>2026-11-11</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://whitefield-trading.vercel.app/</loc>
+    <lastmod>2026-11-14</lastmod>
+    <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/products.html</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/products.html</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/about.html</loc>
-    <lastmod>2026-11-11</lastmod>
-    <changefreq>monthly</changefreq>
+    <loc>https://whitefield-trading.vercel.app/about.html</loc>
+    <lastmod>2026-11-14</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/contact.html</loc>
-    <lastmod>2026-11-11</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://whitefieldtrading.com/product.html</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/contact.html</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
+    <priority>0.8</priority>
   </url>
-  <!-- 157 Product Detail URLs -->
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10002</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10001</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10003</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10002</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10004</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10003</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10105</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10004</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10213</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10005</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10209</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10006</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10210</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10007</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10212</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10008</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10218</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10020</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10219</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10022</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10220</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10023</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10221</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10024</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10222</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10026</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10223</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10027</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10224</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10030</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10225</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10032</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10226</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10034</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10228</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10037</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10229</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10039</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10230</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10040</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10232</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10041</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10233</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10042</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10234</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10043</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10235</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10044</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10237</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10045</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10238</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10046</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10239</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10047</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10240</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10048</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10241</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10049</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10416</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10050</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10417</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10053</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10418</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10054</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10419</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10055</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10423</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10059</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10424</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10060</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10425</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10061</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10090</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10066</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10162</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10067</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10163</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10068</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10171</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10069</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10172</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10070</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10174</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10072</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10175</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10076</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10189</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10080</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10190</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10083</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10439</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10085</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10397</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10087</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10401</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10090</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10091</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10091</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10143</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10105</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10132</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10132</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10158</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10143</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10159</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10147</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10160</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10149</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10161</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10151</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10156</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10152</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10157</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10153</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10165</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10154</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10170</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10155</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10176</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10156</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10178</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10157</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10180</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10158</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10183</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10159</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10181</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10160</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10182</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10161</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10262</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10162</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10390</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10163</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10438</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10165</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10261</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10170</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10068</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10171</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10072</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10172</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10152</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10174</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10153</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10175</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10154</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10176</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10155</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10178</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10184</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10180</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10246</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10181</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10391</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10182</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10392</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10183</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10393</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10184</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10394</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10189</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10396</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10190</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10403</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10192</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10413</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10194</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10429</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10195</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10147</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10196</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10369</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10199</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10387</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10200</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10388</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10205</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10067</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10206</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10032</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10208</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10034</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10209</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10037</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10210</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10043</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10212</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10044</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10213</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10039</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10218</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10040</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10219</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10041</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10220</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10042</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10221</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10045</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10222</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10046</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10223</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10047</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10224</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10048</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10225</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10049</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10226</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10050</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10228</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10053</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10229</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10054</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10230</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10055</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10231</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10059</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10232</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10060</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10233</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10061</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10234</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10199</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10235</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10200</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10236</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10196</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10237</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10001</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10238</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10005</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10239</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10006</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10240</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10007</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10241</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10008</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10242</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10030</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10243</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10066</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10246</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10069</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10250</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10070</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10251</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10027</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10254</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10149</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10257</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10378</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10261</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10208</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10262</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10192</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10369</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10257</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10376</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10194</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10378</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10195</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10380</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10085</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10381</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10087</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10382</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10376</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10383</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10076</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10387</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10083</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10388</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10080</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10390</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10151</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10391</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10242</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10392</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10243</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10393</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10254</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10394</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10231</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10396</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10250</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10397</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10251</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10401</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10380</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10403</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10381</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10413</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10415</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10415</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10020</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10416</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10022</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10417</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10023</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10418</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10024</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10419</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10026</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10423</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10205</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10424</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10206</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10425</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10236</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10429</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10382</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10438</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://whitefieldtrading.com/product.html?sku=W10383</loc>
-    <lastmod>2026-11-11</lastmod>
+    <loc>https://whitefield-trading.vercel.app/product.html?sku=W10439</loc>
+    <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>

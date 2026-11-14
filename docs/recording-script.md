@@ -1,91 +1,53 @@
-# 4-Minute Video Walkthrough Script
+# 4-Minute Walkthrough Recording Script
 
-**Project**: Whitefield Trading Co. L.L.C. - Static Showcase Website & AI Enrichment  
-**Presenter**: Nagul (AI Engineer Intern Candidate)  
-**Total Target Duration**: ~4 minutes (0:00 to 4:00)  
-**Recording Tools**: Loom, OBS Studio, or QuickTime (Display resolution: 1080p, with DevTools Mobile View at 375px)
-
----
-
-## Timeline & Scene Guide
-
-### [0:00 – 0:30] Introduction & Mobile Viewport First
-- **Visual**: Screen recording opens on Chrome DevTools mobile emulation (iPhone / Moto G4 at 375px width). Site header is sticky, logo is crisp.
-- **Voiceover**:
-  > *"Hello! My name is Nagul. This is my submission for the AI Engineer Intern task at Westland Roots for Whitefield Trading Co. L.L.C., an electronics trading and distribution firm based in Deira, Dubai.*  
-  > *I designed this website strictly mobile-first with 100% vanilla Web standards—HTML5, CSS custom properties with logical properties, and native ES modules. Notice there are zero external frameworks, zero CDNs, and zero layout shift."*
+**Project**: Whitefield Trading Co. L.L.C. Website  
+**Presenter**: Nagul Pranav D  
+**Target Duration**: 04:00 minutes  
 
 ---
 
-### [0:30 – 1:00] Homepage Showcase & UAE Stock
-- **Visual**: Scroll smoothly down `index.html`. Show the CSS-only Hero (fast LCP), live stats row (157 products, 32 brands, 10 categories), featured brand text chips, 10 category tiles with custom inline SVGs, 12 featured product cards, "Why Whitefield" advantage cards, and the bottom quotation CTA band.
-- **Voiceover**:
-  > *"On the homepage, the hero banner is styled purely with CSS—no heavy hero images—giving us an instant Largest Contentful Paint under 1.4 seconds.*  
-  > *All stats, brands, categories, and featured products are rendered dynamically from compiled JSON files. The 32 brands are rendered as clean typographic wordmark chips rather than copyrighted logos.*  
-  > *The 'Why Whitefield' section highlights genuine products, UAE ready stock in Deira, trade pricing, and rapid sales response."*
+### [00:00 - 00:45] 1. Architecture & Design System Overview
+- **Visual**: Show Home page (`index.html`) at desktop resolution (1440px).
+- **Audio**: "Welcome. Here is the new production site for Whitefield Trading Co. L.L.C., built from scratch as a high-performance 5-page static web application. It follows a restrained palette of deep emerald `#033D21`, off-white surface `#F6F4EF`, and gold accent `#E0A950`.
+- Notice the top utility bar, sticky navigation with live search, the hero section with Dubai regional hub badge, the 32-brand text strip, and the 10 photographic category departments."
 
 ---
 
-### [1:00 – 1:30] Catalog Filtering & AI Tag Search (Bonus 2)
-- **Visual**: Navigate to `products.html`. Open the mobile slide-out filter drawer, show category & brand counts, select a category (e.g. `Audio`), close drawer. Then type in search input: `"noise cancelling"` &rarr; show **JBL Live 770NC** and **Sony WH-1000XM5** appear. Type `"camera protector"` &rarr; show **Anker Kit** appear.
-- **Voiceover**:
-  > *"Moving to the catalog: here we have instant client-side filtering and debounced search with full URL state synchronization.*  
-  > *As a bonus feature, the search index integrates the AI-generated tags and SEO titles. For example, searching 'noise cancelling' instantly surfaces the JBL Live 770NC and Sony headphones, even though the phrase isn't in their primary brand.*  
-  > *Our relevance scoring ranks exact name, model, and SKU matches higher than tag-only matches."*
+### [00:45 - 01:30] 2. Product Catalog, Filtering & Instant Search
+- **Visual**: Navigate to Products (`products.html`).
+- **Audio**: "The catalog loads all 157 commercial SKUs dynamically via asynchronous fetch from JSON with zero null or empty fields.
+- Let's filter by category 'Audio' — instant reactivity with live active-filter chips.
+- Let's search 'XM5' or 'M4' — the search engine normalizes alphanumeric tokens, so punctuation like hyphens doesn't break queries.
+- Notice the 4-column aligned product grid, SKU tabular numbers, representative badges, and full-width WhatsApp buttons."
 
 ---
 
-### [1:30 – 2:00] Product Detail, WhatsApp Lead & Resilient Fallback
-- **Visual**: Click on JBL Live 770NC (`product.html?sku=W10230`). Point out the SEO page title, green "Description reviewed by Whitefield team" badge, grounded key features with checkmarks, tag chips, specifications table with empty fields omitted, and sticky mobile action bar. Click *"Enquire on WhatsApp"* &rarr; show WhatsApp link preview.
-- **Voiceover**:
-  > *"On the product detail page, approved AI content provides a grounded summary, 4 to 6 technical features, and search tag chips.*  
-  > *Notice the exact WhatsApp lead pre-fill: 'Hello Whitefield Trading, I'd like to enquire about JBL Live 770NC (SKU: W10230). Please share price and availability.'*  
-  > *Most importantly: if an item is unapproved or rejected, the page gracefully falls back to a 100% verified CSV-only specifications block—zero empty states and zero invented specs."*
+### [01:30 - 02:15] 3. Reusable Product Detail & Lead Generation
+- **Visual**: Click any product to open `product.html?sku=W10002` (Anker Soundcore) or `W10022` (Apple iPad Pro).
+- **Audio**: "Every product renders through a single reusable detail template driven by URL query parameters.
+- Empty specifications like missing models or EANs are hidden cleanly.
+- The WhatsApp enquiry button pre-fills the exact SKU and product title.
+- We also have a 'Request a quote' button that carries the SKU to the contact form, a copy-link helper, and related products from the same category."
 
 ---
 
-### [2:00 – 2:30] Contact Form & Zero-Loss Fallback
-- **Visual**: Navigate to `contact.html`. Click on the Product input &rarr; show datalist autocomplete with 157 items. Demonstrate pre-fill from `?sku=`. Show client-side validation errors when submitting empty fields. Point out the honeypot anti-spam field, lazy-loading Google Map embed of Deira, and WhatsApp/Email fallback options.
-- **Voiceover**:
-  > *"The contact page features a quote request form with HTML5 datalist suggestions and automatic pre-fill from product links.*  
-  > *It validates client-side with accessible aria-live error messages and includes a honeypot field against spam bots.*  
-  > *If the Formspree endpoint is offline or unconfigured, it never loses the user's data—it seamlessly falls back to pre-filled email and direct WhatsApp links."*
+### [02:15 - 03:00] 4. About, Contact & Fallback Lead Handlers
+- **Visual**: Switch to `about.html` and `contact.html`.
+- **Audio**: "The About page articulates Whitefield's Deira trading model, wholesale distribution pillars, and brand representations.
+- On Contact, we have a complete RFQ lead form with product datalist autocomplete. If the online endpoint is offline, an automatic fallback reveals pre-filled WhatsApp and mailto links.
+- Below is an interactive Google Maps embed for our Freej Al Murar showroom."
 
 ---
 
-### [2:30 – 3:00] AI Pipeline: Facts-First & Strict Validators
-- **Visual**: Switch briefly to code/terminal or show `docs/ai-accuracy.md` and `prompts/product_content_prompt.md`.
-- **Voiceover**:
-  > *"Now for the core AI Engineer requirement: generating accurate catalog content for all 157 products.*  
-  > *I designed a 'Facts-First' pipeline: `extract_facts.py` first parses explicit hardware tokens—chips, RAM, storage, screen size, color, keyboard layout—into deterministic facts.*  
-  > *Our Gemini prompt strictly forbids guessing or hallucinating specs for new hardware like M5 or JBL Charge 6. In Python, our post-generation validator enforces schema rules, a Number Guard against ungrounded digits, and a Risky-Claim Guard against unverified battery hours or IP ratings."*
+### [03:00 - 03:45] 5. AI Engineering Pipeline & Review Page
+- **Visual**: Open `review.html`.
+- **Audio**: "For Phase 8, we built an AI engineering pipeline with Google Gemini.
+- `extract_facts.py` extracts verified technical tokens from the catalog strings.
+- `generate_content.py` generates concise SEO titles, meta descriptions, and bullet points while strictly enforcing anti-hallucination guardrails against unverified battery hours or megapixels.
+- In this offline `review.html` portal, reviewers can inspect facts, character counters, edit copy, approve records, and export approved JSON."
 
 ---
 
-### [3:00 – 3:30] Human Review Desk (`review.html`) & Accuracy Verification
-- **Visual**: Open `review.html`. Show the 2-column layout (Source Data & Facts on left, AI Output & Flags on right). Demonstrate the counters bar, the **"Approve All Unflagged"** button, and click **Edit** on a product to show live character counters (enforcing the 60-char SEO title limit). Click **"Export Approved JSON"**.
-- **Voiceover**:
-  > *"To ensure no unverified AI text ever reaches customers, I built the Human Review Desk in `review.html`.*  
-  > *Reviewers can compare the raw facts on the left with the AI output on the right, perform inline edits with live character counters, reject items, or bulk-approve unflagged items.*  
-  > *Only items marked 'approved' in `data/ai_content.approved.json` are merged into the live site.*  
-  > *In `docs/ai-accuracy.md`, I've documented the verification audit across 10 stratified SKUs verified against official manufacturer specification sheets."*
-
----
-
-### [3:30 – 4:00] SEO Staging Protection, Lighthouse Scores & Future Improvements
-- **Visual**: Show `docs/lighthouse.md` (scores: 96 Performance, 98 Accessibility, 100 Best Practices, 100 SEO). Show `robots.txt` and `sitemap.xml`.
-- **Voiceover**:
-  > *"For SEO, the preview is intentionally set to `noindex, nofollow` with a robots.txt disallow because this trade catalog is confidential commercial data. All meta tags, canonical links, Open Graph tags, Product JSON-LD, and 162-URL sitemap are already in place.*  
-  > *Flipping `INDEXABLE = true` in `config.js` is the one-step go-live procedure documented in the README.*  
-  > *In mobile Lighthouse audits, the site scores 96 in Performance and 98 in Accessibility.*  
-  > *Key decisions included keeping the site 100% dependency-free and RTL-ready using CSS logical properties.*  
-  > *For future improvements, I would connect a headless CMS for live warehouse stock sync and full Arabic translation. Thank you for your time!"*
-
----
-
-## Recording Tips for Nagul
-
-1. **Keep it under 4:00**: Practice once with a stopwatch; each section above is timed for 30 seconds.
-2. **Resolution**: 1920x1080 screen with browser zoomed to 110% for crisp readability.
-3. **Audio**: Use a headset or quiet room for clear vocal delivery.
-4. **Host**: Upload unlisted to Loom or YouTube, or save as an MP4 for cloud drive linking.
+### [03:45 - 04:00] 6. Mobile Responsiveness & Closing
+- **Visual**: Toggle browser DevTools to iPhone / 375px mobile view.
+- **Audio**: "Finally, the entire site is mobile-first: hamburger drawer, 44px touch targets, sticky bottom action bar on product detail, and full RTL bilingual readiness for Arabic. Thank you."

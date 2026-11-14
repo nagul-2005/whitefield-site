@@ -1,8 +1,6 @@
-# Staging / Preview Environment
 # Whitefield Trading Co. L.L.C.
-# Commercial catalog data is confidential prior to go-live.
-# Toggle INDEXABLE = true in assets/js/config.js and re-run scripts/generate_sitemap.py to enable indexing.
+# Private trade catalogue - staging/preview confidentiality
 User-agent: *
 Disallow: /
 
-Sitemap: https://whitefieldtrading.com/sitemap.xml
+Sitemap: https://whitefield-trading.vercel.app/sitemap.xml

@@ -1,53 +1,28 @@
-# Category Mapping & Rationalization Strategy
+# Category Mapping Rationale
 
-This document details the consolidation of 20 raw inventory categories into **exactly 10 customer-centric, trade-aligned categories** for Whitefield Trading Co. L.L.C., as well as the specific override rules defined in `data/category_overrides.json`.
+Whitefield Trading Co. L.L.C. raw CSV data contained 20 overlapping and granular categories. These have been consolidated into exactly 10 professional trade departments.
 
----
+## Mapping Table
 
-## 1. Objectives
+| Canonical Category (10) | Raw Categories Merged (20) | Notes & Strategic Rationale |
+| :--- | :--- | :--- |
+| **Audio** | Audio Devices, Headphones, Speaker | Consolidates all personal, studio, and portable sound equipment. |
+| **Laptops & Accessories** | Laptops, Laptops Accessories, Keyboard | Computing hardware and peripheral inputs for office and workstation setups. |
+| **Cameras** | Cameras | Professional digital camera bodies, action cameras, and imaging sensors. |
+| **Camera Accessories** | Camera Accessories | Lenses, wireless microphones, camera power adapters, and camera mounts. |
+| **Mobiles & Tablets** | Mobiles, Tablets | Handheld mobile communication devices, smart tablets, and cellular hardware. |
+| **Mobile Accessories** | Mobile Accessories | Screen protectors, charging cables, power banks, and protective cases. |
+| **Wearables** | Wearables | Smartwatches, health trackers, and wearable companion hardware. |
+| **Gaming** | Gaming | Consoles, wireless game controllers, gaming headsets, and interactive hardware. |
+| **Home & Personal Care** | Small Appliances, Personal Care, Capsule | Consumer lifestyle appliances, shavers, oral care, and coffee machines. |
+| **Storage, Office & Software** | Storage, Office Electronics, Software, Electronics | External SSDs, enterprise flash drives, label printers, and office utility gear. |
 
-- **Wholesale & Retail Clarity**: The raw dataset contained granular, overlapping categories (such as `Audio Devices`, `Headphones`, and `Speaker`, or `Laptops`, `Laptops Accessories`, and `Keyboard`). Merging them creates an intuitive browsing hierarchy.
-- **RTL & Localization Friendly**: 10 distinct, clearly defined categories make navigation bars and filter dropdowns concise on both mobile (375px) and desktop (1440px).
-- **Consistency**: Eliminates one-off legacy buckets (e.g. `Capsule`, `Software`, `Electronics`).
-
----
-
-## 2. Category Consolidation Matrix (20 Raw → 10 Unified)
-
-| Target Category (10) | Slug | Raw Categories Merged | Typical Brands / Products |
-| :--- | :--- | :--- | :--- |
-| **Audio** | `audio` | `Audio Devices`, `Headphones`, `Speaker` | JBL (Flip, Charge, Tune), Sony (ULT, 1000X), Anker (Soundcore), DJI Mic |
-| **Laptops & Accessories** | `laptops-accessories` | `Laptops`, `Laptops Accessories`, `Keyboard` | Apple (MacBook Air/Neo), HP (OMEN, OmniBook, Backpacks), Keyboards |
-| **Cameras** | `cameras` | `Cameras` | Fujifilm (X100VI, X-T50, Instax), Sony (Alpha ZV-E10K), Canon, Nikon, DJI (Osmo Pocket 3) |
-| **Camera Accessories** | `camera-accessories` | `Camera Accessories` | Instax Instant Film packs, Benro bags, Hama tripods, Sony grips/mics |
-| **Mobiles & Tablets** | `mobiles-tablets` | `Mobiles`, `Tablets` | Apple (iPhone 17e, iPad Pro M4), HMD (Barbie phone), Apple TV Remote |
-| **Mobile Accessories** | `mobile-accessories` | `Mobile Accessories` | Apple (Power Adapters, MagSafe Cases, USB-C/Lightning cables), Anker, ESR |
-| **Wearables** | `wearables` | `Wearables` | Silhouettes New York Sky Designer Sunglasses |
-| **Gaming** | `gaming` | `Gaming` | Sony (PS5 consoles, DualSense controllers, PlayStation Portal), Atari, Xbox |
-| **Home & Personal Care** | `home-personal-care` | `Small Appliances`, `Personal Care`, `Capsule` | Braun (Epilators, Trimmers), Remington, Kärcher (Steam cleaners), Black+Decker, Nespresso |
-| **Storage, Office & Software** | `storage-office-software` | `Storage`, `Office Electronics`, `Software`, `Electronics` | SanDisk & Lexar SD/microSD cards, HP ink cartridges, Microsoft Windows 10 |
-
----
-
-## 3. SKU-Level Category Overrides (`data/category_overrides.json`)
-
-To fix items that were misfiled in the raw data feed, explicit overrides take precedence over the generic category mapping:
-
-1. **`W10236` — JBL Tune 530BT Wireless Over-Ear Headphones (Blue)**
-   - *Raw*: `Wearables` → *Corrected*: **`Audio`**
-   - *Rationale*: Headphone product miscategorized as wearable.
-2. **`W10257` — Motorola Buds Bass Posy Green**
-   - *Raw*: `Mobiles` → *Corrected*: **`Audio`**
-   - *Rationale*: Earbuds filed under parent phone handset category.
-3. **`W10387` & `W10388` — Sony 1000X THE COLLEXION Wireless Noise Cancelling Headphones**
-   - *Raw*: `Headphones` → *Corrected*: **`Audio`**
-   - *Rationale*: Standardized into the consolidated Audio department.
-4. **`W10205` & `W10206` — Insta360 Luna Ultra 8K Dual-Lens Leica Gimbal Camera Bundles**
-   - *Raw*: `Wearables` → *Corrected*: **`Cameras`**
-   - *Rationale*: High-end 8K dual Leica gimbal camera bundles misfiled under wearables.
-5. **`W10066` — Apple Magic Keyboard White**
-   - *Raw*: `Mobile Accessories` → *Corrected*: **`Laptops & Accessories`**
-   - *Rationale*: Desktop and MacBook typing peripheral rather than phone accessory.
-6. **`W10068` — Apple TV Remote 2nd Gen**
-   - *Raw*: `Electronics` → *Corrected*: **`Mobiles & Tablets`**
-   - *Rationale*: Smart Apple ecosystem remote, unified under Mobiles & Tablets for seamless discovery.
+## Category Overrides Table
+| SKU | Product Name | Original Raw Category | Clean Override Category | Reason |
+| :--- | :--- | :--- | :--- | :--- |
+| `W10236` | JBL Tune 530BT | Wearables | Audio | On-ear Bluetooth wireless headphones misfiled as wearable. |
+| `W10257` | Motorola Moto Buds | Mobiles | Audio | True wireless earbuds misfiled under mobile phones. |
+| `W10205` | Insta360 Luna | Wearables | Cameras | 360-degree action imaging camera misfiled under wearables. |
+| `W10206` | Insta360 Luna Ultra Bundle | Wearables | Cameras | Imaging camera hardware misfiled under wearables. |
+| `W10066` | Apple Magic Keyboard | Mobile Accessories | Laptops & Accessories | Full desktop / laptop typing peripheral. |
+| `W10068` | Apple TV Siri Remote | Electronics | Storage, Office & Software | Media streaming remote control accessory. |
