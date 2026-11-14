@@ -130,17 +130,17 @@ def main():
     
     featured_skus = {
         'W10002', # Anker Soundcore Select 4 Go
+        'W10003', # Anker Soundcore Select 4 Go
+        'W10004', # Anker Soundcore Select 4 Go
         'W10105', # DJI Mic Mini
         'W10213', # JBL Charge 6 Blue
+        'W10209', # JBL Charge 6 Purple
+        'W10210', # JBL Charge 6 Red
+        'W10212', # JBL Charge 6 White
         'W10419', # Sony WH-1000XM5
-        'W10022', # Apple iPad Pro M4
-        'W10045', # Apple MacBook Air 15" M4
-        'W10206', # Insta360 Luna
-        'W10170', # Fujifilm Instax Mini 12
-        'W10200', # HP OmniBook 7
         'W10397', # Sony PlayStation 5 Slim
-        'W10080', # Apple Watch Series 10
-        'W10394'  # Sony DualSense Wireless Controller
+        'W10206', # Insta360 Luna
+        'W10170'  # Fujifilm Instax Mini 12
     }
 
     for idx, row in df.iterrows():

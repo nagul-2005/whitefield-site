@@ -11,8 +11,8 @@
   <link rel="icon" type="image/png" sizes="64x64" href="assets/logo/favicon-64.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/logo/apple-touch-icon.png">
 
-  <link rel="stylesheet" href="assets/css/main.css">
-  <link rel="stylesheet" href="assets/css/tailwind.css">
+  <link rel="stylesheet" href="assets/css/main.css?v=20261114_final">
+  <link rel="stylesheet" href="assets/css/tailwind.css?v=20261114_final">
 </head>
 <body class="bg-[#F6F4EF]">
   <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -25,7 +25,7 @@
     <div class="container">
       <!-- Breadcrumb -->
       <nav aria-label="Breadcrumb" class="mb-6">
-        <ol class="flex flex-wrap items-center gap-2 text-[11px] font-bold uppercase tracking-wider text-stone-500">
+        <ol style="list-style: none; padding: 0; margin: 0;" class="flex flex-wrap items-center gap-2 text-[11px] font-bold uppercase tracking-wider text-stone-500">
           <li><a href="index.html" class="hover:text-green">Home</a></li>
           <li>/</li>
           <li><a href="products.html" class="hover:text-green">Products</a></li>
@@ -56,14 +56,14 @@
       <div id="product-detail-layout" class="hidden">
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 bg-white rounded-3xl border border-stone-200 p-6 sm:p-10 shadow-xs mb-12">
           <!-- Left: Image Box -->
-          <div class="relative bg-stone-50 rounded-2xl p-8 flex items-center justify-center min-h-[380px] lg:min-h-[460px] overflow-hidden border border-stone-100">
-            <span class="absolute top-4 right-4 bg-white/95 text-stone-700 text-[10px] uppercase font-bold tracking-wider px-3 py-1 rounded-full shadow-xs border border-stone-200/50" id="detail-category-badge">
+          <div style="position: relative; background-color: #0A0A0A; border-radius: 20px; padding: 2rem; display: flex; align-items: center; justify-content: center; min-height: 420px; overflow: hidden; border: 1px solid #E5E7EB;">
+            <span id="detail-category-badge" style="position: absolute; top: 16px; right: 16px; background-color: #FFFFFF; color: #14201A; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; padding: 4px 12px; border-radius: 9999px; z-index: 10; box-shadow: 0 1px 4px rgba(0,0,0,0.2);">
               Category
             </span>
-            <span class="absolute bottom-4 left-4 bg-white/95 text-stone-900 text-[9px] uppercase font-bold tracking-wider px-2.5 py-1 rounded shadow-xs border border-stone-200/50">
+            <span style="position: absolute; bottom: 16px; left: 16px; background-color: #FFFFFF; color: #14201A; font-size: 9px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; padding: 3px 8px; border-radius: 4px; z-index: 10; box-shadow: 0 1px 4px rgba(0,0,0,0.2);">
               Representative image
             </span>
-            <img id="detail-image" src="assets/img/products/placeholder.webp" alt="Product" class="max-h-[360px] max-w-full object-contain">
+            <img id="detail-image" src="assets/img/products/placeholder.webp" alt="Product" style="max-height: 360px; max-width: 100%; object-fit: contain;">
           </div>
 
           <!-- Right: Details & CTAs -->

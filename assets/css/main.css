@@ -216,3 +216,185 @@ button, input, select, textarea {
     transition-duration: 0.01ms !important;
   }
 }
+/* Whitefield Trading Co. L.L.C. - Dedicated Product Card Styles */
+
+.product-card {
+  background-color: #FFFFFF !important;
+  border: 1px solid #E5E7EB !important;
+  border-radius: 18px !important;
+  overflow: hidden !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: space-between !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04) !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease !important;
+}
+
+.product-card:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08) !important;
+  border-color: #033D21 !important;
+}
+
+.product-img-box {
+  position: relative !important;
+  height: 230px !important;
+  background-color: #0A0A0A !important;
+  border-top-left-radius: 17px !important;
+  border-top-right-radius: 17px !important;
+  overflow: hidden !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 16px !important;
+}
+
+.product-cat-badge {
+  position: absolute !important;
+  top: 12px !important;
+  right: 12px !important;
+  background-color: #FFFFFF !important;
+  color: #14201A !important;
+  font-size: 10px !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.05em !important;
+  padding: 4px 10px !important;
+  border-radius: 9999px !important;
+  z-index: 10 !important;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2) !important;
+  line-height: 1.2 !important;
+}
+
+.product-rep-badge {
+  position: absolute !important;
+  bottom: 12px !important;
+  left: 12px !important;
+  background-color: #FFFFFF !important;
+  color: #14201A !important;
+  font-size: 9px !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.05em !important;
+  padding: 3px 8px !important;
+  border-radius: 4px !important;
+  z-index: 10 !important;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2) !important;
+  line-height: 1.2 !important;
+}
+
+.product-img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain !important;
+  transition: transform 0.3s ease !important;
+}
+
+.product-card:hover .product-img {
+  transform: scale(1.05) !important;
+}
+
+.product-body {
+  padding: 20px !important;
+  flex: 1 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: space-between !important;
+}
+
+.product-brand-row {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  font-size: 12px !important;
+  margin-bottom: 6px !important;
+}
+
+.product-brand {
+  font-weight: 800 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.05em !important;
+  color: #14201A !important;
+}
+
+.product-sku {
+  font-family: ui-monospace, SFMono-Regular, monospace !important;
+  color: #9CA3AF !important;
+  font-size: 11px !important;
+}
+
+.product-title {
+  font-size: 15px !important;
+  font-weight: 700 !important;
+  line-height: 1.35 !important;
+  color: #14201A !important;
+  display: -webkit-box !important;
+  -webkit-line-clamp: 2 !important;
+  -webkit-box-orient: vertical !important;
+  overflow: hidden !important;
+  margin: 6px 0 6px 0 !important;
+}
+
+.product-title a:hover {
+  color: #033D21 !important;
+}
+
+.product-model {
+  font-size: 12px !important;
+  color: #6B7280 !important;
+  margin-bottom: 14px !important;
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+}
+
+.product-price-row {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  padding-top: 12px !important;
+  border-top: 1px solid #F3F4F6 !important;
+  margin-bottom: 12px !important;
+  font-size: 13px !important;
+}
+
+.product-price {
+  font-weight: 600 !important;
+  color: #374151 !important;
+}
+
+.product-details-link {
+  font-weight: 600 !important;
+  color: #033D21 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 3px !important;
+  text-decoration: none !important;
+}
+
+.product-details-link:hover {
+  color: #022B18 !important;
+}
+
+.product-whatsapp-btn {
+  width: 100% !important;
+  background-color: #033D21 !important;
+  color: #FFFFFF !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  padding: 11px 16px !important;
+  border-radius: 12px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  text-decoration: none !important;
+  border: none !important;
+  box-shadow: 0 1px 3px rgba(3, 61, 33, 0.2) !important;
+  transition: background-color 0.15s ease !important;
+}
+
+.product-whatsapp-btn:hover {
+  background-color: #022B18 !important;
+  color: #FFFFFF !important;
+}

@@ -41,7 +41,7 @@
     "slug": "anker-anker-soundcore-select-4-go-portable-bluetooth-speaker-white-w10003",
     "search_text": "anker soundcore select 4 go portable bluetooth speaker (white) anker audio w10003 a31x1121 194644200169 white",
     "image": "assets/img/products/W10003.webp",
-    "featured": false,
+    "featured": true,
     "model": "A31X1121",
     "ean": "194644200169",
     "variant": "White"
@@ -57,7 +57,7 @@
     "slug": "anker-anker-soundcore-select-4-go-portable-bluetooth-speaker-in-black-w10004",
     "search_text": "anker soundcore select 4 go portable bluetooth speaker in black anker audio w10004 a31x1111 194644055783 black",
     "image": "assets/img/products/W10004.webp",
-    "featured": false,
+    "featured": true,
     "model": "A31X1111",
     "ean": "194644055783",
     "variant": "Black"
@@ -153,7 +153,7 @@
     "slug": "apple-apple-ipad-pro-m4-13-in-wi-fi-1tb-space-black-w10022",
     "search_text": "apple ipad pro m4 13 in wi-fi 1tb space black apple mobiles & tablets w10022 mvx63ab/a 195949239595 space black",
     "image": "assets/img/products/W10022.webp",
-    "featured": true,
+    "featured": false,
     "model": "MVX63AB/A",
     "ean": "195949239595",
     "variant": "Space Black"
@@ -391,7 +391,7 @@
     "slug": "apple-apple-macbook-air-15-m4-10-w10045",
     "search_text": "apple macbook air 15\" m4 10-core cpu/10-core gpu, 16gb, 256gb, midnight - arabic / english keyboard apple laptops & accessories w10045 mw1l3ab/a 195949841736 midnight",
     "image": "assets/img/products/W10045.webp",
-    "featured": true,
+    "featured": false,
     "model": "MW1L3AB/A",
     "ean": "195949841736",
     "variant": "Midnight"
@@ -689,7 +689,7 @@
     "slug": "black-decker-black-and-decker-kitchen-want-w10080",
     "search_text": "black and decker kitchen want black&decker home & personal care w10080 bckm1012kb 5035048792476 black",
     "image": "assets/img/products/W10080.webp",
-    "featured": true,
+    "featured": false,
     "model": "BCKM1012KB",
     "ean": "5035048792476",
     "variant": "Black"
@@ -1362,7 +1362,7 @@
     "slug": "hp-hp-omnibook-7-aero-next-gen-ai-13-3-laptop-w10200",
     "search_text": "hp omnibook 7 aero next gen ai 13.3\" laptop – amd ryzen ai 5-340, 16gb lpddr5x ram, 512gb ssd, amd radeon 840m graphics, 2k ips display, windows 11 home, glacier silver hp laptops & accessories w10200 bz6a8ea 199251787652 silver",
     "image": "assets/img/products/W10200.webp",
-    "featured": true,
+    "featured": false,
     "model": "BZ6A8EA",
     "ean": "199251787652",
     "variant": "Silver"
@@ -1424,7 +1424,7 @@
     "slug": "jbl-jbl-charge-6-purple-w10209",
     "search_text": "jbl charge 6 purple jbl audio w10209 jblcharge6puram 1200130019593 purple",
     "image": "assets/img/products/W10209.webp",
-    "featured": false,
+    "featured": true,
     "model": "JBLCHARGE6PURAM",
     "ean": "1200130019593",
     "variant": "Purple"
@@ -1440,7 +1440,7 @@
     "slug": "jbl-jbl-charge-6-red-w10210",
     "search_text": "jbl charge 6 red jbl audio w10210 jblcharge6redam red",
     "image": "assets/img/products/W10210.webp",
-    "featured": false,
+    "featured": true,
     "model": "JBLCHARGE6REDAM",
     "variant": "Red"
   },
@@ -1455,7 +1455,7 @@
     "slug": "jbl-jbl-charge-6-white-w10212",
     "search_text": "jbl charge 6 white jbl audio w10212 jblcharge6whtam 1200130019586 white",
     "image": "assets/img/products/W10212.webp",
-    "featured": false,
+    "featured": true,
     "model": "JBLCHARGE6WHTAM",
     "ean": "1200130019586",
     "variant": "White"
@@ -2164,7 +2164,7 @@
     "slug": "sony-sony-dualsense-wireless-controller-w10394",
     "search_text": "sony dualsense® wireless controller - death stranding 2: on the beach limited edition (playstation 5) sony gaming w10394 cfi-zct2w 711719020066",
     "image": "assets/img/products/W10394.webp",
-    "featured": true,
+    "featured": false,
     "model": "CFI-ZCT2W",
     "ean": "711719020066"
   },

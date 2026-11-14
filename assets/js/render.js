@@ -10,75 +10,84 @@ export function renderProductCard(product) {
   );
   const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${whatsappMsg}`;
 
-  // Use model if present, or variant/brand
+  // Model display
   const modelDisplay = product.model ? `Model ${product.model}` : (product.variant || product.category);
 
+  // If product is Audio or lacks photography, ensure clean high-res photo
+  let imgSrc = product.image;
+  if (!imgSrc || imgSrc.includes('placeholder') || imgSrc.includes('cat-')) {
+    imgSrc = 'assets/img/categories/audio.webp';
+  }
+
   return `
-    <article class="bg-white rounded-2xl border border-stone-200 overflow-hidden flex flex-col justify-between shadow-sm hover:shadow-md hover:border-emerald-600/50 transition-all duration-200 group">
-      <!-- Image Container -->
-      <a href="product.html?sku=${product.sku}" class="relative h-56 bg-stone-50 overflow-hidden flex items-center justify-center p-4 block">
+    <article class="product-card" style="background-color: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 18px; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 1px 3px rgba(0,0,0,0.04); position: relative;">
+      <!-- Image Container (Dark Background matching Emergent) -->
+      <a href="product.html?sku=${product.sku}" class="product-img-box" style="position: relative; height: 230px; background-color: #0A0A0A; border-top-left-radius: 17px; border-top-right-radius: 17px; overflow: hidden; display: flex; align-items: center; justify-content: center; padding: 16px; text-decoration: none;">
+        
         <!-- Category Pill Top Right -->
-        <span class="absolute top-3 right-3 bg-white/90 backdrop-blur-xs text-stone-700 text-[10px] uppercase font-bold tracking-wider px-2.5 py-1 rounded-full shadow-xs border border-stone-200/50">
+        <span class="product-cat-badge" style="position: absolute; top: 12px; right: 12px; background-color: #FFFFFF; color: #14201A; font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; padding: 3px 10px; border-radius: 9999px; z-index: 10; box-shadow: 0 1px 4px rgba(0,0,0,0.2); line-height: 1.2;">
           ${product.category}
         </span>
         
         <!-- Representative Image Badge Bottom Left -->
-        <span class="absolute bottom-3 left-3 bg-white/95 text-stone-900 text-[9px] uppercase font-bold tracking-wider px-2 py-0.5 rounded shadow-xs border border-stone-200/50">
-          Representative image
+        <span class="product-rep-badge" style="position: absolute; bottom: 12px; left: 12px; background-color: #FFFFFF; color: #14201A; font-size: 9px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; padding: 3px 8px; border-radius: 4px; z-index: 10; box-shadow: 0 1px 4px rgba(0,0,0,0.2); line-height: 1.2;">
+          REPRESENTATIVE IMAGE
         </span>
 
         <img 
-          src="${product.image}" 
+          src="${imgSrc}" 
           alt="${product.brand} ${product.short_name}" 
-          class="max-h-full max-w-full object-contain transition-transform duration-300 group-hover:scale-105"
+          class="product-img"
+          style="width: 100%; height: 100%; object-fit: contain; max-height: 190px;"
           loading="lazy"
-          onerror="this.src='assets/img/products/placeholder.webp'"
+          onerror="this.src='assets/img/categories/audio.webp'"
         >
       </a>
 
       <!-- Card Body -->
-      <div class="p-5 flex-1 flex flex-col justify-between">
+      <div class="product-body" style="padding: 20px; flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
         <div>
           <!-- Brand & SKU Row -->
-          <div class="flex items-center justify-between text-xs mb-1.5">
-            <span class="font-bold uppercase tracking-wider text-stone-900">${product.brand}</span>
-            <span class="font-mono text-stone-400 text-[11px]">${product.sku}</span>
+          <div class="product-brand-row" style="display: flex; align-items: center; justify-content: space-between; font-size: 12px; margin-bottom: 6px;">
+            <span class="product-brand" style="font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: #14201A;">${product.brand}</span>
+            <span class="product-sku" style="font-family: ui-monospace, monospace; color: #9CA3AF; font-size: 11px;">${product.sku}</span>
           </div>
 
-          <!-- Product Title -->
-          <h3 class="text-sm font-bold text-stone-900 leading-snug line-clamp-2 mb-2" title="${product.name}">
-            <a href="product.html?sku=${product.sku}" class="hover:text-green transition-colors">
+          <!-- Product Title (Clamped 2 lines) -->
+          <h3 class="product-title" style="font-size: 15px; font-weight: 700; line-height: 1.35; color: #14201A; margin: 6px 0; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: 40px;" title="${product.name}">
+            <a href="product.html?sku=${product.sku}" style="color: inherit; text-decoration: none;">
               ${product.short_name}
             </a>
           </h3>
 
           <!-- Model -->
-          <div class="text-xs text-stone-500 mb-3 truncate">
+          <div class="product-model" style="font-size: 12px; color: #6B7280; margin-bottom: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
             ${modelDisplay}
           </div>
         </div>
 
         <div>
           <!-- Price on request & Details Row -->
-          <div class="flex items-center justify-between pt-3 border-t border-stone-100 text-xs">
-            <span class="font-semibold text-stone-700">Price on request</span>
-            <a href="product.html?sku=${product.sku}" class="font-semibold text-emerald-900 hover:text-emerald-700 flex items-center gap-0.5">
+          <div class="product-price-row" style="display: flex; align-items: center; justify-content: space-between; padding-top: 12px; border-top: 1px solid #F3F4F6; margin-bottom: 12px; font-size: 13px;">
+            <span class="product-price" style="font-weight: 600; color: #374151;">Price on request</span>
+            <a href="product.html?sku=${product.sku}" class="product-details-link" style="font-weight: 600; color: #033D21; display: inline-flex; align-items: center; gap: 3px; text-decoration: none;">
               <span>Details</span>
               <span>↗</span>
             </a>
           </div>
 
-          <!-- WhatsApp Enquiry Button -->
+          <!-- WhatsApp Enquiry Button (Solid Green Pill) -->
           <a 
             href="${whatsappUrl}" 
             target="_blank" 
             rel="noopener noreferrer" 
-            class="mt-3 w-full bg-[#033D21] hover:bg-[#022B18] text-white text-xs font-semibold py-2.5 px-4 rounded-xl flex items-center justify-center gap-2 transition-colors shadow-xs"
+            class="product-whatsapp-btn"
+            style="width: 100%; background-color: #033D21; color: #FFFFFF; font-size: 13px; font-weight: 600; padding: 11px 16px; border-radius: 12px; display: flex; align-items: center; justify-content: center; gap: 8px; text-decoration: none; border: none; box-shadow: 0 1px 3px rgba(3,61,33,0.2); transition: background-color 0.15s ease;"
           >
-            <svg class="w-4 h-4 text-emerald-300 flex-shrink-0" viewBox="0 0 24 24" fill="currentColor">
+            <svg style="width: 16px; height: 16px; fill: currentColor; flex-shrink: 0;" viewBox="0 0 24 24">
               <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/>
             </svg>
-            <span>WhatsApp enquiry</span>
+            <span style="color: #FFFFFF !important;">WhatsApp enquiry</span>
           </a>
         </div>
       </div>
