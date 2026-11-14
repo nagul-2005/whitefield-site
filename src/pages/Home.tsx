@@ -105,13 +105,14 @@ export const Home: React.FC = () => {
             </div>
 
             {/* Right 5/12: Image & Frosted Glass Frame */}
-            <div className="lg:col-span-5 relative flex justify-center lg:justify-end">
+            <div className="lg:col-span-5 relative flex justify-center lg:justify-end pt-4 pb-6">
               {/* Thin gold circle outline behind top-left */}
-              <div className="absolute -top-6 -start-6 w-36 h-36 rounded-full border border-[#E0A950]/40 pointer-events-none hidden sm:block"></div>
+              <div className="absolute -top-8 -start-8 w-44 h-44 rounded-full border border-[#E0A950]/40 pointer-events-none hidden sm:block"></div>
 
-              {/* Frosted Glass Frame */}
-              <div className="relative rounded-[28px] overflow-hidden p-2 sm:p-3 bg-white/10 backdrop-blur-md border border-white/20 shadow-2xl max-w-md w-full">
-                <div className="relative rounded-[22px] overflow-hidden aspect-[4/3] sm:aspect-square bg-[#022413]">
+              {/* Main Outer Frame with Thick Translucent Border */}
+              <div className="relative rounded-[32px] sm:rounded-[40px] p-2.5 sm:p-3.5 bg-white/10 backdrop-blur-md border-[10px] sm:border-[14px] border-white/10 shadow-2xl max-w-md w-full">
+                {/* Inner Image Container */}
+                <div className="relative rounded-[20px] sm:rounded-[26px] overflow-hidden aspect-[4/3] sm:aspect-[4/3] bg-[#022413]">
                   <img
                     src="/assets/camera.webp"
                     alt="Featured imaging and professional tech"
@@ -120,25 +121,29 @@ export const Home: React.FC = () => {
                     height={500}
                   />
 
-                  {/* Dark overlay card at bottom */}
-                  <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#022413]/95 via-[#022413]/80 to-transparent p-5 text-white">
-                    <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#F2C777] block mb-1">
+                  {/* Dark floating overlay card at bottom */}
+                  <div className="absolute bottom-3 inset-x-3 sm:bottom-4 sm:inset-x-4 bg-[#052114]/90 backdrop-blur-md border border-white/10 rounded-[18px] sm:rounded-[20px] p-5 sm:p-6 text-white shadow-xl">
+                    <span className="text-[11px] sm:text-[12px] font-bold uppercase tracking-[0.2em] text-[#E0A950] block mb-2">
                       A better way to source
                     </span>
-                    <p className="text-sm font-medium text-white/95">
+                    <p className="font-heading font-bold text-lg sm:text-[22px] text-white leading-snug">
                       Consumer electronics, made straightforward.
                     </p>
                   </div>
                 </div>
 
-                {/* White floating badge at bottom-left (hidden on mobile) */}
-                <div className="hidden sm:flex absolute bottom-6 start-6 bg-white text-[#0B1D14] px-4 py-2.5 rounded-xl shadow-lg items-center gap-3 border border-[#E5EBE7]">
-                  <div className="w-8 h-8 rounded-lg bg-[#E8F4EC] flex items-center justify-center text-[#033D21]">
-                    <Globe className="w-4 h-4" />
+                {/* White floating badge at bottom-left overlapping border */}
+                <div className="absolute -bottom-5 -start-4 sm:-bottom-6 sm:-start-6 bg-white text-[#0B1D14] px-5 py-3.5 rounded-[22px] shadow-2xl flex items-center gap-3.5 border border-black/5 z-20">
+                  <div className="w-11 h-11 rounded-full bg-[#E8F4EC] text-[#033D21] flex items-center justify-center shrink-0">
+                    <Globe className="w-5 h-5 stroke-[2.2]" />
                   </div>
-                  <div>
-                    <span className="text-[10px] uppercase font-bold text-[#5C7065] tracking-wider block">Regional hub</span>
-                    <span className="text-xs font-bold text-[#033D21]">Dubai, UAE</span>
+                  <div className="flex flex-col">
+                    <span className="text-xs text-[#718078] font-medium leading-tight mb-1">
+                      Regional hub
+                    </span>
+                    <span className="text-sm sm:text-base font-bold text-[#0B1D14] leading-tight">
+                      Dubai, UAE
+                    </span>
                   </div>
                 </div>
               </div>
