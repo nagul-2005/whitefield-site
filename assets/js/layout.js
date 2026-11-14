@@ -503,11 +503,13 @@ export function initLayout() {
   // Floating WhatsApp button removed to match clean Emergent preview layout
 }
 
-// Auto-run if script is loaded
-if (document.readyState === 'loading') {
-  document.addEventListener('DOMContentLoaded', initLayout);
-} else {
-  initLayout();
+// Auto-run if script is loaded in browser
+if (typeof document !== 'undefined') {
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initLayout);
+  } else {
+    initLayout();
+  }
 }
 
 export default {

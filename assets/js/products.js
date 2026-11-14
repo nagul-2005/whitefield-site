@@ -296,7 +296,9 @@ class CatalogApp {
   }
 }
 
-document.addEventListener('DOMContentLoaded', () => {
-  const app = new CatalogApp();
-  app.init();
-});
+if (typeof document !== 'undefined') {
+  document.addEventListener('DOMContentLoaded', () => {
+    const app = new CatalogApp();
+    app.init();
+  });
+}

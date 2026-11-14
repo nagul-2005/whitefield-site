@@ -65,7 +65,6 @@ class HomeApp {
     if (ctaPhone) {
       const cleanPhone = PHONE.replace(/[^\d+]/g, '');
       ctaPhone.href = `tel:${cleanPhone}`;
-      ctaPhone.textContent = `Call Us: ${PHONE}`;
     }
 
     const ctaEmail = document.getElementById('cta-email-btn');
@@ -155,7 +154,9 @@ class HomeApp {
   }
 }
 
-document.addEventListener('DOMContentLoaded', () => {
-  const home = new HomeApp();
-  home.init();
-});
+if (typeof document !== 'undefined') {
+  document.addEventListener('DOMContentLoaded', () => {
+    const home = new HomeApp();
+    home.init();
+  });
+}
