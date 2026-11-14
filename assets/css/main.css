@@ -647,12 +647,17 @@ img {
   box-shadow: var(--shadow-lg);
 }
 
+.enquiry-band-wrapper {
+  margin-block-end: 5rem;
+}
+
 /* 11. Footer Structure (Light Sage matching Emergent) */
 .site-footer {
   background-color: var(--surface-subtle);
   border-block-start: 1px solid var(--border-light);
   color: var(--text-body);
-  margin-block-start: auto;
+  margin-block-start: 5rem;
+  padding-block: 4rem 2rem;
 }
 
 .footer-heading {
