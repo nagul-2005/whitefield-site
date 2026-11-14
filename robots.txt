@@ -1,6 +1,0 @@
-# Whitefield Trading Co. L.L.C.
-# Private trade catalogue - staging/preview confidentiality
-User-agent: *
-Disallow: /
-
-Sitemap: https://whitefield-trading.vercel.app/sitemap.xml

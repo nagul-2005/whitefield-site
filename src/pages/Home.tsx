@@ -1,0 +1,353 @@
+import React, { useEffect } from 'react';
+import { Link } from 'react-router-dom';
+import { ArrowRight, Globe, ShieldCheck, Clock, CircleDollarSign } from 'lucide-react';
+import { useProducts } from '../hooks/useProducts';
+import { ProductCard } from '../components/ProductCard';
+import { DISPLAY_CATEGORIES, CATEGORY_IMAGE_MAP } from '../config/site';
+import { useLanguage } from '../context/LanguageContext';
+
+export const Home: React.FC = () => {
+  const { t } = useLanguage();
+  const { products, brands, totalCount, brandCount, isLoading } = useProducts();
+
+  useEffect(() => {
+    document.title = 'Whitefield Trading | Electronics Supply & Trade Enquiries';
+    const metaDesc = document.querySelector('meta[name="description"]');
+    if (metaDesc) {
+      metaDesc.setAttribute(
+        'content',
+        'Explore a considered range of consumer electronics and accessories from Whitefield Trading Co. L.L.C., Dubai. Trade pricing & availability on request.'
+      );
+    }
+  }, []);
+
+  const firstEightBrands = brands.slice(0, 8);
+  const featuredList = products.slice(0, 8);
+
+  return (
+    <div className="flex flex-col gap-16 md:gap-24">
+      {/* 1. Hero Section */}
+      <section
+        className="relative overflow-hidden min-h-[590px] flex items-center bg-[#033D21]"
+        style={{
+          background: `linear-gradient(110deg, rgba(3,61,33,0.96) 0%, rgba(2,36,19,0.91) 55%, rgba(2,36,19,0.44) 100%)`,
+        }}
+      >
+        {/* Background photo with 25% opacity */}
+        <div className="absolute inset-0 z-0">
+          <img
+            src="/assets/laptop.webp"
+            alt="Electronics supply hero background"
+            className="w-full h-full object-cover opacity-25"
+            width={1440}
+            height={800}
+          />
+        </div>
+
+        {/* Content Container */}
+        <div className="relative z-10 max-w-site mx-auto px-4 sm:px-6 py-16 md:py-24 w-full">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+            {/* Left 7/12: Text Column */}
+            <div className="lg:col-span-7 flex flex-col gap-6 text-white animate-hero-fade-rise">
+              <span className="text-[12px] uppercase font-bold tracking-[0.2em] text-[#F2C777]">
+                Dubai · Distribution · Trade supply
+              </span>
+
+              <h1 className="font-heading font-bold text-4xl sm:text-5xl lg:text-[60px] leading-[1.08] tracking-tight text-white">
+                Trusted technology supply, built around your business.
+              </h1>
+
+              <p className="text-white/80 text-base sm:text-lg leading-relaxed max-w-2xl">
+                Explore a considered range of electronics and accessories. Share what you need and our Dubai-based team can help with availability and trade pricing.
+              </p>
+
+              {/* Action Buttons */}
+              <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
+                <Link
+                  to="/products"
+                  className="px-7 py-3.5 rounded-full bg-[#E0A950] hover:bg-[#F2C777] text-[#022413] font-semibold text-sm flex items-center justify-center gap-2 transition-all shadow-md"
+                  data-testid="hero-browse-btn"
+                >
+                  <span>{t.browseCatalogue}</span>
+                  <ArrowRight className="w-4 h-4" />
+                </Link>
+
+                <Link
+                  to="/contact"
+                  className="px-7 py-3.5 rounded-full border border-white/60 hover:border-white hover:bg-white/10 text-white font-semibold text-sm flex items-center justify-center transition-all"
+                  data-testid="hero-quote-btn"
+                >
+                  {t.requestQuote}
+                </Link>
+              </div>
+
+              {/* Three small stats with gold dots */}
+              <div className="flex flex-wrap items-center gap-6 pt-4 text-xs sm:text-sm text-white/80">
+                {isLoading ? (
+                  <span>Loading catalogue...</span>
+                ) : (
+                  <>
+                    <div className="flex items-center gap-2">
+                      <span className="w-2 h-2 rounded-full bg-[#E0A950]"></span>
+                      <span className="font-medium">{totalCount} catalog items</span>
+                    </div>
+                    <div className="flex items-center gap-2">
+                      <span className="w-2 h-2 rounded-full bg-[#E0A950]"></span>
+                      <span className="font-medium">{DISPLAY_CATEGORIES.length} merged categories</span>
+                    </div>
+                    <div className="flex items-center gap-2">
+                      <span className="w-2 h-2 rounded-full bg-[#E0A950]"></span>
+                      <span className="font-medium">{brandCount} brands</span>
+                    </div>
+                  </>
+                )}
+              </div>
+            </div>
+
+            {/* Right 5/12: Image & Frosted Glass Frame */}
+            <div className="lg:col-span-5 relative flex justify-center lg:justify-end">
+              {/* Thin gold circle outline behind top-left */}
+              <div className="absolute -top-6 -start-6 w-36 h-36 rounded-full border border-[#E0A950]/40 pointer-events-none hidden sm:block"></div>
+
+              {/* Frosted Glass Frame */}
+              <div className="relative rounded-[28px] overflow-hidden p-2 sm:p-3 bg-white/10 backdrop-blur-md border border-white/20 shadow-2xl max-w-md w-full">
+                <div className="relative rounded-[22px] overflow-hidden aspect-[4/3] sm:aspect-square bg-[#022413]">
+                  <img
+                    src="/assets/camera.webp"
+                    alt="Featured imaging and professional tech"
+                    className="w-full h-full object-cover"
+                    width={500}
+                    height={500}
+                  />
+
+                  {/* Dark overlay card at bottom */}
+                  <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#022413]/95 via-[#022413]/80 to-transparent p-5 text-white">
+                    <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#F2C777] block mb-1">
+                      A better way to source
+                    </span>
+                    <p className="text-sm font-medium text-white/95">
+                      Consumer electronics, made straightforward.
+                    </p>
+                  </div>
+                </div>
+
+                {/* White floating badge at bottom-left (hidden on mobile) */}
+                <div className="hidden sm:flex absolute bottom-6 start-6 bg-white text-[#0B1D14] px-4 py-2.5 rounded-xl shadow-lg items-center gap-3 border border-[#E5EBE7]">
+                  <div className="w-8 h-8 rounded-lg bg-[#E8F4EC] flex items-center justify-center text-[#033D21]">
+                    <Globe className="w-4 h-4" />
+                  </div>
+                  <div>
+                    <span className="text-[10px] uppercase font-bold text-[#5C7065] tracking-wider block">Regional hub</span>
+                    <span className="text-xs font-bold text-[#033D21]">Dubai, UAE</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 2. Brands Strip */}
+      <section className="bg-white border-y border-[#E5EBE7] py-8">
+        <div className="max-w-site mx-auto px-4 sm:px-6 flex flex-col md:flex-row items-center justify-between gap-6">
+          <span className="text-[12px] uppercase font-bold tracking-[0.2em] text-[#9C6B1B] shrink-0">
+            Brands in the catalogue
+          </span>
+          <div className="flex flex-wrap items-center justify-center md:justify-end gap-x-8 gap-y-3">
+            {firstEightBrands.map((b) => (
+              <span key={b} className="font-heading font-semibold text-base sm:text-lg text-[#5C7065] hover:text-[#033D21] transition-colors">
+                {b}
+              </span>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 3. Shop by Category */}
+      <section className="max-w-site mx-auto px-4 sm:px-6 w-full">
+        <div className="flex items-end justify-between mb-8">
+          <div>
+            <span className="text-[12px] uppercase font-bold tracking-[0.2em] text-[#9C6B1B] block mb-2">
+              Explore the range
+            </span>
+            <h2 className="font-heading font-bold text-3xl sm:text-4xl text-[#0B1D14]">
+              Shop by category
+            </h2>
+          </div>
+          <Link
+            to="/products"
+            className="text-sm font-semibold text-[#033D21] hover:text-[#07532D] flex items-center gap-1 group transition-colors"
+            data-testid="category-all-link"
+          >
+            <span>{t.allProducts}</span>
+            <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
+          </Link>
+        </div>
+
+        {/* 9 Category Tiles: 2 cols on mobile (1st spans 2 cols), 3 on tablet, 4 on desktop */}
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-6">
+          {DISPLAY_CATEGORIES.map((cat, idx) => {
+            const isFirst = idx === 0;
+            const tileImg = CATEGORY_IMAGE_MAP[cat];
+
+            return (
+              <Link
+                key={cat}
+                to={`/products?category=${encodeURIComponent(cat)}`}
+                className={`relative group overflow-hidden rounded-[20px] min-h-[144px] sm:min-h-[160px] flex items-end p-5 bg-[#033D21] border border-[#E5EBE7] shadow-sm product-card-hover ${
+                  isFirst ? 'col-span-2 md:col-span-1' : ''
+                }`}
+                data-testid={`category-tile-${cat.toLowerCase().replace(/[^a-z0-9]/g, '-')}`}
+              >
+                {/* Background Image at 65% opacity */}
+                <img
+                  src={tileImg}
+                  alt={`${cat} category`}
+                  loading="lazy"
+                  width={320}
+                  height={180}
+                  className="absolute inset-0 w-full h-full object-cover opacity-65 img-zoom"
+                />
+
+                {/* Dark gradient overlay from bottom */}
+                <div className="absolute inset-0 bg-gradient-to-t from-[#022413]/90 via-[#022413]/40 to-transparent"></div>
+
+                {/* Category Name at bottom-left */}
+                <div className="relative z-10">
+                  <h3 className="font-heading font-semibold text-lg sm:text-xl text-white group-hover:text-[#F2C777] transition-colors">
+                    {cat}
+                  </h3>
+                </div>
+              </Link>
+            );
+          })}
+        </div>
+      </section>
+
+      {/* 4. Featured Products Band */}
+      <section className="bg-[#F0F4F1] py-16 sm:py-20 border-y border-[#E5EBE7]">
+        <div className="max-w-site mx-auto px-4 sm:px-6 w-full">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+            <div>
+              <span className="text-[12px] uppercase font-bold tracking-[0.2em] text-[#9C6B1B] block mb-2">
+                A considered selection
+              </span>
+              <h2 className="font-heading font-bold text-3xl sm:text-4xl text-[#0B1D14] mb-1">
+                Featured products
+              </h2>
+              <p className="text-sm text-[#5C7065]">
+                Price on request · Enquire for current availability
+              </p>
+            </div>
+            <Link
+              to="/products"
+              className="text-sm font-semibold text-[#033D21] hover:text-[#07532D] flex items-center gap-1 group transition-colors self-start sm:self-auto"
+              data-testid="featured-all-link"
+            >
+              <span>View full catalogue</span>
+              <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
+            </Link>
+          </div>
+
+          {/* 8 Featured product cards: 1 col on mobile, 2 on tablet, 4 on desktop */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            {featuredList.map((product) => (
+              <ProductCard key={product.sku} product={product} />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 5. Why Whitefield */}
+      <section className="max-w-site mx-auto px-4 sm:px-6 w-full">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          {/* Left Column (5/12) */}
+          <div className="lg:col-span-5 flex flex-col gap-4">
+            <span className="text-[12px] uppercase font-bold tracking-[0.2em] text-[#9C6B1B]">
+              Why Whitefield
+            </span>
+            <h2 className="font-heading font-bold text-3xl sm:text-4xl text-[#0B1D14] leading-tight">
+              A dependable source for the products your customers want.
+            </h2>
+            <p className="text-[#5C7065] text-base leading-relaxed">
+              From first enquiry to supply planning, connect with a team focused on practical trade relationships and a broad electronics range.
+            </p>
+          </div>
+
+          {/* Right Column (7/12) - 3 White Cards */}
+          <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-3 gap-5">
+            <div className="bg-white p-6 rounded-[20px] border border-[#E5EBE7] shadow-xs flex flex-col gap-3">
+              <div className="w-11 h-11 rounded-xl bg-[#E8F4EC] flex items-center justify-center text-[#033D21]">
+                <ShieldCheck className="w-5 h-5" />
+              </div>
+              <h3 className="font-heading font-bold text-lg text-[#0B1D14]">
+                Genuine products
+              </h3>
+              <p className="text-xs sm:text-sm text-[#5C7065] leading-relaxed">
+                A curated range from established consumer electronics brands.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-[20px] border border-[#E5EBE7] shadow-xs flex flex-col gap-3">
+              <div className="w-11 h-11 rounded-xl bg-[#E8F4EC] flex items-center justify-center text-[#033D21]">
+                <Clock className="w-5 h-5" />
+              </div>
+              <h3 className="font-heading font-bold text-lg text-[#0B1D14]">
+                UAE stock enquiries
+              </h3>
+              <p className="text-xs sm:text-sm text-[#5C7065] leading-relaxed">
+                Ask the Dubai-based team about current availability and lead times.
+              </p>
+            </div>
+
+            <div className="bg-white p-6 rounded-[20px] border border-[#E5EBE7] shadow-xs flex flex-col gap-3">
+              <div className="w-11 h-11 rounded-xl bg-[#E8F4EC] flex items-center justify-center text-[#033D21]">
+                <CircleDollarSign className="w-5 h-5" />
+              </div>
+              <h3 className="font-heading font-bold text-lg text-[#0B1D14]">
+                Trade pricing
+              </h3>
+              <p className="text-xs sm:text-sm text-[#5C7065] leading-relaxed">
+                Request a quote for the quantities and products your business needs.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 6. Enquiry Banner */}
+      <section className="max-w-site mx-auto px-4 sm:px-6 w-full">
+        <div className="rounded-[28px] sm:rounded-[32px] bg-[#033D21] text-white p-8 sm:p-12 lg:p-16 relative overflow-hidden shadow-xl">
+          <div className="max-w-2xl flex flex-col gap-5 relative z-10">
+            <span className="text-[12px] uppercase font-bold tracking-[0.2em] text-[#F2C777]">
+              Start a conversation
+            </span>
+            <h2 className="font-heading font-bold text-3xl sm:text-4xl text-white leading-tight">
+              Need a specific product or a trade quote?
+            </h2>
+            <p className="text-white/80 text-base leading-relaxed">
+              Tell us what you are sourcing and the team can follow up on availability and pricing.
+            </p>
+            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
+              <Link
+                to="/contact"
+                className="px-7 py-3.5 rounded-full bg-[#E0A950] hover:bg-[#F2C777] text-[#022413] font-semibold text-sm flex items-center justify-center transition-all shadow-md"
+                data-testid="banner-quote-btn"
+              >
+                {t.requestQuote}
+              </Link>
+              <Link
+                to="/about"
+                className="px-7 py-3.5 rounded-full border border-white/60 hover:border-white hover:bg-white/10 text-white font-semibold text-sm flex items-center justify-center gap-1.5 transition-all"
+                data-testid="banner-about-btn"
+              >
+                <span>About Whitefield</span>
+                <ArrowRight className="w-4 h-4" />
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+};
