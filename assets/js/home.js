@@ -106,27 +106,38 @@ class HomeApp {
     container.innerHTML = chipsHtml;
   }
 
-  // Section 3: Shop by Category (10 unified tiles with inline SVGs and counts)
+  // Section 3: Shop by Category (10 unified tiles with photography overlay and counts)
   renderCategoryTiles() {
     const grid = document.getElementById('category-tiles-grid');
     if (!grid) return;
 
     const tilesHtml = this.categories.map(c => {
       const iconSvg = CATEGORY_SVGS[c.slug] || CATEGORY_SVGS.audio;
+      const catImg = `assets/img/products/cat-${c.slug}.webp`;
       return `
-        <a href="products.html?category=${encodeURIComponent(c.slug)}" class="category-tile card card-interactive">
-          <div class="category-tile-icon-wrap">
-            ${iconSvg}
-          </div>
-          <div class="category-tile-info">
-            <h3 class="category-tile-title">${escapeHtml(c.name)}</h3>
-            <span class="category-tile-count">${c.count} Products</span>
+        <a href="products.html?category=${encodeURIComponent(c.slug)}" class="group relative min-h-[140px] overflow-hidden rounded-2xl bg-[#033D21] category-tile card card-interactive flex flex-col justify-end p-4 shadow-sm hover:shadow-md transition-all">
+          <img 
+            src="${catImg}" 
+            alt="${escapeHtml(c.name)} category" 
+            loading="lazy" 
+            class="absolute inset-0 h-full w-full object-cover opacity-60 transition-transform duration-300 group-hover:scale-105"
+            data-category="${c.slug}"
+          >
+          <div class="absolute inset-0 bg-gradient-to-t from-[#022413]/90 via-[#022413]/25 to-transparent"></div>
+          <div class="relative z-10 category-tile-info">
+            <h3 class="font-heading text-base font-semibold text-white category-tile-title leading-snug">${escapeHtml(c.name)}</h3>
+            <span class="text-xs text-white/75 category-tile-count font-medium">${c.count} items</span>
           </div>
         </a>
       `;
     }).join('');
 
     grid.innerHTML = tilesHtml;
+
+    // Attach fallbacks
+    grid.querySelectorAll('img[data-category]').forEach(img => {
+      setupImageFallback(img, img.dataset.category);
+    });
   }
 
   // Section 4: Featured Products (where featured=true)

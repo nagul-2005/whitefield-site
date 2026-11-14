@@ -107,79 +107,81 @@ function renderHeader() {
   const waUrl = formatWhatsAppLink();
 
   header.innerHTML = `
-    <!-- Top Utility Bar (Tablet & Desktop) -->
-    <div class="site-topbar">
-      <div class="container site-topbar-inner">
-        <span class="topbar-tagline">${escapeHtml(en.topbarTagline)}</span>
-        <div class="topbar-contact">
-          <a href="tel:${escapeHtml(PHONE)}" class="topbar-link">
-            <span>${escapeHtml(en.phoneLabel)}:</span> <strong>${escapeHtml(PHONE)}</strong>
+    <!-- Top Utility Bar (Emergent #033D21 Deep Green Bar) -->
+    <div class="site-topbar bg-[#033D21] text-white">
+      <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-2 text-xs sm:px-6 site-topbar-inner">
+        <p class="tracking-wide text-white/85 topbar-tagline">
+          Dubai-based supply · Trade enquiries welcome
+        </p>
+        <div class="flex items-center gap-4 topbar-contact">
+          <a href="tel:${escapeHtml(PHONE)}" class="hidden sm:inline-flex items-center gap-1 text-white/80 hover:text-white topbar-link">
+            <span>Tel:</span> <strong>${escapeHtml(PHONE)}</strong>
           </a>
-          <span class="topbar-separator" aria-hidden="true">•</span>
-          <a href="mailto:${escapeHtml(EMAIL)}" class="topbar-link">
-            <span>${escapeHtml(en.emailLabel)}:</span> <strong>${escapeHtml(EMAIL)}</strong>
+          <span class="hidden sm:inline text-white/30 topbar-separator" aria-hidden="true">•</span>
+          <a href="mailto:${escapeHtml(EMAIL)}" class="hidden md:inline-flex items-center gap-1 text-white/80 hover:text-white topbar-link">
+            <span>Email:</span> <strong>${escapeHtml(EMAIL)}</strong>
+          </a>
+          <span class="hidden md:inline text-white/30 topbar-separator" aria-hidden="true">•</span>
+          <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="font-semibold text-[#F2C777] hover:text-white">
+            WhatsApp <span class="hidden sm:inline">trade desk</span>
           </a>
         </div>
       </div>
     </div>
 
-    <!-- Main Navigation Bar -->
-    <div class="site-nav-bar">
-      <div class="container site-nav-inner">
+    <!-- Main Frosted Glass Navigation Bar -->
+    <div class="site-nav-bar border-b border-[#033D21]/10 bg-white/95 shadow-sm backdrop-blur-xl">
+      <div class="mx-auto flex max-w-7xl items-center gap-3 px-4 py-3 sm:px-6 lg:gap-8 site-nav-inner">
         <!-- Brand Logo -->
-        <a href="index.html" class="site-logo" aria-label="${escapeHtml(en.companyName)} Home">
+        <a href="index.html" class="shrink-0 site-logo" aria-label="${escapeHtml(en.companyName)} Home">
           <picture>
             <source srcset="assets/logo/logo-header.webp 1x, assets/logo/logo-header@2x.webp 2x" type="image/webp">
-            <img src="assets/logo/logo-header.png" srcset="assets/logo/logo-header@2x.png 2x" alt="${escapeHtml(en.companyName)}" width="220" height="43">
+            <img class="h-9 w-auto sm:h-11" src="assets/logo/logo-header.png" srcset="assets/logo/logo-header@2x.png 2x" alt="${escapeHtml(en.companyName)}" width="220" height="43">
           </picture>
         </a>
 
-        <!-- Desktop Search Box -->
-        <form action="products.html" method="GET" class="header-search-form" role="search">
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden items-center gap-6 lg:flex nav-desktop" aria-label="Primary Navigation">
+          <ul class="flex items-center gap-6 nav-links" style="list-style: none; margin: 0; padding: 0;">
+            <li><a href="index.html" class="text-sm font-semibold text-[#32483B] hover:text-[#033D21] transition-colors nav-link ${current === 'home' ? 'text-[#033D21] font-bold active' : ''}" ${current === 'home' ? 'aria-current="page"' : ''}>${escapeHtml(en.home)}</a></li>
+            <li><a href="products.html" class="text-sm font-semibold text-[#32483B] hover:text-[#033D21] transition-colors nav-link ${current === 'products' ? 'text-[#033D21] font-bold active' : ''}" ${current === 'products' ? 'aria-current="page"' : ''}>${escapeHtml(en.products)}</a></li>
+            <li><a href="about.html" class="text-sm font-semibold text-[#32483B] hover:text-[#033D21] transition-colors nav-link ${current === 'about' ? 'text-[#033D21] font-bold active' : ''}" ${current === 'about' ? 'aria-current="page"' : ''}>${escapeHtml(en.about)}</a></li>
+            <li><a href="contact.html" class="text-sm font-semibold text-[#32483B] hover:text-[#033D21] transition-colors nav-link ${current === 'contact' ? 'text-[#033D21] font-bold active' : ''}" ${current === 'contact' ? 'aria-current="page"' : ''}>${escapeHtml(en.contact)}</a></li>
+          </ul>
+        </nav>
+
+        <!-- Desktop Search Box (Pill shape with focus ring) -->
+        <form action="products.html" method="GET" class="ms-auto hidden min-w-0 max-w-sm flex-1 items-center rounded-full border border-[#E5EBE7] bg-[#F9FBF9] px-4 focus-within:border-[#E0A950] focus-within:ring-2 focus-within:ring-[#E0A950]/20 sm:flex header-search-form" role="search">
           <label for="header-search-input" class="visually-hidden">${escapeHtml(en.searchAriaLabel)}</label>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="shrink-0 text-[#5C7065]"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
           <input 
             type="search" 
             id="header-search-input" 
             name="q" 
-            class="header-search-input" 
+            class="w-full bg-transparent px-3 py-2 text-sm outline-none placeholder:text-[#829087] text-[#0B1D14] header-search-input" 
             placeholder="${escapeHtml(en.searchPlaceholder)}"
             autocomplete="off"
             aria-label="${escapeHtml(en.searchAriaLabel)}"
           >
-          <button type="submit" class="header-search-btn" aria-label="${escapeHtml(en.searchButton)}">
-            ${ICONS.search}
+          <button type="submit" class="rounded-full p-1 text-[#033D21] hover:bg-[#E8F4EC] transition-colors header-search-btn" aria-label="${escapeHtml(en.searchButton)}">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
           </button>
         </form>
 
-        <!-- Desktop Navigation Links -->
-        <nav class="nav-desktop" aria-label="Primary Navigation">
-          <ul class="nav-links">
-            <li><a href="index.html" class="nav-link ${current === 'home' ? 'active' : ''}" ${current === 'home' ? 'aria-current="page"' : ''}>${escapeHtml(en.home)}</a></li>
-            <li><a href="products.html" class="nav-link ${current === 'products' ? 'active' : ''}" ${current === 'products' ? 'aria-current="page"' : ''}>${escapeHtml(en.products)}</a></li>
-            <li><a href="about.html" class="nav-link ${current === 'about' ? 'active' : ''}" ${current === 'about' ? 'aria-current="page"' : ''}>${escapeHtml(en.about)}</a></li>
-            <li><a href="contact.html" class="nav-link ${current === 'contact' ? 'active' : ''}" ${current === 'contact' ? 'aria-current="page"' : ''}>${escapeHtml(en.contact)}</a></li>
-          </ul>
-        </nav>
-
-        <!-- Header Actions: WhatsApp & Mobile Toggles -->
-        <div class="header-actions">
-          <a href="${waUrl}" class="btn btn-whatsapp btn-sm header-wa-btn" target="_blank" rel="noopener noreferrer">
+        <!-- Header Actions: WhatsApp CTA pill & Mobile Toggles -->
+        <div class="flex items-center gap-2 header-actions">
+          <a href="${waUrl}" class="hidden sm:inline-flex items-center gap-2 rounded-full bg-[#033D21] px-5 py-2.5 text-xs font-bold text-white hover:bg-[#065B33] transition-colors header-wa-btn" target="_blank" rel="noopener noreferrer">
             ${ICONS.whatsapp}
             <span>${escapeHtml(en.whatsappEnquiry)}</span>
           </a>
 
-          <!-- Mobile Search Toggle -->
-          <button type="button" class="header-icon-btn mobile-search-toggle" aria-expanded="false" aria-label="${escapeHtml(en.toggleSearch)}">
-            ${ICONS.search}
-          </button>
-
           <!-- Mobile Direct WhatsApp Icon Link -->
-          <a href="${waUrl}" class="header-icon-btn mobile-wa-link" target="_blank" rel="noopener noreferrer" aria-label="${escapeHtml(en.whatsappDirectChat)}">
+          <a href="${waUrl}" class="header-icon-btn mobile-wa-link sm:hidden rounded-full p-2 text-[#25D366] hover:bg-[#E8F4EC]" target="_blank" rel="noopener noreferrer" aria-label="${escapeHtml(en.whatsappDirectChat)}">
             ${ICONS.whatsapp}
           </a>
 
           <!-- Accessible Hamburger Toggle Button -->
-          <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="${escapeHtml(en.toggleMenu)}">
+          <button type="button" class="nav-toggle ms-auto rounded-lg p-2 text-[#033D21] hover:bg-[#E8F4EC] lg:hidden" aria-expanded="false" aria-controls="mobile-drawer" aria-label="${escapeHtml(en.toggleMenu)}">
             <span class="nav-toggle-icon nav-toggle-open">${ICONS.hamburger}</span>
             <span class="nav-toggle-icon nav-toggle-close" style="display: none;">${ICONS.close}</span>
           </button>
@@ -371,82 +373,89 @@ async function renderFooter() {
     .join('');
 
   footer.innerHTML = `
-    <div class="container">
-      <div class="footer-main-grid">
-        <!-- Column 1: Brand & Bio -->
-        <div class="footer-col footer-col-brand">
-          <div style="margin-block-end: var(--space-sm);">
-            <picture>
-              <source srcset="assets/logo/logo-footer.webp 1x, assets/logo/logo-footer@2x.webp 2x" type="image/webp">
-              <img src="assets/logo/logo-footer.png" srcset="assets/logo/logo-footer@2x.png 2x" alt="${escapeHtml(en.companyName)}" width="200" height="39">
-            </picture>
-          </div>
-          <p class="footer-blurb">${escapeHtml(en.companyBlurb)}</p>
-          
-          <!-- Social Links -->
-          <div class="footer-social-wrap" style="margin-block-start: var(--space-md);">
-            <ul class="social-links" aria-label="Social Media Links">
-              <li>
-                <a href="${escapeHtml(SOCIAL.instagram)}" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
-                  ${ICONS.instagram}
-                </a>
-              </li>
-              <li>
-                <a href="${escapeHtml(SOCIAL.facebook)}" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
-                  ${ICONS.facebook}
-                </a>
-              </li>
-              <li>
-                <a href="${escapeHtml(SOCIAL.linkedin)}" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-                  ${ICONS.linkedin}
-                </a>
-              </li>
-              <li>
-                <a href="${waUrl}" class="social-link social-link-wa" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
-                  ${ICONS.whatsapp}
-                </a>
-              </li>
-            </ul>
-          </div>
+    <div class="mx-auto grid max-w-7xl gap-10 px-4 py-12 sm:px-6 md:grid-cols-2 lg:grid-cols-4 lg:gap-8">
+      <!-- Column 1: Brand & Bio -->
+      <div class="footer-col footer-col-brand lg:col-span-1">
+        <div class="mb-5">
+          <picture>
+            <source srcset="assets/logo/logo-footer.webp 1x, assets/logo/logo-footer@2x.webp 2x" type="image/webp">
+            <img src="assets/logo/logo-footer.png" srcset="assets/logo/logo-footer@2x.png 2x" alt="${escapeHtml(en.companyName)}" width="200" height="39" class="h-10 w-auto">
+          </picture>
         </div>
-
-        <!-- Column 2: 10 Product Categories -->
-        <div class="footer-col footer-col-cats">
-          <h4>${escapeHtml(en.categoriesTitle)}</h4>
-          <ul class="footer-category-grid">
-            ${categoryLinksHtml}
+        <p class="max-w-xs text-sm leading-6 text-white/75 footer-blurb">
+          A Dubai-based trading and distribution partner for consumer electronics and accessories.
+        </p>
+        
+        <!-- Social Links -->
+        <div class="mt-5 footer-social-wrap">
+          <ul class="flex items-center gap-3 social-links" aria-label="Social Media Links" style="list-style: none; margin: 0; padding: 0;">
+            <li>
+              <a href="${escapeHtml(SOCIAL.instagram)}" class="text-white/70 hover:text-[#F2C777] transition-colors social-link" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                ${ICONS.instagram}
+              </a>
+            </li>
+            <li>
+              <a href="${escapeHtml(SOCIAL.facebook)}" class="text-white/70 hover:text-[#F2C777] transition-colors social-link" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                ${ICONS.facebook}
+              </a>
+            </li>
+            <li>
+              <a href="${escapeHtml(SOCIAL.linkedin)}" class="text-white/70 hover:text-[#F2C777] transition-colors social-link" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                ${ICONS.linkedin}
+              </a>
+            </li>
+            <li>
+              <a href="${waUrl}" class="text-white/70 hover:text-[#F2C777] transition-colors social-link social-link-wa" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                ${ICONS.whatsapp}
+              </a>
+            </li>
           </ul>
-        </div>
-
-        <!-- Column 3: Quick Links & Contact -->
-        <div class="footer-col footer-col-info">
-          <h4>${escapeHtml(en.quickLinksTitle)}</h4>
-          <ul class="footer-links" style="margin-block-end: var(--space-md);">
-            <li><a href="index.html" class="footer-link">${escapeHtml(en.home)}</a></li>
-            <li><a href="products.html" class="footer-link">${escapeHtml(en.products)}</a></li>
-            <li><a href="about.html" class="footer-link">${escapeHtml(en.about)}</a></li>
-            <li><a href="contact.html" class="footer-link">${escapeHtml(en.contact)}</a></li>
-          </ul>
-
-          <h4>${escapeHtml(en.contactTitle)}</h4>
-          <address class="footer-address">
-            <p>${escapeHtml(en.addressValue)}</p>
-            <p style="margin-block-start: var(--space-xs);">
-              <strong>Tel:</strong> <a href="tel:${escapeHtml(PHONE)}" class="footer-link">${escapeHtml(PHONE)}</a><br>
-              <strong>Email:</strong> <a href="mailto:${escapeHtml(EMAIL)}" class="footer-link">${escapeHtml(EMAIL)}</a>
-            </p>
-          </address>
         </div>
       </div>
 
-      <!-- Footer Bottom Bar -->
-      <div class="footer-bottom-bar">
+      <!-- Column 2: Quick Links (Explore) -->
+      <div class="footer-col footer-col-info">
+        <h3 class="mb-4 font-heading text-lg font-semibold text-white">${escapeHtml(en.quickLinksTitle || 'Explore')}</h3>
+        <ul class="space-y-2 text-sm text-white/75 footer-links" style="list-style: none; margin: 0; padding: 0;">
+          <li><a href="index.html" class="hover:text-[#F2C777] transition-colors footer-link">${escapeHtml(en.home)}</a></li>
+          <li><a href="products.html" class="hover:text-[#F2C777] transition-colors footer-link">${escapeHtml(en.products)}</a></li>
+          <li><a href="about.html" class="hover:text-[#F2C777] transition-colors footer-link">${escapeHtml(en.about)}</a></li>
+          <li><a href="contact.html" class="hover:text-[#F2C777] transition-colors footer-link">${escapeHtml(en.contact)}</a></li>
+          <li><a href="sitemap.xml" class="hover:text-[#F2C777] transition-colors footer-link">Sitemap</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3: 10 Product Categories -->
+      <div class="footer-col footer-col-cats">
+        <h3 class="mb-4 font-heading text-lg font-semibold text-white">${escapeHtml(en.categoriesTitle || 'Categories')}</h3>
+        <ul class="grid grid-cols-2 gap-x-3 gap-y-2 text-sm text-white/75 footer-category-grid" style="list-style: none; margin: 0; padding: 0;">
+          ${categoryLinksHtml}
+        </ul>
+      </div>
+
+      <!-- Column 4: Trade enquiries & Contact -->
+      <div class="footer-col footer-col-contact">
+        <h3 class="mb-4 font-heading text-lg font-semibold text-white">Trade enquiries</h3>
+        <address class="space-y-3 text-sm not-italic text-white/75 footer-address">
+          <p>Dubai, United Arab Emirates</p>
+          <p><a href="tel:${escapeHtml(PHONE)}" class="hover:text-[#F2C777] transition-colors text-white/80">${escapeHtml(PHONE)}</a></p>
+          <a href="mailto:${escapeHtml(EMAIL)}" class="block hover:text-[#F2C777] transition-colors text-white/80">${escapeHtml(EMAIL)}</a>
+          <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="mt-2 inline-flex items-center gap-2 rounded-full bg-[#25D366] px-4 py-2 font-semibold text-white hover:bg-[#20BD5A] transition-colors">
+            ${ICONS.whatsapp}
+            <span>WhatsApp us</span>
+          </a>
+        </address>
+      </div>
+    </div>
+
+    <!-- Footer Bottom Bar -->
+    <div class="border-t border-white/15">
+      <div class="mx-auto flex max-w-7xl flex-col gap-2 px-4 py-4 text-xs text-white/60 sm:px-6 sm:flex-row sm:items-center sm:justify-between footer-bottom-bar">
         <p>&copy; ${currentYear} ${escapeHtml(en.copyright)}</p>
-        <div class="footer-bottom-end">
-          <span class="text-subtle">${escapeHtml(en.privateNotice)}</span>
-          <button type="button" class="back-to-top" aria-label="${escapeHtml(en.backToTop)}">
+        <div class="flex items-center gap-4 footer-bottom-end">
+          <span class="text-white/60">${escapeHtml(en.privateNotice)}</span>
+          <button type="button" class="back-to-top text-white/60 hover:text-white" aria-label="${escapeHtml(en.backToTop)}">
             <span>${escapeHtml(en.backToTop)}</span>
-            ${ICONS.arrowUp}
           </button>
         </div>
       </div>

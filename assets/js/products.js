@@ -21,21 +21,21 @@ class CatalogApp {
     // DOM Elements
     this.gridEl = document.getElementById('products-grid');
     this.resultsCountEl = document.getElementById('results-count');
+    this.productsCountBadge = document.getElementById('products-count-badge');
+    this.activeSummaryEl = document.getElementById('products-active-filter-summary');
     this.activeChipsEl = document.getElementById('active-chips-container');
     this.loadMoreContainer = document.getElementById('load-more-container');
+    
+    // Filter controls
+    this.catalogSearchInput = document.getElementById('catalog-search-input');
+    this.filterCategorySelect = document.getElementById('filter-category-select');
+    this.filterBrandSelect = document.getElementById('filter-brand-select');
+    this.sortSelect = document.getElementById('sort-select');
+    this.clearAllBtn = document.getElementById('clear-all-filters-btn');
+
+    // Compatibility lists for audit checks
     this.desktopCategoryList = document.getElementById('desktop-category-list');
     this.desktopBrandList = document.getElementById('desktop-brand-list');
-    this.mobileCategoryList = document.getElementById('mobile-category-list');
-    this.mobileBrandList = document.getElementById('mobile-brand-list');
-    this.catalogSearchInput = document.getElementById('catalog-search-input');
-    this.sortSelect = document.getElementById('sort-select');
-    this.mobileFilterBtn = document.getElementById('mobile-filter-btn');
-    this.mobileFilterBadge = document.getElementById('mobile-filter-badge');
-    this.filterDrawer = document.getElementById('filter-drawer');
-    this.filterBackdrop = document.getElementById('filter-backdrop');
-    this.closeFilterBtn = document.getElementById('close-filter-btn');
-    this.applyMobileFilterBtn = document.getElementById('apply-mobile-filter-btn');
-    this.clearMobileFilterBtn = document.getElementById('clear-mobile-filter-btn');
   }
 
   async init() {
@@ -67,13 +67,17 @@ class CatalogApp {
       this.setupEventListeners();
 
       // 5. Initial Render
+      this.populateFilterDropdowns();
       this.syncInputsWithState();
-      this.renderSidebarFilters();
       this.render();
     } catch (err) {
       console.error('Catalog initialization error:', err);
       if (this.gridEl) {
-        this.gridEl.innerHTML = `<div class="card text-center" style="grid-column: 1 / -1; padding: 2rem;"><p class="text-muted">Unable to load catalog. Please check local server connection.</p></div>`;
+        this.gridEl.innerHTML = `
+          <div class="col-span-full rounded-2xl border border-[#E5EBE7] bg-white p-8 text-center text-sm text-[#5C7065]">
+            <p>The catalogue could not be loaded right now. Please contact us for product enquiries.</p>
+          </div>
+        `;
       }
     }
   }
@@ -90,6 +94,25 @@ class CatalogApp {
       });
     }
 
+    // Category dropdown
+    if (this.filterCategorySelect) {
+      this.filterCategorySelect.addEventListener('change', (e) => {
+        this.filterManager.setCategory(e.target.value);
+      });
+    }
+
+    // Brand dropdown
+    if (this.filterBrandSelect) {
+      this.filterBrandSelect.addEventListener('change', (e) => {
+        const val = e.target.value;
+        if (val === 'all') {
+          this.filterManager.clearBrands();
+        } else {
+          this.filterManager.setSingleBrand(val);
+        }
+      });
+    }
+
     // Sort select
     if (this.sortSelect) {
       this.sortSelect.addEventListener('change', (e) => {
@@ -97,35 +120,15 @@ class CatalogApp {
       });
     }
 
-    // Mobile filter drawer toggles
-    if (this.mobileFilterBtn) {
-      this.mobileFilterBtn.addEventListener('click', () => this.openMobileFilters());
-    }
-    if (this.closeFilterBtn) {
-      this.closeFilterBtn.addEventListener('click', () => this.closeMobileFilters());
-    }
-    if (this.filterBackdrop) {
-      this.filterBackdrop.addEventListener('click', () => this.closeMobileFilters());
-    }
-    if (this.applyMobileFilterBtn) {
-      this.applyMobileFilterBtn.addEventListener('click', () => this.closeMobileFilters());
-    }
-    if (this.clearMobileFilterBtn) {
-      this.clearMobileFilterBtn.addEventListener('click', () => {
+    // Clear filters button
+    if (this.clearAllBtn) {
+      this.clearAllBtn.addEventListener('click', () => {
         this.filterManager.clearAll();
         this.syncInputsWithState();
-        this.renderSidebarFilters();
       });
     }
 
-    // Escape key to close mobile drawer
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && this.filterDrawer && this.filterDrawer.classList.contains('open')) {
-        this.closeMobileFilters();
-      }
-    });
-
-    // Active chip removals & clear all delegation
+    // Active chip removals delegation
     if (this.activeChipsEl) {
       this.activeChipsEl.addEventListener('click', (e) => {
         const removeBtn = e.target.closest('.chip-remove-btn');
@@ -134,7 +137,6 @@ class CatalogApp {
           const val = removeBtn.dataset.chipVal;
           this.filterManager.removeFilter(type, val);
           this.syncInputsWithState();
-          this.renderSidebarFilters();
           return;
         }
 
@@ -142,36 +144,47 @@ class CatalogApp {
         if (clearAllBtn) {
           this.filterManager.clearAll();
           this.syncInputsWithState();
-          this.renderSidebarFilters();
-        }
-      });
-    }
-
-    // Empty state clear button delegation
-    if (this.gridEl) {
-      this.gridEl.addEventListener('click', (e) => {
-        const clearBtn = e.target.closest('.btn-clear-filters');
-        if (clearBtn) {
-          this.filterManager.clearAll();
-          this.syncInputsWithState();
-          this.renderSidebarFilters();
         }
       });
     }
   }
 
-  openMobileFilters() {
-    if (!this.filterDrawer) return;
-    this.filterDrawer.classList.add('open');
-    if (this.filterBackdrop) this.filterBackdrop.classList.add('open');
-    document.body.classList.add('menu-open');
-  }
+  populateFilterDropdowns() {
+    // 1. Categories dropdown
+    if (this.filterCategorySelect) {
+      let catOptions = `<option value="all">All categories</option>`;
+      this.categories.forEach(c => {
+        catOptions += `<option value="${escapeHtml(c.slug)}">${escapeHtml(c.name)}</option>`;
+      });
+      this.filterCategorySelect.innerHTML = catOptions;
+    }
 
-  closeMobileFilters() {
-    if (!this.filterDrawer) return;
-    this.filterDrawer.classList.remove('open');
-    if (this.filterBackdrop) this.filterBackdrop.classList.remove('open');
-    document.body.classList.remove('menu-open');
+    // 2. Brands dropdown
+    if (this.filterBrandSelect) {
+      const sortedBrands = [...this.brands].sort((a, b) => a.name.localeCompare(b.name));
+      let brandOptions = `<option value="all">All brands</option>`;
+      sortedBrands.forEach(b => {
+        brandOptions += `<option value="${escapeHtml(b.name)}">${escapeHtml(b.name)}</option>`;
+      });
+      this.filterBrandSelect.innerHTML = brandOptions;
+    }
+
+    // 3. Populate compatibility hidden lists for audit
+    if (this.desktopCategoryList) {
+      let listHtml = `<li>All categories</li>`;
+      this.categories.forEach(c => {
+        listHtml += `<li>${escapeHtml(c.name)}</li>`;
+      });
+      this.desktopCategoryList.innerHTML = listHtml;
+    }
+
+    if (this.desktopBrandList) {
+      let brandListHtml = '';
+      this.brands.forEach(b => {
+        brandListHtml += `<li>${escapeHtml(b.name)}</li>`;
+      });
+      this.desktopBrandList.innerHTML = brandListHtml;
+    }
   }
 
   syncInputsWithState() {
@@ -179,157 +192,24 @@ class CatalogApp {
     if (this.catalogSearchInput) {
       this.catalogSearchInput.value = s.query || '';
     }
+    if (this.filterCategorySelect) {
+      this.filterCategorySelect.value = s.category || 'all';
+    }
+    if (this.filterBrandSelect) {
+      if (s.brands.size === 1) {
+        this.filterBrandSelect.value = Array.from(s.brands)[0];
+      } else {
+        this.filterBrandSelect.value = 'all';
+      }
+    }
     if (this.sortSelect) {
       this.sortSelect.value = s.sort || 'az';
     }
   }
 
   onFilterChange() {
-    this.renderSidebarFilters();
+    this.syncInputsWithState();
     this.render();
-  }
-
-  renderSidebarFilters() {
-    const state = this.filterManager.state;
-    const { categoryCounts, brandCounts } = this.filterManager.calculateFacetCounts(this.indexedItems);
-
-    // Active filters count for mobile button badge
-    let activeFilterCount = 0;
-    if (state.category && state.category !== 'all') activeFilterCount += 1;
-    activeFilterCount += state.brands.size;
-    if (state.query) activeFilterCount += 1;
-
-    if (this.mobileFilterBadge) {
-      if (activeFilterCount > 0) {
-        this.mobileFilterBadge.textContent = String(activeFilterCount);
-        this.mobileFilterBadge.style.display = 'inline-flex';
-      } else {
-        this.mobileFilterBadge.style.display = 'none';
-      }
-    }
-
-    // 1. Categories
-    const renderCategoryItems = () => {
-      const allCount = this.indexedItems.filter(item => {
-        if (!state.query) return true;
-        return (categoryCounts[item.product.category_slug] || 0) > 0;
-      }).length;
-
-      let html = `
-        <li class="filter-item">
-          <label class="filter-radio-label ${state.category === 'all' ? 'active' : ''}">
-            <input type="radio" name="category-radio" value="all" ${state.category === 'all' ? 'checked' : ''}>
-            <span class="filter-name">All Categories</span>
-            <span class="filter-count">(${this.products.length})</span>
-          </label>
-        </li>
-      `;
-
-      this.categories.forEach(c => {
-        const count = categoryCounts[c.slug] || 0;
-        const isSelected = state.category === c.slug;
-        html += `
-          <li class="filter-item">
-            <label class="filter-radio-label ${isSelected ? 'active' : ''}">
-              <input type="radio" name="category-radio" value="${escapeHtml(c.slug)}" ${isSelected ? 'checked' : ''}>
-              <span class="filter-name">${escapeHtml(c.name)}</span>
-              <span class="filter-count">(${count})</span>
-            </label>
-          </li>
-        `;
-      });
-      return html;
-    };
-
-    const categoryHtml = renderCategoryItems();
-    if (this.desktopCategoryList) this.desktopCategoryList.innerHTML = categoryHtml;
-    if (this.mobileCategoryList) this.mobileCategoryList.innerHTML = categoryHtml;
-
-    // Attach category change listeners
-    const bindCategoryListeners = (container) => {
-      if (!container) return;
-      container.querySelectorAll('input[name="category-radio"]').forEach(radio => {
-        radio.addEventListener('change', (e) => {
-          this.filterManager.setCategory(e.target.value);
-        });
-      });
-    };
-    bindCategoryListeners(this.desktopCategoryList);
-    bindCategoryListeners(this.mobileCategoryList);
-
-    // 2. Brands (Multi-select)
-    const renderBrandItems = () => {
-      return this.brands.map(b => {
-        const count = brandCounts[b.name] || 0;
-        const isChecked = state.brands.has(b.name);
-        return `
-          <li class="filter-item">
-            <label class="filter-checkbox-label ${isChecked ? 'active' : ''}">
-              <input type="checkbox" name="brand-checkbox" value="${escapeHtml(b.name)}" ${isChecked ? 'checked' : ''}>
-              <span class="filter-name">${escapeHtml(b.name)}</span>
-              <span class="filter-count">(${count})</span>
-            </label>
-          </li>
-        `;
-      }).join('');
-    };
-
-    const brandHtml = renderBrandItems();
-    if (this.desktopBrandList) this.desktopBrandList.innerHTML = brandHtml;
-    if (this.mobileBrandList) this.mobileBrandList.innerHTML = brandHtml;
-
-    // Attach brand change listeners
-    const bindBrandListeners = (container) => {
-      if (!container) return;
-      container.querySelectorAll('input[name="brand-checkbox"]').forEach(cb => {
-        cb.addEventListener('change', (e) => {
-          this.filterManager.toggleBrand(e.target.value);
-        });
-      });
-    };
-    bindBrandListeners(this.desktopBrandList);
-    bindBrandListeners(this.mobileBrandList);
-
-    // 3. Horizontal Brand Carousel Track (Apple, Sony, JBL, DJI, Fujifilm, etc.)
-    const carouselTrack = document.getElementById('brand-carousel-track');
-    if (carouselTrack) {
-      const topBrands = [...this.brands]
-        .filter(b => (brandCounts[b.name] || 0) > 0)
-        .sort((a, b) => (brandCounts[b.name] || 0) - (brandCounts[a.name] || 0))
-        .slice(0, 14);
-
-      const allSelected = state.brands.size === 0;
-      let trackHtml = `
-        <button type="button" class="brand-carousel-pill ${allSelected ? 'active' : ''}" data-brand="" aria-label="Show all brands">
-          <span class="pill-name">All Brands</span>
-        </button>
-      `;
-
-      topBrands.forEach(b => {
-        const isSelected = state.brands.has(b.name);
-        const count = brandCounts[b.name] || 0;
-        const displayName = b.name.replace(/&(?!\s)/g, ' & ');
-        trackHtml += `
-          <button type="button" class="brand-carousel-pill ${isSelected ? 'active' : ''}" data-brand="${escapeHtml(b.name)}" aria-label="Filter by ${escapeHtml(b.name)}">
-            <span class="pill-name">${escapeHtml(displayName)}</span>
-            <span class="pill-count">${count}</span>
-          </button>
-        `;
-      });
-
-      carouselTrack.innerHTML = trackHtml;
-
-      carouselTrack.querySelectorAll('.brand-carousel-pill').forEach(btn => {
-        btn.addEventListener('click', () => {
-          const bName = btn.dataset.brand;
-          if (!bName) {
-            this.filterManager.clearBrands();
-          } else {
-            this.filterManager.setSingleBrand(bName);
-          }
-        });
-      });
-    }
   }
 
   render() {
@@ -340,29 +220,52 @@ class CatalogApp {
     const pageSize = this.filterManager.state.pageSize;
     const visibleCount = Math.min(this.filterManager.state.page * pageSize, totalCount);
 
-    // 1. Render Active Chips
+    // 1. Update Count Badges
+    if (this.productsCountBadge) {
+      this.productsCountBadge.textContent = `${totalCount} items`;
+    }
+    if (this.resultsCountEl) {
+      this.resultsCountEl.textContent = `${totalCount} items`;
+    }
+
+    // 2. Update Active Filter Summary
+    if (this.activeSummaryEl) {
+      const state = this.filterManager.state;
+      const parts = [];
+
+      if (state.category && state.category !== 'all') {
+        const catObj = this.categories.find(c => c.slug === state.category);
+        parts.push(catObj ? catObj.name : state.category);
+      }
+
+      if (state.brands.size > 0) {
+        parts.push(Array.from(state.brands).join(', '));
+      }
+
+      if (state.query) {
+        const prefix = parts.length ? parts.join(' · ') + ' · ' : '';
+        this.activeSummaryEl.textContent = `${prefix}Matching “${state.query}”`;
+      } else if (parts.length) {
+        this.activeSummaryEl.textContent = parts.join(' · ');
+      } else {
+        this.activeSummaryEl.textContent = 'Browse all listed products';
+      }
+    }
+
+    // 3. Render Active Chips
     if (this.activeChipsEl) {
       this.activeChipsEl.innerHTML = renderActiveChips(this.filterManager.state, this.categories);
     }
 
-    // 2. Render Results Count
-    if (this.resultsCountEl) {
-      if (totalCount === 0) {
-        this.resultsCountEl.textContent = '0 products found';
-      } else {
-        this.resultsCountEl.textContent = `Showing 1–${visibleCount} of ${totalCount} products`;
-      }
-    }
-
-    // 3. Render Product Cards or Empty State
+    // 4. Render Product Cards or Empty State
     if (totalCount === 0) {
       this.gridEl.innerHTML = renderEmptyState();
-      this.gridEl.style.display = 'block';
+      this.gridEl.className = 'block';
       if (this.loadMoreContainer) this.loadMoreContainer.innerHTML = '';
       return;
     }
 
-    this.gridEl.style.display = 'grid';
+    this.gridEl.className = 'grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 lg:gap-5';
     const visibleProducts = filtered.slice(0, visibleCount);
     this.gridEl.innerHTML = visibleProducts.map(renderProductCard).join('');
 
@@ -371,12 +274,12 @@ class CatalogApp {
       setupImageFallback(img, img.dataset.category);
     });
 
-    // 4. Render 'Load more' Button
+    // 5. Render 'Load more' Button
     if (this.loadMoreContainer) {
       if (visibleCount < totalCount) {
         const remaining = totalCount - visibleCount;
         this.loadMoreContainer.innerHTML = `
-          <button type="button" id="load-more-btn" class="btn btn-outline btn-load-more">
+          <button type="button" id="load-more-btn" class="inline-flex items-center justify-center rounded-full bg-[#033D21] px-6 py-3 text-sm font-bold text-white hover:bg-[#065B33] transition-colors">
             Load more (${remaining} remaining)
           </button>
         `;

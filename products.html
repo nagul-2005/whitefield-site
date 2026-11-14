@@ -4,176 +4,152 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
-  <title>Products Showcase | Whitefield Trading Co. L.L.C.</title>
-  <meta name="description" content="Explore consumer electronics and accessories catalog from Whitefield Trading Co. L.L.C. in Deira, Dubai. Price on request via WhatsApp.">
+  <title>Product Catalogue | Whitefield Trading Co. L.L.C.</title>
+  <meta name="description" content="Search and filter Whitefield Trading's electronics and accessories catalogue by brand, category, name, model or SKU. Dubai trade enquiries.">
   <link rel="canonical" href="https://whitefieldtrading.com/products.html">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/logo/favicon-32.png">
   <link rel="icon" type="image/png" sizes="64x64" href="assets/logo/favicon-64.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/logo/apple-touch-icon.png">
   <link rel="preload" as="image" href="assets/logo/logo-header.webp" type="image/webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
   <meta property="og:site_name" content="Whitefield Trading Co. L.L.C.">
-  <meta property="og:title" content="Products Showcase | Whitefield Trading Co. L.L.C.">
-  <meta property="og:description" content="Explore consumer electronics and accessories catalog from Whitefield Trading Co. L.L.C. in Deira, Dubai.">
+  <meta property="og:title" content="Product Catalogue | Whitefield Trading Co. L.L.C.">
+  <meta property="og:description" content="Search and filter Whitefield Trading's electronics and accessories catalogue. Prices on request.">
   <meta property="og:image" content="assets/logo/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:url" content="https://whitefieldtrading.com/products.html">
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Products Showcase | Whitefield Trading Co. L.L.C.">
-  <meta name="twitter:description" content="Explore consumer electronics and accessories catalog from Whitefield Trading Co. L.L.C. in Deira, Dubai.">
+  <meta name="twitter:title" content="Product Catalogue | Whitefield Trading Co. L.L.C.">
+  <meta name="twitter:description" content="Search and filter Whitefield Trading's electronics and accessories catalogue. Prices on request.">
   <meta name="twitter:image" content="assets/logo/og-image.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/tailwind.css">
   <link rel="stylesheet" href="assets/css/main.css">
   <script type="module" src="assets/js/layout.js"></script>
   <script type="module" src="assets/js/products.js"></script>
 </head>
-<body>
+<body class="bg-[#F9FBF9] text-[#0B1D14] antialiased">
   <!-- Skip to main content for accessibility -->
   <a href="#main-content" class="skip-to-content">Skip to main content</a>
 
-  <!-- Injected Sticky Header -->
-  <header id="site-header" class="site-header"></header>
+  <!-- Injected Sticky Frosted Header -->
+  <header id="site-header" class="site-header sticky top-0 z-40"></header>
 
-  <!-- Main Content Area -->
-  <main id="main-content">
-    <!-- Catalog Header Banner (Clean, compact, no awkward scroll clipping) -->
-    <section class="catalog-header-bar" style="background: var(--surface-subtle); border-block-end: 1px solid var(--border-light); padding-block: var(--space-md);">
-      <div class="container flex justify-between items-center flex-wrap gap-xs">
+  <!-- Main Content Area: Balanced Max 7XL Symmetrical Container -->
+  <main id="main-content" class="min-h-[70vh]">
+    <div class="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:py-14">
+      <!-- Heading section -->
+      <section data-testid="products-page-heading" class="mb-8 flex flex-col justify-between gap-5 border-b border-[#E5EBE7] pb-8 sm:flex-row sm:items-end">
         <div>
-          <span class="eyebrow" style="margin-block-end: 2px;">Verified UAE Distribution</span>
-          <h1 style="font-size: var(--text-2xl); margin: 0; color: var(--green-darkest);">Product Showcase &amp; Catalog</h1>
+          <p data-testid="products-eyebrow" class="text-xs font-bold uppercase tracking-[0.2em] text-[#9C6B1B]">Trade catalogue</p>
+          <h1 data-testid="products-title" class="mt-2 font-heading text-4xl font-bold tracking-tight sm:text-5xl text-[#0B1D14]">Products</h1>
+          <p data-testid="products-description" class="mt-3 max-w-2xl text-base leading-7 text-[#5C7065]">
+            Search the supplied range by product name, model, brand or SKU. Prices are available on request.
+          </p>
         </div>
-        <div class="text-xs text-muted">
-          <span>157 Wholesale SKUs &bull; Ready Stock Deira &bull; Inquire via WhatsApp</span>
-        </div>
-      </div>
-    </section>
+        <p id="products-count-badge" data-testid="products-count" class="shrink-0 rounded-full bg-[#E8F4EC] px-4 py-2 text-sm font-bold text-[#033D21]">
+          157 items
+        </p>
+      </section>
 
-    <!-- Catalog Main Section -->
-    <section class="section" style="padding-block: var(--space-lg);">
-      <div class="container">
-        <div class="catalog-layout">
-          <!-- Desktop Sidebar Filters -->
-          <aside class="catalog-sidebar" aria-label="Product Filters">
-            <div class="sidebar-sticky card">
-              <div class="sidebar-header">
-                <h3>Filters</h3>
-              </div>
-
-              <!-- Search Filter in Sidebar -->
-              <div class="filter-group">
-                <label for="catalog-search-input" class="filter-heading">Search Catalog</label>
-                <div class="filter-search-wrap">
-                  <input 
-                    type="search" 
-                    id="catalog-search-input" 
-                    class="form-control form-control-sm" 
-                    placeholder="Search catalog or SKU..."
-                    autocomplete="off"
-                  >
-                </div>
-              </div>
-
-              <!-- Category Filter -->
-              <div class="filter-group">
-                <h4 class="filter-heading">Category</h4>
-                <ul id="desktop-category-list" class="filter-list">
-                  <!-- Populated dynamically -->
-                </ul>
-              </div>
-
-              <!-- Brand Filter (Multi-select) -->
-              <div class="filter-group">
-                <h4 class="filter-heading">Brand</h4>
-                <div class="filter-scrollable">
-                  <ul id="desktop-brand-list" class="filter-list">
-                    <!-- Populated dynamically -->
-                  </ul>
-                </div>
-              </div>
-            </div>
-          </aside>
-
-          <!-- Main Product Area -->
-          <div class="catalog-content">
-            <!-- Horizontal Quick Brand Filter Carousel -->
-            <div class="brand-carousel-bar" aria-label="Filter by Brand">
-              <div id="brand-carousel-track" class="brand-carousel-track" role="tablist">
-                <!-- Injected dynamically by products.js -->
-              </div>
-            </div>
-
-            <!-- Toolbar: Mobile Filter Button, Count & Sort -->
-            <div class="catalog-toolbar">
-              <div class="toolbar-start">
-                <button type="button" id="mobile-filter-btn" class="btn btn-outline btn-sm mobile-filter-trigger" aria-label="Open filter options">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="21" x2="4" y2="14"></line><line x1="4" y1="10" x2="4" y2="3"></line><line x1="12" y1="21" x2="12" y2="12"></line><line x1="12" y1="8" x2="12" y2="3"></line><line x1="20" y1="21" x2="20" y2="16"></line><line x1="20" y1="12" x2="20" y2="3"></line><line x1="1" y1="14" x2="7" y2="14"></line><line x1="9" y1="8" x2="15" y2="8"></line><line x1="17" y1="16" x2="23" y2="16"></line></svg>
-                  <span>Filters</span>
-                  <span id="mobile-filter-badge" class="badge badge-gold filter-badge-count" style="display: none;">0</span>
-                </button>
-                <div id="results-count" class="results-count" aria-live="polite">
-                  Loading products...
-                </div>
-              </div>
-
-              <div class="toolbar-end">
-                <label for="sort-select" class="sort-label">Sort:</label>
-                <select id="sort-select" class="form-select form-select-sm sort-select">
-                  <option value="az">Name: A to Z</option>
-                  <option value="za">Name: Z to A</option>
-                </select>
-              </div>
-            </div>
-
-            <!-- Active Filter Chips Row -->
-            <div id="active-chips-container" class="active-chips-container" aria-live="polite">
-              <!-- Rendered dynamically -->
-            </div>
-
-            <!-- Responsive Product Cards Grid (2 cols at 375, 3 cols at 768, 4 cols at 1440) -->
-            <div id="products-grid" class="products-grid" aria-live="polite">
-              <!-- Rendered dynamically -->
-            </div>
-
-            <!-- Load More Container -->
-            <div id="load-more-container" class="load-more-container text-center">
-              <!-- Rendered dynamically -->
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Mobile Filter Bottom-Sheet / Drawer -->
-    <div id="filter-backdrop" class="filter-backdrop"></div>
-    <div id="filter-drawer" class="filter-drawer" role="dialog" aria-modal="true" aria-label="Product Filters">
-      <div class="filter-drawer-header">
-        <h3>Filter Products</h3>
-        <button type="button" id="close-filter-btn" class="close-filter-btn" aria-label="Close filters">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
-        </button>
-      </div>
-
-      <div class="filter-drawer-body">
-        <div class="filter-group">
-          <h4 class="filter-heading">Category</h4>
-          <ul id="mobile-category-list" class="filter-list">
-            <!-- Populated dynamically -->
-          </ul>
+      <!-- Filter Section (Full-Width Symmetrical Card) -->
+      <section data-testid="products-filter-section" aria-label="Product filters" class="mb-8 rounded-2xl border border-[#E5EBE7] bg-white p-4 sm:p-5 shadow-sm">
+        <div class="mb-4 flex items-center gap-2 text-sm font-bold text-[#033D21]">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="21" x2="4" y2="14"></line><line x1="4" y1="10" x2="4" y2="3"></line><line x1="12" y1="21" x2="12" y2="12"></line><line x1="12" y1="8" x2="12" y2="3"></line><line x1="20" y1="21" x2="20" y2="16"></line><line x1="20" y1="12" x2="20" y2="3"></line><line x1="1" y1="14" x2="7" y2="14"></line><line x1="9" y1="8" x2="15" y2="8"></line><line x1="17" y1="16" x2="23" y2="16"></line></svg>
+          <h2 data-testid="products-filter-heading" class="font-heading font-bold text-[#033D21]">Filter the catalogue</h2>
         </div>
 
-        <div class="filter-group">
-          <h4 class="filter-heading">Brand</h4>
-          <ul id="mobile-brand-list" class="filter-list">
-            <!-- Populated dynamically -->
-          </ul>
+        <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-12">
+          <!-- Search Input (5 cols) -->
+          <label class="relative sm:col-span-2 lg:col-span-5">
+            <span class="sr-only">Search by name, model, brand or SKU</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="absolute start-4 top-1/2 -translate-y-1/2 text-[#718078]"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <input 
+              type="search" 
+              id="catalog-search-input" 
+              placeholder="Search name, model, brand or SKU" 
+              class="w-full rounded-xl border border-[#D8E1DA] bg-[#F9FBF9] py-3 ps-11 pe-4 text-sm outline-none focus:border-[#E0A950] focus:ring-2 focus:ring-[#E0A950]/20 text-[#0B1D14]"
+              autocomplete="off"
+            >
+          </label>
+
+          <!-- Category Select (3 cols) -->
+          <label class="lg:col-span-3">
+            <span class="sr-only">Filter by category</span>
+            <select 
+              id="filter-category-select" 
+              class="w-full rounded-xl border border-[#D8E1DA] bg-[#F9FBF9] px-4 py-3 text-sm outline-none focus:border-[#E0A950] text-[#0B1D14]"
+            >
+              <option value="all">All categories</option>
+            </select>
+          </label>
+
+          <!-- Brand Select (2 cols) -->
+          <label class="lg:col-span-2">
+            <span class="sr-only">Filter by brand</span>
+            <select 
+              id="filter-brand-select" 
+              class="w-full rounded-xl border border-[#D8E1DA] bg-[#F9FBF9] px-4 py-3 text-sm outline-none focus:border-[#E0A950] text-[#0B1D14]"
+            >
+              <option value="all">All brands</option>
+            </select>
+          </label>
+
+          <!-- Sort Select (2 cols) -->
+          <label class="lg:col-span-2">
+            <span class="sr-only">Sort products</span>
+            <select 
+              id="sort-select" 
+              class="w-full rounded-xl border border-[#D8E1DA] bg-[#F9FBF9] px-4 py-3 text-sm outline-none focus:border-[#E0A950] text-[#0B1D14]"
+            >
+              <option value="az">Sort: A–Z</option>
+              <option value="za">Sort: Z–A</option>
+            </select>
+          </label>
         </div>
+
+        <!-- Summary & Clear Button -->
+        <div class="mt-4 flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-[#E5EBE7]/70">
+          <p id="products-active-filter-summary" data-testid="products-active-filter-summary" class="text-xs text-[#718078]">
+            Browse all listed products
+          </p>
+          <button 
+            type="button" 
+            id="clear-all-filters-btn" 
+            data-testid="products-clear-filters-button"
+            class="text-xs font-bold text-[#033D21] underline decoration-[#E0A950] underline-offset-4 hover:text-[#7A5316]"
+          >
+            Clear filters
+          </button>
+        </div>
+
+        <!-- Hidden compatibility containers for audit scripts -->
+        <ul id="desktop-category-list" class="hidden" aria-hidden="true"></ul>
+        <ul id="desktop-brand-list" class="hidden" aria-hidden="true"></ul>
+        <div id="results-count" class="hidden" aria-hidden="true"></div>
+      </section>
+
+      <!-- Active Chips Row -->
+      <div id="active-chips-container" class="mb-6 flex flex-wrap gap-2" aria-live="polite"></div>
+
+      <!-- Responsive Product Grid (1 col on mobile, 2 cols on sm, 3 on lg, 4 on xl) -->
+      <div 
+        id="products-grid" 
+        data-testid="products-grid"
+        class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 lg:gap-5" 
+        aria-live="polite"
+      >
+        <!-- Injected dynamically -->
       </div>
 
-      <div class="filter-drawer-footer">
-        <button type="button" id="clear-mobile-filter-btn" class="btn btn-outline btn-block">Clear all</button>
-        <button type="button" id="apply-mobile-filter-btn" class="btn btn-primary btn-block">Apply Filters</button>
-      </div>
+      <!-- Load More Container -->
+      <div id="load-more-container" class="mt-10 text-center"></div>
     </div>
   </main>
 

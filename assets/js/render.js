@@ -89,29 +89,36 @@ export function renderProductCard(product) {
     : '';
 
   return `
-    <article class="product-card" data-sku="${escapeHtml(product.sku)}">
-      <a href="${detailUrl}" class="product-card-img-wrap" aria-label="${altText}">
+    <article class="product-card group overflow-hidden rounded-2xl border border-[#E5EBE7] bg-white transition-transform duration-200 hover:-translate-y-1 hover:shadow-lg flex flex-col h-full" data-sku="${escapeHtml(product.sku)}">
+      <a href="${detailUrl}" class="relative block aspect-[4/3] overflow-hidden bg-[#EFF3F0] product-card-img-wrap" aria-label="${altText}">
         <img 
           src="${escapeHtml(product.image)}?v=2" 
           alt="${altText}" 
           width="600" 
-          height="600" 
+          height="450" 
           loading="lazy" 
           decoding="async"
+          class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
           data-category="${escapeHtml(product.category_slug)}"
         >
+        <span class="absolute bottom-3 start-3 rounded-full bg-white/90 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wide text-[#5C7065]">
+          Representative image
+        </span>
+        <span class="absolute end-3 top-3 rounded-full bg-[#F5EDE0] px-3 py-1 text-[10px] font-bold uppercase tracking-wide text-[#5E3D0A]">
+          ${escapeHtml(product.category || product.displayCategory || 'Electronics')}
+        </span>
         ${variantHtml}
       </a>
 
-      <div class="product-card-body">
-        <div class="product-card-meta">
-          <span class="product-card-brand">${escapeHtml(product.brand)}</span>
-          <span class="product-card-sku">SKU: ${escapeHtml(product.sku)}</span>
+      <div class="p-4 sm:p-5 flex flex-col flex-1 product-card-body">
+        <div class="mb-2 flex items-center justify-between gap-3 product-card-meta">
+          <span class="text-xs font-bold uppercase tracking-[0.15em] text-[#033D21] product-card-brand">${escapeHtml(product.brand)}</span>
+          <span class="font-mono text-[10px] text-[#718078] product-card-sku">SKU: ${escapeHtml(product.sku)}</span>
         </div>
 
-        <h3 class="product-card-title">
+        <h3 class="font-heading text-base font-semibold leading-snug line-clamp-2 min-h-12 text-[#0B1D14] hover:text-[#033D21] product-card-title">
           <a href="${detailUrl}" title="${escapeHtml(product.name)}">
-            ${escapeHtml(product.short_name)}
+            ${escapeHtml(product.short_name || product.name)}
           </a>
         </h3>
 
@@ -119,23 +126,17 @@ export function renderProductCard(product) {
 
         ${specPillsHtml}
 
-        ${product.ai_description ? `
-          <p class="product-card-desc" title="${escapeHtml(product.ai_description)}">
-            ${escapeHtml(product.ai_description.split(/[.!?]+/)[0].trim())}.
-          </p>
-        ` : ''}
-
-        <div class="product-card-price">Price on request</div>
-
-        <div class="product-card-actions">
-          <a href="${detailUrl}" class="btn btn-outline btn-sm btn-view-details">
-            View details
-          </a>
-          <a href="${waUrl}" class="btn btn-whatsapp btn-sm btn-enquire-wa" target="_blank" rel="noopener noreferrer" aria-label="Enquire about ${escapeHtml(product.name)} on WhatsApp">
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.93 11.93 0 0012.04 0C5.43 0 .07 5.37.07 11.98c0 2.11.55 4.17 1.6 5.99L0 24l6.21-1.63a11.94 11.94 0 005.83 1.51h.01c6.61 0 11.97-5.37 11.97-11.98 0-3.2-.12-6.22-3.5-8.42zm-8.48 18.36h-.01a9.92 9.92 0 01-5.06-1.39l-.36-.21-3.76.99 1-3.66-.23-.38a9.94 9.94 0 01-1.52-5.21c0-5.48 4.46-9.94 9.95-9.94 2.66 0 5.15 1.03 7.03 2.91 1.87 1.88 2.9 4.38 2.9 7.03 0 5.48-4.46 9.94-9.94 9.94zm5.45-7.44c-.3-.15-1.77-.87-2.04-.97-.28-.1-.48-.15-.68.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.52-.08-.15-.68-1.64-.93-2.25-.25-.59-.5-.51-.68-.52h-.58c-.2 0-.52.07-.8.38-.27.3-1.05 1.03-1.05 2.51s1.08 2.91 1.23 3.11c.15.2 2.12 3.24 5.14 4.54.72.31 1.28.5 1.72.64.72.23 1.38.2 1.9.12.58-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35z"/></svg>
-            <span>WhatsApp</span>
+        <div class="mt-auto pt-3 border-t border-[#E5EBE7] flex items-center justify-between product-card-footer-row">
+          <span class="text-xs font-semibold text-[#5C7065] product-card-price">Price on request</span>
+          <a href="${detailUrl}" class="inline-flex items-center gap-1 text-xs font-bold text-[#033D21] hover:text-[#7A5316] product-card-details-link">
+            Details <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
           </a>
         </div>
+
+        <a href="${waUrl}" class="mt-3 flex w-full items-center justify-center gap-2 rounded-full bg-[#033D21] px-4 py-2.5 text-xs font-bold text-white hover:bg-[#07532D] transition-colors product-card-wa-btn" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp enquiry about ${escapeHtml(product.name)}">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.93 11.93 0 0012.04 0C5.43 0 .07 5.37.07 11.98c0 2.11.55 4.17 1.6 5.99L0 24l6.21-1.63a11.94 11.94 0 005.83 1.51h.01c6.61 0 11.97-5.37 11.97-11.98 0-3.2-.12-6.22-3.5-8.42zm-8.48 18.36h-.01a9.92 9.92 0 01-5.06-1.39l-.36-.21-3.76.99 1-3.66-.23-.38a9.94 9.94 0 01-1.52-5.21c0-5.48 4.46-9.94 9.95-9.94 2.66 0 5.15 1.03 7.03 2.91 1.87 1.88 2.9 4.38 2.9 7.03 0 5.48-4.46 9.94-9.94 9.94zm5.45-7.44c-.3-.15-1.77-.87-2.04-.97-.28-.1-.48-.15-.68.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.52-.08-.15-.68-1.64-.93-2.25-.25-.59-.5-.51-.68-.52h-.58c-.2 0-.52.07-.8.38-.27.3-1.05 1.03-1.05 2.51s1.08 2.91 1.23 3.11c.15.2 2.12 3.24 5.14 4.54.72.31 1.28.5 1.72.64.72.23 1.38.2 1.9.12.58-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35z"/></svg>
+          <span>WhatsApp enquiry</span>
+        </a>
       </div>
     </article>
   `;
