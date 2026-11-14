@@ -132,11 +132,11 @@ function renderHeader() {
     <!-- Main Frosted Glass Navigation Bar -->
     <div class="site-nav-bar border-b border-[#033D21]/10 bg-white/95 shadow-sm backdrop-blur-xl">
       <div class="mx-auto flex max-w-7xl items-center gap-3 px-4 py-3 sm:px-6 lg:gap-8 site-nav-inner">
-        <!-- Brand Logo -->
+        <!-- Brand Logo matching Emergent -->
         <a href="index.html" class="shrink-0 site-logo" aria-label="${escapeHtml(en.companyName)} Home">
           <picture>
-            <source srcset="assets/logo/logo-header.webp 1x, assets/logo/logo-header@2x.webp 2x" type="image/webp">
-            <img class="h-9 w-auto sm:h-11" src="assets/logo/logo-header.png" srcset="assets/logo/logo-header@2x.png 2x" alt="${escapeHtml(en.companyName)}" width="220" height="43">
+            <source srcset="assets/whitefield-logo.png 1x, assets/logo/logo-header.webp 2x" type="image/png">
+            <img class="h-9 w-auto sm:h-11" src="assets/whitefield-logo.png" alt="${escapeHtml(en.companyName)}" width="1960" height="388">
           </picture>
         </a>
 
@@ -151,19 +151,19 @@ function renderHeader() {
         </nav>
 
         <!-- Desktop Search Box (Pill shape with focus ring) -->
-        <form action="products.html" method="GET" class="ms-auto hidden min-w-0 max-w-sm flex-1 items-center rounded-full border border-[#E5EBE7] bg-[#F9FBF9] px-4 focus-within:border-[#E0A950] focus-within:ring-2 focus-within:ring-[#E0A950]/20 sm:flex header-search-form" role="search">
+        <form action="products.html" method="GET" class="ms-auto hidden min-w-0 max-w-sm flex-1 items-center rounded-full border border-[#E5EBE7] bg-[#F9FBF9] px-4 focus-within:border-[#E0A950] focus-within:ring-2 focus-within:ring-[#E0A950]/20 sm:flex" role="search">
           <label for="header-search-input" class="visually-hidden">${escapeHtml(en.searchAriaLabel)}</label>
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="shrink-0 text-[#5C7065]"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
           <input 
             type="search" 
             id="header-search-input" 
             name="q" 
-            class="w-full bg-transparent px-3 py-2 text-sm outline-none placeholder:text-[#829087] text-[#0B1D14] header-search-input" 
+            class="w-full bg-transparent px-3 py-2.5 text-sm outline-none placeholder:text-[#829087] text-[#0B1D14] header-search-input" 
             placeholder="${escapeHtml(en.searchPlaceholder)}"
             autocomplete="off"
             aria-label="${escapeHtml(en.searchAriaLabel)}"
           >
-          <button type="submit" class="rounded-full p-1 text-[#033D21] hover:bg-[#E8F4EC] transition-colors header-search-btn" aria-label="${escapeHtml(en.searchButton)}">
+          <button type="submit" class="rounded-full p-1.5 text-[#033D21] hover:bg-[#E8F4EC] transition-colors" aria-label="${escapeHtml(en.searchButton)}">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
           </button>
         </form>
@@ -500,7 +500,7 @@ function renderFloatingWhatsApp() {
 export function initLayout() {
   renderHeader();
   renderFooter();
-  renderFloatingWhatsApp();
+  // Floating WhatsApp button removed to match clean Emergent preview layout
 }
 
 // Auto-run if script is loaded

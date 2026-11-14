@@ -484,83 +484,9 @@ p:last-child {
   color: var(--text-inverse);
 }
 
-/* Product Card */
+/* Product Card Reset for Emergent Compatibility */
 .product-card {
-  display: flex;
-  flex-direction: column;
-  background-color: var(--surface-card);
-  border: 1px solid var(--border-light);
-  border-radius: var(--radius-md);
-  padding: var(--space-md);
-  transition: box-shadow var(--transition-fast), transform var(--transition-fast);
-  position: relative;
-}
-
-.product-card:hover {
-  box-shadow: var(--shadow-md);
-  transform: translateY(-2px);
-  border-color: var(--gold);
-}
-
-.product-card-img-wrap {
-  aspect-ratio: 1 / 1;
-  background-color: var(--surface-subtle);
-  border-radius: var(--radius-sm);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  overflow: hidden;
-  margin-block-end: var(--space-sm);
-  padding: var(--space-sm);
-}
-
-.product-card-img-wrap img {
-  max-inline-size: 100%;
-  max-block-size: 100%;
-  object-fit: contain;
-  transition: transform var(--transition-normal);
-}
-
-.product-card:hover .product-card-img-wrap img {
-  transform: scale(1.04);
-}
-
-.product-card-body {
-  display: flex;
-  flex-direction: column;
-  flex-grow: 1;
-}
-
-.product-card-brand {
-  font-size: var(--text-xs);
-  font-weight: 700;
-  text-transform: uppercase;
-  color: var(--gold-dark);
-  letter-spacing: 0.05em;
-  margin-block-end: var(--space-2xs);
-}
-
-.product-card-title {
-  font-size: var(--text-sm);
-  font-weight: 600;
-  color: var(--green-darkest);
-  line-height: var(--leading-snug);
-  margin-block-end: var(--space-xs);
-  flex-grow: 1;
-}
-
-.product-card-price {
-  font-size: var(--text-sm);
-  font-weight: 700;
-  color: var(--green);
-  margin-block-end: var(--space-sm);
-}
-
-.product-card-sku {
-  font-size: var(--text-xs);
-  color: var(--text-subtle);
-  font-family: var(--font-mono);
-  margin-block-end: var(--space-xs);
+  border-radius: 1rem;
 }
 
 /* ==========================================================================
@@ -719,51 +645,9 @@ p:last-child {
   object-fit: contain;
 }
 
-/* Desktop Search Form (>= 992px) */
+/* Desktop Search Form - Managed via Tailwind */
 .header-search-form {
-  display: none;
   position: relative;
-  flex-grow: 1;
-  max-inline-size: 340px;
-}
-
-.header-search-input {
-  inline-size: 100%;
-  padding-block: 0.55rem;
-  padding-inline-start: 1rem;
-  padding-inline-end: 2.5rem;
-  font-size: var(--text-sm);
-  color: #FFFFFF;
-  background-color: rgba(255, 255, 255, 0.12);
-  border: 1px solid rgba(255, 255, 255, 0.25);
-  border-radius: var(--radius-pill);
-  transition: background-color var(--transition-fast), border-color var(--transition-fast), outline var(--transition-fast);
-}
-
-.header-search-input::placeholder {
-  color: rgba(255, 255, 255, 0.65);
-}
-
-.header-search-input:focus {
-  background-color: rgba(255, 255, 255, 0.2);
-  border-color: var(--gold);
-  outline: 2px solid var(--gold);
-  outline-offset: 1px;
-}
-
-.header-search-btn {
-  position: absolute;
-  inset-block-start: 50%;
-  inset-inline-end: 0.6rem;
-  transform: translateY(-50%);
-  background: none;
-  border: none;
-  color: var(--gold);
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 0.25rem;
 }
 
 /* Desktop Navigation Links */
@@ -1553,66 +1437,7 @@ body.menu-open {
   inline-size: 100%;
 }
 
-@media (min-width: 768px) {
-  .products-grid {
-    grid-template-columns: repeat(3, 1fr);
-    gap: var(--space-md);
-  }
-}
-
-@media (min-width: 1440px) {
-  .products-grid {
-    grid-template-columns: repeat(4, 1fr);
-    gap: var(--space-md);
-  }
-}
-
-/* Specific grid inside catalog layout to balance columns against the 260px sidebar */
-@media (min-width: 992px) and (max-width: 1599px) {
-  .catalog-content .products-grid {
-    grid-template-columns: repeat(3, 1fr);
-  }
-}
-
-/* Product Card Refinements - Emergent Visual Design */
-.product-card {
-  display: flex;
-  flex-direction: column;
-  background-color: var(--surface-card);
-  border: 1px solid var(--border-light);
-  border-radius: 1rem;
-  overflow: hidden;
-  padding: 0;
-  transition: transform var(--transition-fast), box-shadow var(--transition-fast), border-color var(--transition-fast);
-  position: relative;
-}
-
-.product-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 10px 25px -5px rgba(3, 61, 33, 0.12), 0 8px 10px -6px rgba(3, 61, 33, 0.08);
-  border-color: rgba(3, 61, 33, 0.25);
-}
-
-.product-card-img-wrap {
-  position: relative;
-  aspect-ratio: 4 / 3;
-  background-color: var(--surface-subtle);
-  display: block;
-  overflow: hidden;
-  margin: 0;
-  padding: 0;
-}
-
-.product-card-img-wrap img {
-  inline-size: 100%;
-  block-size: 100%;
-  object-fit: cover;
-  transition: transform 300ms ease-out;
-}
-
-.product-card:hover .product-card-img-wrap img {
-  transform: scale(1.04);
-}
+/* Products Grid Managed via Tailwind */
 
 .product-card-variant {
   position: absolute;
@@ -2380,110 +2205,10 @@ body.menu-open {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: var(--space-2xs);
+  gap: 1.75rem;
 }
 
-.brand-chip {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--space-2xs);
-  padding: 0.35rem 0.75rem;
-  border-radius: var(--radius-pill);
-  background-color: var(--surface-subtle);
-  border: 1px solid var(--border-light);
-  font-size: var(--text-xs);
-  font-weight: 600;
-  color: var(--green-darkest);
-  text-decoration: none;
-  transition: all var(--transition-fast);
-}
-
-.brand-chip:hover {
-  background-color: var(--green-subtle);
-  border-color: var(--gold);
-  color: var(--green-dark);
-  transform: translateY(-1px);
-}
-
-.brand-chip-count {
-  font-size: 0.7rem;
-  font-weight: 700;
-  background-color: rgba(0, 0, 0, 0.06);
-  color: var(--text-subtle);
-  padding: 0.05rem 0.35rem;
-  border-radius: var(--radius-pill);
-}
-
-/* 3. Shop by Category Grid */
-.category-tiles-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: var(--space-sm);
-}
-
-@media (min-width: 640px) {
-  .category-tiles-grid {
-    grid-template-columns: repeat(3, 1fr);
-    gap: var(--space-md);
-  }
-}
-
-@media (min-width: 1024px) {
-  .category-tiles-grid {
-    grid-template-columns: repeat(5, 1fr);
-    gap: var(--space-md);
-  }
-}
-
-.category-tile {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-  padding: var(--space-md);
-  border-radius: var(--radius-md);
-  background-color: var(--surface-card);
-  border: 1px solid var(--border-light);
-  text-decoration: none;
-  transition: transform var(--transition-fast), box-shadow var(--transition-fast), border-color var(--transition-fast);
-}
-
-.category-tile:hover {
-  border-color: var(--gold);
-  box-shadow: var(--shadow-md);
-  transform: translateY(-2px);
-}
-
-.category-tile-icon-wrap {
-  inline-size: 52px;
-  block-size: 52px;
-  border-radius: var(--radius-pill);
-  background-color: var(--green-subtle);
-  color: var(--green);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  margin-block-end: var(--space-sm);
-  transition: background-color var(--transition-fast), color var(--transition-fast);
-}
-
-.category-tile:hover .category-tile-icon-wrap {
-  background-color: var(--gold-subtle);
-  color: var(--text-gold);
-}
-
-.category-tile-title {
-  font-size: var(--text-sm);
-  font-weight: 700;
-  color: var(--green-darkest);
-  margin-block-end: 2px;
-  line-height: var(--leading-snug);
-}
-
-.category-tile-count {
-  font-size: var(--text-xs);
-  color: var(--text-muted);
-}
+/* Category Grid & Tiles Managed via Tailwind */
 
 /* 4. Why Whitefield Grid */
 .why-grid {

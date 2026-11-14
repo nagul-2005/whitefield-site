@@ -46,8 +46,11 @@
     
     <!-- 1. Hero Banner: Emergent 2-Column Dark Green Showcase -->
     <section class="hero-section relative isolate overflow-hidden bg-[#033D21] text-white" aria-labelledby="hero-title">
-      <!-- Gradient overlay background -->
-      <div class="absolute inset-0 -z-10 bg-[linear-gradient(110deg,rgba(3,61,33,0.96)_0%,rgba(2,36,19,0.91)_55%,rgba(2,36,19,0.44)_100%)]"></div>
+      <!-- Background laptop photography with dark green gradient overlay matching Emergent -->
+      <div class="absolute inset-0 -z-10">
+        <img data-testid="home-hero-image" src="assets/laptop.webp" alt="Premium laptop product display" fetchpriority="high" width="1200" height="800" class="h-full w-full object-cover opacity-25">
+        <div class="absolute inset-0 bg-[linear-gradient(110deg,rgba(3,61,33,0.96)_0%,rgba(2,36,19,0.91)_55%,rgba(2,36,19,0.44)_100%)]"></div>
+      </div>
 
       <div class="mx-auto grid min-h-[590px] max-w-7xl items-center gap-12 px-4 py-16 sm:px-6 lg:grid-cols-12 lg:py-20 hero-content">
         <!-- Left Column: Headline, CTAs, Live Counters -->
@@ -96,16 +99,14 @@
         <div class="relative mx-auto w-full max-w-md lg:col-span-5 lg:ms-auto">
           <div class="absolute -start-5 -top-5 h-24 w-24 rounded-full border border-[#E0A950]/50" aria-hidden="true"></div>
           <div class="relative overflow-hidden rounded-[2rem] border border-white/15 bg-white/10 p-3 shadow-2xl backdrop-blur-sm">
-            <picture>
-              <source srcset="assets/img/products/cat-cameras.webp" type="image/webp">
-              <img 
-                src="assets/img/products/cat-cameras.webp" 
-                alt="Representative camera and electronics showcase" 
-                width="900" 
-                height="675" 
-                class="aspect-[4/3] w-full rounded-[1.5rem] object-cover"
-              >
-            </picture>
+            <img 
+              data-testid="home-hero-feature-image"
+              src="assets/camera.webp" 
+              alt="Representative camera and electronics showcase" 
+              width="900" 
+              height="675" 
+              class="aspect-[4/3] w-full rounded-[1.5rem] object-cover"
+            >
             <div class="absolute inset-x-7 bottom-7 rounded-2xl border border-white/20 bg-[#022413]/85 p-4 backdrop-blur-md">
               <p class="text-[10px] font-bold uppercase tracking-[0.2em] text-[#F2C777]">
                 A better way to source

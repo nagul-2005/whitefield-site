@@ -90,43 +90,43 @@ class HomeApp {
     if (catCountEl) catCountEl.textContent = `${this.categories.length}`;
   }
 
-  // Section 2: Featured Brands wordmark chips
+  // Section 2: Featured Brands wordmark strip matching Emergent
   renderBrandsStrip() {
     const container = document.getElementById('brands-strip-container');
     if (!container) return;
 
-    // Display all active brands carried sorted by inventory presence
+    // Elegant typography wordmarks matching Emergent
     const chipsHtml = this.brands.map(b => `
-      <a href="products.html?brand=${encodeURIComponent(b.name)}" class="brand-chip" title="View ${escapeHtml(b.name)} products (${b.count})">
-        <span class="brand-chip-name">${escapeHtml(b.name)}</span>
-        <span class="brand-chip-count">${b.count}</span>
+      <a href="products.html?brand=${encodeURIComponent(b.name)}" class="font-heading text-base font-semibold tracking-tight text-[#617067] hover:text-[#033D21] transition-colors" title="View ${escapeHtml(b.name)} products (${b.count})">
+        ${escapeHtml(b.name)}
       </a>
     `).join('');
 
     container.innerHTML = chipsHtml;
   }
 
-  // Section 3: Shop by Category (10 unified tiles with photography overlay and counts)
+  // Section 3: Shop by Category (10 tiles with real photography and counts matching Emergent)
   renderCategoryTiles() {
     const grid = document.getElementById('category-tiles-grid');
     if (!grid) return;
 
-    const tilesHtml = this.categories.map(c => {
-      const iconSvg = CATEGORY_SVGS[c.slug] || CATEGORY_SVGS.audio;
+    const tilesHtml = this.categories.map((c, index) => {
       const catImg = `assets/img/products/cat-${c.slug}.webp`;
       return `
-        <a href="products.html?category=${encodeURIComponent(c.slug)}" class="group relative min-h-[140px] overflow-hidden rounded-2xl bg-[#033D21] category-tile card card-interactive flex flex-col justify-end p-4 shadow-sm hover:shadow-md transition-all">
+        <a href="products.html?category=${encodeURIComponent(c.slug)}" class="group relative min-h-36 overflow-hidden rounded-2xl bg-[#033D21] category-tile ${index === 0 ? 'col-span-2 sm:col-span-1' : ''}">
           <img 
             src="${catImg}" 
             alt="${escapeHtml(c.name)} category" 
             loading="lazy" 
-            class="absolute inset-0 h-full w-full object-cover opacity-60 transition-transform duration-300 group-hover:scale-105"
+            width="700" 
+            height="525"
+            class="absolute inset-0 h-full w-full object-cover opacity-65 transition-transform duration-300 group-hover:scale-105"
             data-category="${c.slug}"
           >
-          <div class="absolute inset-0 bg-gradient-to-t from-[#022413]/90 via-[#022413]/25 to-transparent"></div>
-          <div class="relative z-10 category-tile-info">
-            <h3 class="font-heading text-base font-semibold text-white category-tile-title leading-snug">${escapeHtml(c.name)}</h3>
-            <span class="text-xs text-white/75 category-tile-count font-medium">${c.count} items</span>
+          <div class="absolute inset-0 bg-gradient-to-t from-[#022413]/90 via-[#022413]/15 to-transparent"></div>
+          <div class="absolute bottom-4 start-4 z-10">
+            <span class="block font-heading text-base font-semibold text-white sm:text-lg leading-snug">${escapeHtml(c.name)}</span>
+            <span class="block text-xs text-white/70 font-medium">${c.count} items</span>
           </div>
         </a>
       `;

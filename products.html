@@ -114,8 +114,8 @@
           </label>
         </div>
 
-        <!-- Summary & Clear Button -->
-        <div class="mt-4 flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-[#E5EBE7]/70">
+        <!-- Summary & Clear Button matching Emergent -->
+        <div class="mt-4 flex flex-wrap items-center justify-between gap-3">
           <p id="products-active-filter-summary" data-testid="products-active-filter-summary" class="text-xs text-[#718078]">
             Browse all listed products
           </p>
@@ -135,8 +135,8 @@
         <div id="results-count" class="hidden" aria-hidden="true"></div>
       </section>
 
-      <!-- Active Chips Row -->
-      <div id="active-chips-container" class="mb-6 flex flex-wrap gap-2" aria-live="polite"></div>
+      <!-- Active Chips Row (Hidden by default to match clean Emergent preview) -->
+      <div id="active-chips-container" class="hidden" aria-live="polite"></div>
 
       <!-- Responsive Product Grid (1 col on mobile, 2 cols on sm, 3 on lg, 4 on xl) -->
       <div 
@@ -150,6 +150,11 @@
 
       <!-- Load More Container -->
       <div id="load-more-container" class="mt-10 text-center"></div>
+
+      <!-- Price note banner matching Emergent -->
+      <div data-testid="products-price-note" class="mt-10 rounded-2xl bg-[#E8F4EC] px-5 py-4 text-sm text-[#033D21]">
+        <strong>All prices are trade quotations provided on request.</strong> Use the WhatsApp enquiry buttons or our contact form to confirm availability and volume pricing.
+      </div>
     </div>
   </main>
 
