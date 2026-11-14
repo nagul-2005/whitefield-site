@@ -120,7 +120,7 @@ export const Footer: React.FC = () => {
                 href={CONTACT_SETTINGS.getGeneralWhatsAppUrl()}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#25D366] hover:bg-[#20BD5A] text-[#022413] font-semibold text-sm transition-all shadow"
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#169C51] hover:bg-[#128343] text-white font-semibold text-sm transition-all shadow"
                 data-testid="footer-whatsapp-btn"
               >
                 <MessageSquare className="w-4 h-4 fill-current" />

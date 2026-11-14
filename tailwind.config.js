@@ -35,8 +35,8 @@ export default {
           input: '#D8E1DA',
         },
         whatsapp: {
-          DEFAULT: '#25D366',
-          hover: '#20BD5A',
+          DEFAULT: '#169C51',
+          hover: '#128343',
         }
       },
       fontFamily: {

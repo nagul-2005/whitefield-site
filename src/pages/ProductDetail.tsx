@@ -167,7 +167,7 @@ export const ProductDetail: React.FC = () => {
               href={whatsAppUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="px-6 py-3.5 rounded-full bg-[#25D366] hover:bg-[#20BD5A] text-[#022413] font-semibold text-sm flex items-center justify-center gap-2 transition-all shadow-md"
+              className="px-6 py-3.5 rounded-full bg-[#169C51] hover:bg-[#128343] text-white font-semibold text-sm flex items-center justify-center gap-2 transition-all shadow-md"
               data-testid="detail-whatsapp-btn"
             >
               <MessageSquare className="w-4 h-4 fill-current" />

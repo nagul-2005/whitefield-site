@@ -91,7 +91,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
           href={whatsAppUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="w-full py-2.5 px-3 rounded-full bg-[#25D366] hover:bg-[#20BD5A] text-[#022413] font-semibold text-xs flex items-center justify-center gap-1.5 transition-all shadow-xs"
+          className="w-full py-2.5 px-3 rounded-full bg-[#169C51] hover:bg-[#128343] text-white font-semibold text-xs flex items-center justify-center gap-1.5 transition-all shadow-xs"
           data-testid={`product-whatsapp-${product.sku}`}
         >
           <MessageSquare className="w-3.5 h-3.5 fill-current" />
