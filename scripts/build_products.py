@@ -63,15 +63,15 @@ CAT_SLUGS = {
 
 CAT_IMAGES = {
     'audio': 'assets/img/categories/audio.webp',
-    'laptops-accessories': 'assets/img/categories/computing.webp',
-    'cameras': 'assets/img/categories/cameras-imaging.webp',
-    'camera-accessories': 'assets/img/categories/cameras-imaging.webp',
-    'mobiles-tablets': 'assets/img/categories/mobile.webp',
+    'laptops-accessories': 'assets/img/categories/laptops-accessories.webp',
+    'cameras': 'assets/img/categories/cameras.webp',
+    'camera-accessories': 'assets/img/categories/camera-accessories.webp',
+    'mobiles-tablets': 'assets/img/categories/mobiles-tablets.webp',
     'mobile-accessories': 'assets/img/categories/mobile-accessories.webp',
     'wearables': 'assets/img/categories/wearables.webp',
     'gaming': 'assets/img/categories/gaming.webp',
     'home-personal-care': 'assets/img/categories/home-personal-care.webp',
-    'storage-office-software': 'assets/img/categories/storage.webp'
+    'storage-office-software': 'assets/img/categories/storage-office-software.webp'
 }
 
 def make_slug(text):

@@ -9,25 +9,25 @@
     "name": "Laptops & Accessories",
     "slug": "laptops-accessories",
     "count": 26,
-    "image": "assets/img/categories/computing.webp"
+    "image": "assets/img/categories/laptops-accessories.webp"
   },
   {
     "name": "Cameras",
     "slug": "cameras",
     "count": 22,
-    "image": "assets/img/categories/cameras-imaging.webp"
+    "image": "assets/img/categories/cameras.webp"
   },
   {
     "name": "Camera Accessories",
     "slug": "camera-accessories",
     "count": 12,
-    "image": "assets/img/categories/cameras-imaging.webp"
+    "image": "assets/img/categories/camera-accessories.webp"
   },
   {
     "name": "Mobiles & Tablets",
     "slug": "mobiles-tablets",
     "count": 7,
-    "image": "assets/img/categories/mobile.webp"
+    "image": "assets/img/categories/mobiles-tablets.webp"
   },
   {
     "name": "Mobile Accessories",
@@ -57,6 +57,6 @@
     "name": "Storage, Office & Software",
     "slug": "storage-office-software",
     "count": 9,
-    "image": "assets/img/categories/storage.webp"
+    "image": "assets/img/categories/storage-office-software.webp"
   }
 ]
