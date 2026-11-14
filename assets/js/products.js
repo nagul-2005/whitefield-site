@@ -297,8 +297,13 @@ class CatalogApp {
 }
 
 if (typeof document !== 'undefined') {
-  document.addEventListener('DOMContentLoaded', () => {
+  const startCatalog = () => {
     const app = new CatalogApp();
     app.init();
-  });
+  };
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', startCatalog);
+  } else {
+    startCatalog();
+  }
 }

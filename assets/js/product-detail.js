@@ -499,7 +499,14 @@ class ProductDetailApp {
   }
 }
 
-document.addEventListener('DOMContentLoaded', () => {
-  const app = new ProductDetailApp();
-  app.init();
-});
+if (typeof document !== 'undefined') {
+  const startProductDetail = () => {
+    const app = new ProductDetailApp();
+    app.init();
+  };
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', startProductDetail);
+  } else {
+    startProductDetail();
+  }
+}

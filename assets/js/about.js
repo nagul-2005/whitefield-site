@@ -40,7 +40,14 @@ class AboutApp {
   }
 }
 
-document.addEventListener('DOMContentLoaded', () => {
-  const about = new AboutApp();
-  about.init();
-});
+if (typeof document !== 'undefined') {
+  const startAbout = () => {
+    const about = new AboutApp();
+    about.init();
+  };
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', startAbout);
+  } else {
+    startAbout();
+  }
+}

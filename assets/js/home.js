@@ -165,8 +165,13 @@ class HomeApp {
 }
 
 if (typeof document !== 'undefined') {
-  document.addEventListener('DOMContentLoaded', () => {
+  const startHome = () => {
     const home = new HomeApp();
     home.init();
-  });
+  };
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', startHome);
+  } else {
+    startHome();
+  }
 }

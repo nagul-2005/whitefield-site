@@ -358,7 +358,14 @@ class ContactApp {
   }
 }
 
-document.addEventListener('DOMContentLoaded', () => {
-  const contact = new ContactApp();
-  contact.init();
-});
+if (typeof document !== 'undefined') {
+  const startContact = () => {
+    const contact = new ContactApp();
+    contact.init();
+  };
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', startContact);
+  } else {
+    startContact();
+  }
+}
