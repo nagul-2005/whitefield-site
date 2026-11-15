@@ -8,7 +8,7 @@ import { useLanguage } from '../context/LanguageContext';
 
 export const Home: React.FC = () => {
   const { t } = useLanguage();
-  const { products, brands, totalCount, brandCount, isLoading } = useProducts();
+  const { products, totalCount, brandCount, isLoading } = useProducts();
 
   useEffect(() => {
     document.title = 'Whitefield Trading | Electronics Supply & Trade Enquiries';
@@ -21,7 +21,7 @@ export const Home: React.FC = () => {
     }
   }, []);
 
-  const firstEightBrands = brands.slice(0, 8);
+  const homeBrands = ['Anker', 'Apple', 'JBL', 'Sony', 'Canon', 'Fujifilm', 'Xbox', 'Nikon', 'HP'];
   const featuredList = products.slice(0, 8);
 
   return (
@@ -158,12 +158,25 @@ export const Home: React.FC = () => {
           <span className="text-[12px] uppercase font-bold tracking-[0.2em] text-[#9C6B1B] shrink-0">
             Brands in the catalogue
           </span>
-          <div className="flex flex-wrap items-center justify-center md:justify-end gap-x-8 gap-y-3">
-            {firstEightBrands.map((b) => (
-              <span key={b} className="font-heading font-semibold text-base sm:text-lg text-[#5C7065] hover:text-[#033D21] transition-colors">
+          <div className="flex flex-wrap items-center justify-center md:justify-end gap-x-6 sm:gap-x-8 gap-y-3">
+            {homeBrands.map((b) => (
+              <Link
+                key={b}
+                to={`/products?brand=${encodeURIComponent(b)}`}
+                className="font-heading font-semibold text-base sm:text-lg text-[#5C7065] hover:text-[#033D21] transition-colors hover:underline underline-offset-4"
+                data-testid={`brand-link-${b.toLowerCase()}`}
+              >
                 {b}
-              </span>
+              </Link>
             ))}
+            <Link
+              to="/products"
+              className="font-heading font-semibold text-base sm:text-lg text-[#9C6B1B] hover:text-[#033D21] transition-colors hover:underline underline-offset-4 flex items-center gap-1"
+              data-testid="brand-link-more"
+            >
+              <span>and more</span>
+              <span aria-hidden="true">&rarr;</span>
+            </Link>
           </div>
         </div>
       </section>
