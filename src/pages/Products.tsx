@@ -92,7 +92,8 @@ export const Products: React.FC = () => {
         p.name.toLowerCase().includes(q) ||
         p.sku.toLowerCase().includes(q) ||
         p.brand.toLowerCase().includes(q) ||
-        (p.model && p.model.toLowerCase().includes(q))
+        (p.model && p.model.toLowerCase().includes(q)) ||
+        (p.aiContent?.search_tags && p.aiContent.search_tags.some(tag => tag.toLowerCase().includes(q)))
       );
     }
 

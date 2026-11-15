@@ -9,6 +9,19 @@ export type DisplayCategory =
   | 'Storage'
   | 'Wearables';
 
+export interface AIProductContent {
+  sku: string;
+  product_name: string;
+  brand: string;
+  category: string;
+  seo_title: string;
+  meta_description: string;
+  features: string[];
+  search_tags: string[];
+  flags?: string[];
+  status: 'approved' | 'pending' | 'flagged';
+}
+
 export interface Product {
   sku: string;
   name: string;
@@ -18,6 +31,7 @@ export interface Product {
   model?: string;
   ean?: string;
   image: string;
+  aiContent?: AIProductContent;
 }
 
 export type SortOption = 'az' | 'za' | 'brand';

@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useMemo } from 'react';
 import { useSearchParams, Link } from 'react-router-dom';
-import { Mail, MessageSquare, MapPin, ExternalLink, Send, ArrowLeft } from 'lucide-react';
+import { Mail, MessageSquare, MapPin, Phone, ExternalLink, Send, ArrowLeft } from 'lucide-react';
 import { CONTACT_SETTINGS } from '../config/site';
 import { useProducts } from '../hooks/useProducts';
 
@@ -91,6 +91,23 @@ export const Contact: React.FC = () => {
             </h2>
 
             <div className="flex flex-col gap-4 text-sm">
+              {/* Phone */}
+              <div className="flex items-start gap-3">
+                <div className="w-9 h-9 rounded-lg bg-[#E8F4EC] text-[#033D21] flex items-center justify-center shrink-0">
+                  <Phone className="w-4 h-4" />
+                </div>
+                <div>
+                  <span className="text-xs text-[#5C7065] block">Phone</span>
+                  <a
+                    href={`tel:${CONTACT_SETTINGS.whatsappNumber}`}
+                    className="text-[#033D21] font-semibold hover:underline"
+                    data-testid="contact-phone-link"
+                  >
+                    {CONTACT_SETTINGS.phoneDisplay}
+                  </a>
+                </div>
+              </div>
+
               {/* Email */}
               <div className="flex items-start gap-3">
                 <div className="w-9 h-9 rounded-lg bg-[#E8F4EC] text-[#033D21] flex items-center justify-center shrink-0">
@@ -127,15 +144,15 @@ export const Contact: React.FC = () => {
                 </div>
               </div>
 
-              {/* Location */}
+              {/* Address / Location */}
               <div className="flex items-start gap-3">
                 <div className="w-9 h-9 rounded-lg bg-[#E8F4EC] text-[#033D21] flex items-center justify-center shrink-0">
                   <MapPin className="w-4 h-4" />
                 </div>
                 <div>
-                  <span className="text-xs text-[#5C7065] block">Location</span>
-                  <span className="text-[#0B1D14] font-medium">
-                    {CONTACT_SETTINGS.location}
+                  <span className="text-xs text-[#5C7065] block">Address & Location</span>
+                  <span className="text-[#0B1D14] font-medium block">
+                    {CONTACT_SETTINGS.locationDetail}
                   </span>
                 </div>
               </div>

@@ -27,17 +27,21 @@ export const ProductDetail: React.FC = () => {
 
   const keyFeatures = useMemo(() => {
     if (!product) return [];
+    if (product.aiContent?.features && product.aiContent.features.length > 0) {
+      return product.aiContent.features;
+    }
     return extractKeyFeatures(product.name);
   }, [product]);
 
   useEffect(() => {
     if (product) {
-      document.title = `${product.name} | Whitefield Trading`;
+      document.title = product.aiContent?.seo_title || `${product.name} | Whitefield Trading`;
       const metaDesc = document.querySelector('meta[name="description"]');
       if (metaDesc) {
         metaDesc.setAttribute(
           'content',
-          `Enquire about ${product.name} (SKU: ${product.sku}) from Whitefield Trading in Dubai. Trade availability and wholesale pricing on request.`
+          product.aiContent?.meta_description ||
+            `Enquire about ${product.name} (SKU: ${product.sku}) from Whitefield Trading in Dubai. Trade availability and wholesale pricing on request.`
         );
       }
     }
@@ -157,9 +161,30 @@ export const ProductDetail: React.FC = () => {
             </div>
           </div>
 
-          <p className="text-sm text-[#5C7065] leading-relaxed">
-            Request a quote for current availability, quantity options and trade pricing. Details below reflect the supplied product record.
-          </p>
+          {product.aiContent?.meta_description ? (
+            <div className="bg-[#F0F4F1] p-4 rounded-xl border border-[#E5EBE7] text-sm text-[#0B1D14] leading-relaxed">
+              <span className="text-[10px] font-bold uppercase tracking-wider text-[#033D21] block mb-1">
+                Product Summary
+              </span>
+              <p>{product.aiContent.meta_description}</p>
+            </div>
+          ) : (
+            <p className="text-sm text-[#5C7065] leading-relaxed">
+              Request a quote for current availability, quantity options and trade pricing. Details below reflect the supplied product record.
+            </p>
+          )}
+
+          {/* Search Tags (if available) */}
+          {product.aiContent?.search_tags && product.aiContent.search_tags.length > 0 && (
+            <div className="flex flex-wrap items-center gap-1.5">
+              <span className="text-[11px] font-bold text-[#718078] uppercase tracking-wider me-1">Tags:</span>
+              {product.aiContent.search_tags.map(tag => (
+                <span key={tag} className="text-xs bg-[#E8F4EC] text-[#033D21] font-medium px-2.5 py-0.5 rounded-full">
+                  #{tag}
+                </span>
+              ))}
+            </div>
+          )}
 
           {/* CTA Buttons */}
           <div className="flex flex-col sm:flex-row items-stretch gap-4 pt-1">

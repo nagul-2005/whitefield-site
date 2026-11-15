@@ -9,6 +9,7 @@ import { Products } from './pages/Products';
 import { ProductDetail } from './pages/ProductDetail';
 import { About } from './pages/About';
 import { Contact } from './pages/Contact';
+import { Review } from './pages/Review';
 import { NotFound } from './pages/NotFound';
 
 const queryClient = new QueryClient({
@@ -35,6 +36,7 @@ export function App() {
                 <Route path="/products/:sku" element={<ProductDetail />} />
                 <Route path="/about" element={<About />} />
                 <Route path="/contact" element={<Contact />} />
+                <Route path="/review" element={<Review />} />
                 <Route path="*" element={<NotFound />} />
               </Routes>
             </main>
