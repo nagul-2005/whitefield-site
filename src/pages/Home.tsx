@@ -28,6 +28,16 @@ export const Home: React.FC = () => {
   ];
   const featuredList = products.slice(0, 8);
 
+  const categoryCounts = React.useMemo(() => {
+    const counts: Record<string, number> = {};
+    for (const p of products) {
+      if (p.displayCategory) {
+        counts[p.displayCategory] = (counts[p.displayCategory] || 0) + 1;
+      }
+    }
+    return counts;
+  }, [products]);
+
   return (
     <div className="flex flex-col gap-16 md:gap-24">
       {/* 1. Hero Section */}
@@ -200,59 +210,64 @@ export const Home: React.FC = () => {
       </section>
 
       {/* 3. Shop by Category */}
-      <section className="max-w-site mx-auto px-4 sm:px-6 w-full">
-        <div className="flex items-end justify-between mb-8">
+      <section className="max-w-[1280px] mx-auto px-5 sm:px-8 py-20 lg:py-28 w-full">
+        {/* Header row: side by side from 640px, aligned to bottom, 40px space below */}
+        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
           <div>
-            <span className="text-[12px] uppercase font-bold tracking-[0.2em] text-[#9C6B1B] block mb-2">
-              Explore the range
+            <span className="text-[12px] font-semibold uppercase tracking-[0.18em] text-[#A0732A] block">
+              EXPLORE THE RANGE
             </span>
-            <h2 className="font-heading font-bold text-3xl sm:text-4xl text-[#0B1D14]">
+            <h2 className="font-heading text-[30px] sm:text-[36px] font-semibold tracking-tight text-[#0E1A14] mt-3">
               Shop by category
             </h2>
           </div>
           <Link
             to="/products"
-            className="text-sm font-semibold text-[#033D21] hover:text-[#07532D] flex items-center gap-1 group transition-colors"
+            className="group inline-flex items-center gap-[6px] hover:gap-[10px] transition-all duration-200 text-[14px] font-semibold text-[#033D21] self-start sm:self-auto"
             data-testid="category-all-link"
           >
-            <span>{t.allProducts}</span>
-            <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
+            <span>{t.allProducts || 'All products'}</span>
+            <ArrowRight className="w-4 h-4 rtl:rotate-180" />
           </Link>
         </div>
 
-        {/* 9 Category Tiles: 2 cols on mobile (1st spans 2 cols), 3 on tablet, 4 on desktop */}
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-6">
-          {DISPLAY_CATEGORIES.map((cat, idx) => {
-            const isFirst = idx === 0;
-            const tileImg = CATEGORY_IMAGE_MAP[cat];
+        {/* Horizontal Category Tiles Grid: 1 col on phones, 2 from 640px, 3 from 1024px, 12px gap */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+          {DISPLAY_CATEGORIES.map((cat) => {
+            const count = categoryCounts[cat];
 
             return (
               <Link
                 key={cat}
                 to={`/products?category=${encodeURIComponent(cat)}`}
-                className={`relative group overflow-hidden rounded-[20px] min-h-[144px] sm:min-h-[160px] flex items-end p-5 bg-[#033D21] border border-[#E5EBE7] shadow-sm product-card-hover ${
-                  isFirst ? 'col-span-2 md:col-span-1' : ''
-                }`}
+                className="group flex items-center gap-4 p-3 rounded-[20px] bg-[#F5F7F5] hover:bg-[#EEF3EF] transition-colors duration-200"
                 data-testid={`category-tile-${cat.toLowerCase().replace(/[^a-z0-9]/g, '-')}`}
               >
-                {/* Background Image at 65% opacity */}
-                <img
-                  src={tileImg}
-                  alt={`${cat} category`}
-                  loading="lazy"
-                  width={320}
-                  height={180}
-                  className="absolute inset-0 w-full h-full object-cover opacity-65 img-zoom"
-                />
+                {/* Left 80x80px photo with 16px rounded corners, object-cover, lazy-loaded, zooms 110% on hover */}
+                <div className="w-[80px] h-[80px] rounded-[16px] overflow-hidden shrink-0 bg-[#E5EBE7]">
+                  <img
+                    src={CATEGORY_IMAGE_MAP[cat]}
+                    alt={`${cat} category`}
+                    loading="lazy"
+                    width={80}
+                    height={80}
+                    className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-110"
+                  />
+                </div>
 
-                {/* Dark gradient overlay from bottom */}
-                <div className="absolute inset-0 bg-gradient-to-t from-[#022413]/90 via-[#022413]/40 to-transparent"></div>
-
-                {/* Category Name at bottom-left */}
-                <div className="relative z-10">
-                  <h3 className="font-heading font-semibold text-lg sm:text-xl text-white group-hover:text-[#F2C777] transition-colors">
+                {/* Middle info */}
+                <div className="flex-1 min-w-0">
+                  <h3 className="font-heading text-[16px] font-semibold text-[#0E1A14] truncate">
                     {cat}
                   </h3>
+                  <p className="text-[14px] text-[#7A867F] mt-0.5">
+                    {count !== undefined ? `${count} products` : 'View products'}
+                  </p>
+                </div>
+
+                {/* Right 36x36px white circle with 16px dark-green arrow */}
+                <div className="w-[36px] h-[36px] rounded-full bg-white flex items-center justify-center shrink-0 me-2 shadow-xs transition-transform duration-200 group-hover:translate-x-[2px] rtl:group-hover:-translate-x-[2px]">
+                  <ArrowRight className="w-4 h-4 text-[#033D21] rtl:rotate-180" />
                 </div>
               </Link>
             );
