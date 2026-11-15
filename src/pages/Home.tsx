@@ -166,14 +166,14 @@ export const Home: React.FC = () => {
 
           {/* Scrolling area: fills remaining width, hides overflow, mask-image gradient fade edges */}
           <div className="flex-1 overflow-hidden marquee-mask">
-            <div className="flex items-center gap-12 animate-marquee">
+            <div className="flex items-center gap-12 animate-marquee hover:[animation-play-state:paused]">
               {/* First list copy */}
               <div className="flex items-center gap-12 shrink-0">
                 {homeBrands.map((b) => (
                   <Link
                     key={`brand-1-${b}`}
                     to={`/products?brand=${encodeURIComponent(b)}`}
-                    className="font-heading text-[18px] font-medium text-[#A3ADA7] hover:text-[#033D21] transition-colors whitespace-nowrap"
+                    className="inline-block font-heading text-[18px] font-medium text-[#A3ADA7] hover:text-black hover:font-bold hover:scale-110 transition-all duration-200 whitespace-nowrap cursor-pointer origin-center"
                     data-testid={`brand-marquee-${b.toLowerCase().replace(/[^a-z0-9]/g, '-')}`}
                   >
                     {b}
@@ -188,7 +188,7 @@ export const Home: React.FC = () => {
                     key={`brand-2-${b}-${idx}`}
                     to={`/products?brand=${encodeURIComponent(b)}`}
                     tabIndex={-1}
-                    className="font-heading text-[18px] font-medium text-[#A3ADA7] hover:text-[#033D21] transition-colors whitespace-nowrap"
+                    className="inline-block font-heading text-[18px] font-medium text-[#A3ADA7] hover:text-black hover:font-bold hover:scale-110 transition-all duration-200 whitespace-nowrap cursor-pointer origin-center"
                   >
                     {b}
                   </Link>
