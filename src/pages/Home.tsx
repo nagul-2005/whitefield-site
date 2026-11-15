@@ -21,7 +21,11 @@ export const Home: React.FC = () => {
     }
   }, []);
 
-  const homeBrands = ['Anker', 'Apple', 'JBL', 'Sony', 'Canon', 'Fujifilm', 'Xbox', 'Nikon', 'HP'];
+  const homeBrands = [
+    'Anker', 'Apple', 'Atari', 'Benro', 'Bissell', 'Black&Decker', 'Braun',
+    'Canon', 'D-Link', 'DJI', 'ESR', 'Eufy', 'Fujifilm', 'HP',
+    'JBL', 'Nikon', 'Sony', 'Xbox'
+  ];
   const featuredList = products.slice(0, 8);
 
   return (
@@ -152,31 +156,45 @@ export const Home: React.FC = () => {
         </div>
       </section>
 
-      {/* 2. Brands Strip */}
-      <section className="bg-white border-y border-[#E5EBE7] py-8">
-        <div className="max-w-site mx-auto px-4 sm:px-6 flex flex-col md:flex-row items-center justify-between gap-6">
-          <span className="text-[12px] uppercase font-bold tracking-[0.2em] text-[#9C6B1B] shrink-0">
+      {/* 2. Brands in the catalogue scrolling strip */}
+      <section className="w-full bg-white border-y border-[#ECEFEC] py-[24px]">
+        <div className="max-w-[1280px] mx-auto px-5 md:px-8 flex items-center gap-8">
+          {/* Left label: 12px, medium weight, grey #7A867F. Never shrinks. Hidden on phones, visible from md (768px) up */}
+          <span className="text-[12px] font-medium text-[#7A867F] shrink-0 hidden md:block select-none whitespace-nowrap">
             Brands in the catalogue
           </span>
-          <div className="flex flex-wrap items-center justify-center md:justify-end gap-x-6 sm:gap-x-8 gap-y-3">
-            {homeBrands.map((b) => (
-              <Link
-                key={b}
-                to={`/products?brand=${encodeURIComponent(b)}`}
-                className="font-heading font-semibold text-base sm:text-lg text-[#5C7065] hover:text-[#033D21] transition-colors hover:underline underline-offset-4"
-                data-testid={`brand-link-${b.toLowerCase()}`}
-              >
-                {b}
-              </Link>
-            ))}
-            <Link
-              to="/products"
-              className="font-heading font-semibold text-base sm:text-lg text-[#9C6B1B] hover:text-[#033D21] transition-colors hover:underline underline-offset-4 flex items-center gap-1"
-              data-testid="brand-link-more"
-            >
-              <span>and more</span>
-              <span aria-hidden="true">&rarr;</span>
-            </Link>
+
+          {/* Scrolling area: fills remaining width, hides overflow, mask-image gradient fade edges */}
+          <div className="flex-1 overflow-hidden marquee-mask">
+            <div className="flex items-center gap-12 animate-marquee">
+              {/* First list copy */}
+              <div className="flex items-center gap-12 shrink-0">
+                {homeBrands.map((b) => (
+                  <Link
+                    key={`brand-1-${b}`}
+                    to={`/products?brand=${encodeURIComponent(b)}`}
+                    className="font-heading text-[18px] font-medium text-[#A3ADA7] hover:text-[#033D21] transition-colors whitespace-nowrap"
+                    data-testid={`brand-marquee-${b.toLowerCase().replace(/[^a-z0-9]/g, '-')}`}
+                  >
+                    {b}
+                  </Link>
+                ))}
+              </div>
+
+              {/* Second identical copy with aria-hidden="true" for infinite continuous loop */}
+              <div className="flex items-center gap-12 shrink-0" aria-hidden="true">
+                {homeBrands.map((b, idx) => (
+                  <Link
+                    key={`brand-2-${b}-${idx}`}
+                    to={`/products?brand=${encodeURIComponent(b)}`}
+                    tabIndex={-1}
+                    className="font-heading text-[18px] font-medium text-[#A3ADA7] hover:text-[#033D21] transition-colors whitespace-nowrap"
+                  >
+                    {b}
+                  </Link>
+                ))}
+              </div>
+            </div>
           </div>
         </div>
       </section>
