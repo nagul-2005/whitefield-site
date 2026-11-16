@@ -1,13 +1,28 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import { MessageSquare, Mail, MapPin } from 'lucide-react';
 import { CONTACT_SETTINGS, DISPLAY_CATEGORIES } from '../config/site';
 import { useLanguage } from '../context/LanguageContext';
 
 export const Footer: React.FC = () => {
   const { t } = useLanguage();
+  const location = useLocation();
   const currentYear = new Date().getFullYear();
   const firstSixCategories = DISPLAY_CATEGORIES.slice(0, 6);
+
+  const allNavLinks = [
+    { path: '/', label: t.home, testId: 'footer-link-home' },
+    { path: '/products', label: t.products, testId: 'footer-link-products' },
+    { path: '/about', label: t.about, testId: 'footer-link-about' },
+    { path: '/contact', label: t.contact, testId: 'footer-link-contact' },
+  ];
+
+  const exploreLinks = allNavLinks.filter((item) => {
+    if (item.path === '/') {
+      return location.pathname !== '/';
+    }
+    return !location.pathname.startsWith(item.path);
+  });
 
   return (
     <footer className="mt-20 bg-[#033D21] text-white">
@@ -36,33 +51,17 @@ export const Footer: React.FC = () => {
               {t.explore}
             </h3>
             <ul className="flex flex-col gap-2.5 text-sm text-white/85">
-              <li>
-                <Link
-                  to="/products"
-                  className="hover:text-[#F2C777] transition-colors"
-                  data-testid="footer-link-products"
-                >
-                  {t.products}
-                </Link>
-              </li>
-              <li>
-                <Link
-                  to="/about"
-                  className="hover:text-[#F2C777] transition-colors"
-                  data-testid="footer-link-about"
-                >
-                  {t.about}
-                </Link>
-              </li>
-              <li>
-                <Link
-                  to="/contact"
-                  className="hover:text-[#F2C777] transition-colors"
-                  data-testid="footer-link-contact"
-                >
-                  {t.contact}
-                </Link>
-              </li>
+              {exploreLinks.map((item) => (
+                <li key={item.path}>
+                  <Link
+                    to={item.path}
+                    className="hover:text-[#F2C777] transition-colors"
+                    data-testid={item.testId}
+                  >
+                    {item.label}
+                  </Link>
+                </li>
+              ))}
             </ul>
           </div>
 
