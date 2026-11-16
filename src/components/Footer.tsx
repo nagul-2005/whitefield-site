@@ -63,26 +63,6 @@ export const Footer: React.FC = () => {
                   {t.contact}
                 </Link>
               </li>
-              <li>
-                <Link
-                  to="/review"
-                  className="hover:text-[#F2C777] transition-colors"
-                  data-testid="footer-link-review"
-                >
-                  AI Review
-                </Link>
-              </li>
-              <li>
-                <a
-                  href="/sitemap.xml"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:text-[#F2C777] transition-colors"
-                  data-testid="footer-link-sitemap"
-                >
-                  Sitemap
-                </a>
-              </li>
             </ul>
           </div>
 
